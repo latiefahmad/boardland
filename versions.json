@@ -20,8 +20,8 @@
       "released": "2026-12-04",
       "tag": "bluepastel-v1.1.0",
       "file": "BluePastel_1.1.0.rmskin",
-      "size": 1814855,
-      "sha256": "1fb18069749a80e914fa7ec34d50e5180b9d5a73033bbe55e0f151604766b6a5",
+      "size": 1814820,
+      "sha256": "9a49b5daf246745f3b3298292b2a7633f7fbc711d7c0a2c98dfb65db8820797f",
       "minRainmeter": "5.0",
       "accent": "#6f4fd1",
       "cardFeatures": [
@@ -82,8 +82,8 @@
       "released": "2026-12-04",
       "tag": "papankerja-v1.1.0",
       "file": "PapanKerja_1.1.0.rmskin",
-      "size": 869162,
-      "sha256": "ae81545e5c8b74f1dff6721b42bc58b38fe2b44b3ef6c392a907690d9af9285d",
+      "size": 869127,
+      "sha256": "c14929265bbd1a6b61b54007733be46e51439791a8050936c8c5e20b9f4d024c",
       "minRainmeter": "5.0",
       "accent": "#b94a3f",
       "cardFeatures": [
@@ -144,8 +144,8 @@
       "released": "2026-12-04",
       "tag": "pojokkerja-v1.1.0",
       "file": "PojokKerja_1.1.0.rmskin",
-      "size": 7801254,
-      "sha256": "7340c79c68963f33cfb7604855778569cee9ea520e97ecccd0c61528bcf66c3d",
+      "size": 7801219,
+      "sha256": "6c9c9969dbdd18bd3671b1fb416290158e734e2fb5e57d6fe25898d9ed8f90c8",
       "minRainmeter": "5.0",
       "accent": "#b25e2f",
       "cardFeatures": [

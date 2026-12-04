@@ -279,6 +279,7 @@ function Mulai()
   end
   tampilMemeriksa()
   SKIN:Bang('!SetOption', 'MeasureManifest', 'URL', status.manifest)
+  SKIN:Bang('!EnableMeasure', 'MeasureManifest')
   SKIN:Bang('!CommandMeasure', 'MeasureManifest', 'Update')
 end
 
