@@ -49,6 +49,7 @@
         <a href="#pasang">Cara pasang</a>
         <a href="#pembaruan">Pembaruan</a>
         <a href="#tanya">Tanya jawab</a>
+        <a href="#verifikasi">Verifikasi</a>
       </nav>
 
       <a class="head-cta" href="#skin">Unduh</a>
@@ -60,6 +61,7 @@
           <a href="#pasang">Cara pasang</a>
           <a href="#pembaruan">Pembaruan</a>
           <a href="#tanya">Tanya jawab</a>
+          <a href="#verifikasi">Verifikasi unduhan</a>
           <a href="https://github.com/latiefahmad/boardland" rel="noopener">GitHub</a>
         </nav>
       </details>
@@ -157,7 +159,7 @@
               </div>
             </li>
           </ol>
-          <p class="manual__fine">Paket tidak ditandatangani digital. Cek SHA-256 di footer kalau ingin memastikan berkasnya utuh.</p>
+          <p class="manual__fine">Paket tidak ditandatangani digital. Cek SHA-256 di <a href="#verifikasi">bagian verifikasi</a> kalau ingin memastikan berkasnya utuh.</p>
         </div>
       </div>
     </section>
@@ -242,16 +244,46 @@
           </details>
           <details>
             <summary>Kenapa Windows SmartScreen muncul?</summary>
-            <div><p>Paket .rmskin tidak ditandatangani digital. Kalau SmartScreen muncul, pilih More info lalu Run anyway. Kalau ragu, cocokkan SHA-256 dengan yang ada di footer.</p></div>
+            <div><p>Paket .rmskin tidak ditandatangani digital. Kalau SmartScreen muncul, pilih More info lalu Run anyway. Kalau ragu, cocokkan SHA-256 dengan daftar di <a href="#verifikasi">bagian verifikasi</a>.</p></div>
           </details>
         </div>
       </div>
     </section>
   </main>
 
+  <section class="section section--checks" id="verifikasi">
+    <div class="wrap checks">
+      <header class="checks__head">
+        <p class="section-label">Verifikasi unduhan</p>
+        <h2>Cek dulu, baru pasang.</h2>
+        <p class="section-lede">Paket .rmskin tidak ditandatangani digital. Cocokkan SHA-256 berkas yang kamu unduh dengan daftar di samping. Kalau angkanya sama, isinya utuh.</p>
+        <div class="checks__tip">
+          <p>Cara cepat di PowerShell, dari folder unduhan:</p>
+          <pre><code>Get-FileHash .\*.rmskin -Algorithm SHA256</code></pre>
+        </div>
+      </header>
+      <div class="checks__list">
+        <!-- BUILD:CHECKSUMS -->
+      </div>
+    </div>
+  </section>
+
   <footer class="site-foot" id="unduh">
     <div class="wrap">
-      <div class="foot__top">
+      <div class="foot__cta">
+        <div class="foot__note">
+          <span class="foot__tape" aria-hidden="true"></span>
+          <p class="section-label">Mulai dari sini</p>
+          <h2>Meja kosong?<br><span class="scribble">Isi dengan papan.</span></h2>
+          <p>Pilih satu papan atau pasang semuanya. Gratis, tanpa akun, dan data tetap di komputermu.</p>
+          <div class="foot__actions">
+            <a class="btn btn--primary" href="#skin">Pilih skin</a>
+            <a class="btn btn--ghost" href="https://github.com/latiefahmad/boardland" rel="noopener">Buka GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot__grid">
         <div class="foot__brand">
           <a class="brand brand--foot" href="#atas" aria-label="BoardLand, kembali ke atas">
             <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
@@ -263,27 +295,28 @@
             </svg>
             <span>BoardLand</span>
           </a>
-          <p>Koleksi papan untuk desktop Windows. Dibuat oleh Latief Ahmad.</p>
+          <p>Koleksi papan untuk desktop Windows. Dibuat oleh Latief Ahmad, tanpa analytics dan tanpa akun.</p>
+          <p class="foot__license">Semua skin memakai lisensi <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noopener">CC BY-NC 4.0</a>.</p>
         </div>
-        <nav class="foot__links" aria-label="Tautan lain">
+        <nav class="foot__col" aria-label="Jelajahi BoardLand">
+          <p class="foot__title">Jelajahi</p>
+          <a href="#skin">Pilihan skin</a>
+          <a href="#pasang">Cara pasang</a>
+          <a href="#pembaruan">Pembaruan</a>
+          <a href="#verifikasi">Verifikasi unduhan</a>
+        </nav>
+        <nav class="foot__col" aria-label="Tautan lain">
+          <p class="foot__title">Tautan</p>
           <a href="https://github.com/latiefahmad/boardland" rel="noopener">GitHub</a>
           <a href="https://github.com/latiefahmad/boardland/releases" rel="noopener">Rilis</a>
           <a href="https://www.rainmeter.net/" rel="noopener">Rainmeter</a>
-          <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noopener">Lisensi CC BY-NC 4.0</a>
           <a href="https://github.com/latiefahmad/boardland/issues" rel="noopener">Laporkan masalah</a>
         </nav>
       </div>
 
-      <section class="foot__checks" aria-labelledby="checks-title">
-        <h2 id="checks-title">Verifikasi unduhan</h2>
-        <p>Cocokkan SHA-256 dengan berkas yang kamu unduh. Di PowerShell, jalankan dari folder unduhan:</p>
-        <pre><code>Get-FileHash .\*.rmskin -Algorithm SHA256</code></pre>
-        <!-- BUILD:CHECKSUMS -->
-      </section>
-
       <div class="foot__bottom">
         <p>Versi terbaru: <strong><!-- BUILD:LATEST --></strong> · Diperbarui <time datetime="2026-12-04">4 Desember 2026</time></p>
-        <p>Dibuat dengan Rainmeter. Situs ini tidak memakai analytics.</p>
+        <p>Dibuat dengan Rainmeter. Tanpa analytics.</p>
       </div>
     </div>
   </footer>

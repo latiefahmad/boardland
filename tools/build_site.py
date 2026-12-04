@@ -256,7 +256,7 @@ def checksums(skins: list[dict], site: dict) -> str:
     for skin in skins:
         rows.append(
             f"""<details class="sum">
-  <summary><span>{esc(skin['name'])} {esc(skin['version'])}</span><span>{format_size(skin['size'])}</span></summary>
+  <summary><span>{esc(skin['name'])} {esc(skin['version'])}</span><span class="sum__meta"><span class="sum__size">{format_size(skin['size'])}</span><span class="sum__sign" aria-hidden="true"></span></span></summary>
   <div class="sum__body">
     <code>{esc(skin['sha256'])}</code>
     <button class="copy" type="button" data-copy="{esc(skin['sha256'])}" aria-label="Salin SHA-256 {esc(skin['name'])} {esc(skin['version'])}">Salin</button>
