@@ -12,6 +12,7 @@ Isi arsip:
 from __future__ import annotations
 
 import hashlib
+import json
 import shutil
 import struct
 import zipfile
@@ -23,8 +24,19 @@ BANNER = ROOT / "source" / "assets" / "rmskin.bmp"
 DOCS = ROOT / "source" / "docs"
 DIST = ROOT / "release"
 NAME = "Pojok Kerja"
-VERSION = "1.0"
+SHARED = ROOT.parent / "shared" / "pembaruan"
+VERSIONS = json.loads((ROOT.parent / "versions.json").read_text(encoding="utf-8"))
+VERSION = next(s["version"] for s in VERSIONS["skins"] if s["id"] == "pojokkerja")
 OUT = DIST / f"PojokKerja_{VERSION}.rmskin"
+
+PANEL_FILES = ("Pembaruan.ini", "pembaruan.lua", "UnduhPembaruan.ps1")
+PANEL_FONTS = (
+    "Fredoka-Regular.ttf",
+    "Fredoka-SemiBold.ttf",
+    "Fredoka-Bold.ttf",
+    "Chewy-Regular.ttf",
+    "Lisensi-Font.txt",
+)
 
 REQUIRED = [
     SRC / "PojokKerja.ini",
@@ -61,6 +73,9 @@ REQUIRED += [
     for nama in ("coral", "kuning", "biru", "lavender")
     for arah in ("kanan", "kiri")
 ]
+
+REQUIRED += [SHARED / name for name in PANEL_FILES]
+REQUIRED += [SRC / "@Resources" / "Fonts" / name for name in PANEL_FONTS]
 
 DOC_FILES = ("README.md", "Panduan.txt", "CARA-INSTALL.txt")
 
@@ -121,6 +136,19 @@ def main() -> None:
         for p in files:
             rel = p.relative_to(SRC).as_posix()
             z.write(p, "Skins/PojokKerja/" + rel)
+        panel_ini = (SHARED / "Pembaruan.ini").read_text(encoding="utf-8")
+        panel_ini = panel_ini.replace("\r\n", "\n").replace("\r", "\n")
+        z.writestr(
+            "Skins/Pegboard/Pembaruan/Pembaruan.ini",
+            b"\xff\xfe" + panel_ini.encode("utf-16-le"),
+        )
+        for name in PANEL_FILES[1:]:
+            z.write(SHARED / name, f"Skins/Pegboard/Pembaruan/{name}")
+        for name in PANEL_FONTS:
+            z.write(
+                SRC / "@Resources" / "Fonts" / name,
+                f"Skins/Pegboard/@Resources/Fonts/{name}",
+            )
 
     zip_size = tmp.stat().st_size
     with tmp.open("ab") as f:
@@ -151,6 +179,8 @@ def main() -> None:
             raise SystemExit("Berkas data pengguna tidak boleh ikut paket")
         expected = {"RMSKIN.ini", "RMSKIN.bmp"}
         expected |= {"Skins/PojokKerja/" + p.relative_to(SRC).as_posix() for p in files}
+        expected |= {f"Skins/Pegboard/Pembaruan/{n}" for n in PANEL_FILES}
+        expected |= {f"Skins/Pegboard/@Resources/Fonts/{n}" for n in PANEL_FONTS}
         if set(names) != expected:
             extra = sorted(set(names) - expected)
             kurang = sorted(expected - set(names))
@@ -161,6 +191,12 @@ def main() -> None:
             rel = p.relative_to(SRC).as_posix()
             if z.read("Skins/PojokKerja/" + rel) != p.read_bytes():
                 raise SystemExit(f"Paritas gagal: {rel}")
+        for name in PANEL_FILES[1:]:
+            if z.read(f"Skins/Pegboard/Pembaruan/{name}") != (SHARED / name).read_bytes():
+                raise SystemExit(f"Paritas panel gagal: {name}")
+        for name in PANEL_FONTS:
+            if z.read(f"Skins/Pegboard/@Resources/Fonts/{name}") != (SRC / "@Resources" / "Fonts" / name).read_bytes():
+                raise SystemExit(f"Paritas font panel gagal: {name}")
 
         opts = z.read("RMSKIN.ini")
         if not opts.startswith(b"\xff\xfe"):

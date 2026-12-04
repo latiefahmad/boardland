@@ -6,6 +6,10 @@ __pycache__/
 # Hasil uji tangkapan layar
 site/qa/
 
+# Manifest dan paket uji lokal
+docs/test/
+docs/updates/*-test.txt
+
 # Paket rilis tidak disimpan di git; unggah ke GitHub Releases.
 */release/*.rmskin
 */release/*.rmskin.sha256

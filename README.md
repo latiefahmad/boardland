@@ -1,90 +1,84 @@
 # Pegboard
 
-Dua skin Rainmeter untuk desktop Windows:
+Tiga skin Rainmeter untuk desktop Windows:
 
-- **Papan Kerja** — papan kerja harian: jam, tugas, kalender, catatan tempel,
-  jurnal, timer fokus, dan polaroid.
-- **Pojok Kerja** — sudut meja hangat: jam, tugas, catatan, kutipan, akuarium,
-  dan pintasan aplikasi.
+- **BluePastel** - papan pastel biru-ungu dengan kalender, to-do, self-care, catatan, rak buku, dan hewan kecil.
+- **Papan Kerja** - meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus.
+- **Pojok Kerja** - sudut meja hangat dengan akuarium, papan catatan, tugas, dan lampu meja.
 
-Keduanya dibuat dengan Rainmeter 5.0 atau lebih baru. Tidak perlu akun dan
-tidak ada langganan.
+Situs: <https://latiefahmad.github.io/boardland/>  
+Rilis: <https://github.com/latiefahmad/boardland/releases>
 
-## Struktur folder
+Semua skin memakai Rainmeter 5.0 atau lebih baru. Tidak perlu akun dan tidak ada langganan.
 
-```
-Pegboard/
-├── PapanKerja/
-│   ├── skin/       salinan skin siap dipasang
-│   ├── source/     skrip pembuat, aset, desain, dan arsip
-│   └── release/    paket .rmskin + dokumentasi
-├── PojokKerja/
-│   ├── skin/       salinan skin siap dipasang
-│   ├── source/     skrip pembuat, aset, dan dokumen sumber
-│   └── release/    paket .rmskin + dokumentasi
-└── README.md
-```
+## Isi repo
 
-Folder `skin/` adalah salinan kerja. Skin yang benar-benar dipakai Rainmeter
-ada di:
+| Folder | Isi |
+|---|---|
+| `BluePastel/`, `PapanKerja/`, `PojokKerja/` | sumber, INI hasil generate, dan paket rilis tiap skin |
+| `shared/pembaruan/` | panel pembaruan, skrip badge, dan pengunduh PowerShell |
+| `site/` | templat halaman landing |
+| `docs/` | hasil situs untuk GitHub Pages dan manifest pembaruan |
+| `tools/` | generator situs, patch skin, dan build semua paket |
+| `versions.json` | sumber tunggal versi, tag rilis, ukuran, hash, dan changelog |
 
-```
+Folder `skin/` di tiap produk adalah salinan kerja yang dipakai untuk membuat paket.
+Skin yang benar-benar dipakai Rainmeter ada di:
+
+```text
+%USERPROFILE%\Documents\Rainmeter\Skins\BluePastel
 %USERPROFILE%\Documents\Rainmeter\Skins\PapanKerja
 %USERPROFILE%\Documents\Rainmeter\Skins\PojokKerja
+%USERPROFILE%\Documents\Rainmeter\Skins\Pegboard
 ```
 
-Saat memasang dari sumber, salin **isi** folder `skin/` ke folder tujuan
-tersebut. Jangan menyalin seluruh folder produk ke dalam `Skins`, karena
-folder `source` dan `release` bukan bagian dari skin.
+## Build
 
-## Papan Kerja
-
-| Lokasi | Isi |
-|---|---|
-| `PapanKerja/skin/` | INI, Lua, font, gambar, dan skrip skin |
-| `PapanKerja/source/scripts/` | generator INI dan aset (`make_*.py`, `pet_*.py`) |
-| `PapanKerja/source/assets/` | font, `board_original.png`, `jurnal.png`, banner |
-| `PapanKerja/source/design/` | mockup HTML asli dan versi Melayu |
-| `PapanKerja/source/generated/` | `wallpaper.html` dan `jurnal.html` hasil generate |
-| `PapanKerja/source/tools/` | alat bantu pemeriksa/terjemah HTML |
-| `PapanKerja/source/backup/` | cadangan Lua versi lama |
-| `PapanKerja/release/` | `PapanKerja_1.0.rmskin`, checksum, dan dokumen |
-
-Untuk membungkus ulang paket:
+Jalankan dari akar repo:
 
 ```powershell
+py tools\build_all.py
+```
+
+Perintah itu menjalankan generator INI, memasang badge/tautan pembaruan, membungkus
+ketiga `.rmskin`, lalu membangun ulang `docs/` dan manifest di `docs/updates/`.
+Ukuran dan SHA-256 paket ditulis balik ke `versions.json` oleh `tools/build_site.py`.
+
+Build satu langkah bisa dijalankan terpisah, misalnya:
+
+```powershell
+py tools\patch_skins.py
 py PapanKerja\source\scripts\make_rmskin.py
+py tools\build_site.py
 ```
 
-Skrip itu hanya membungkus isi `skin/`. Jalankan generator di
-`source/scripts/` lebih dulu kalau mengubah INI atau aset.
+## Versi dan pembaruan
 
-## Pojok Kerja
+`versions.json` adalah sumber kebenaran. Saat menaikkan versi:
 
-| Lokasi | Isi |
-|---|---|
-| `PojokKerja/skin/` | INI, Lua, font, gambar, dan skrip skin |
-| `PojokKerja/source/scripts/` | `build_skin.py`, `make_assets.py`, `make_rmskin.py` |
-| `PojokKerja/source/lua/` | sumber Lua (`pojok.lua`, `layar.lua`, dan lainnya) |
-| `PojokKerja/source/assets/` | font, skrip pemilih, wallpaper referensi, banner |
-| `PojokKerja/source/docs/` | sumber README, Panduan, dan CARA-INSTALL |
-| `PojokKerja/source/generated/` | pratinjau aset dan wallpaper bersih |
-| `PojokKerja/source/reference/` | mockup desain dan arsip percobaan lama |
-| `PojokKerja/release/` | `PojokKerja_1.0.rmskin`, checksum, dan dokumen |
+1. Ubah `version`, `released`, `tag`, `file`, dan `changelog` di `versions.json`.
+2. Jalankan `py tools\build_all.py`.
+3. Periksa hash dan ukuran baru di `versions.json`.
+4. Commit, push, lalu unggah paket ke GitHub Releases dengan tag yang sama.
+5. Pastikan `docs/updates/<id>.txt` sudah memuat versi, URL, ukuran, dan hash baru.
 
-Urutan build:
+Alur pembaruan di dalam skin:
 
-```powershell
-py PojokKerja\source\scripts\make_assets.py
-py PojokKerja\source\scripts\build_skin.py
-py PojokKerja\source\scripts\make_rmskin.py
-```
+- Badge kecil di papan memeriksa `https://latiefahmad.github.io/boardland/updates/<id>.txt`.
+- Saat ada versi lebih baru, badge membuka panel `Pegboard\Pembaruan`.
+- Panel menawarkan **Unduh Sekarang** atau **Nanti**. Tidak ada unduhan diam-diam.
+- Unduhan memakai PowerShell bawaan Windows, dicek ukuran dan SHA-256, lalu installer dibuka.
+- Pilihan **Nanti** menyimpan versi yang dilewati; badge hanya muncul lagi untuk versi yang lebih baru.
+
+Status pembaruan disimpan di `%APPDATA%\Rainmeter\Pegboard.pembaruan`. Berkas
+permintaan dan hasil unduhan memakai nama `Pegboard.unduh.txt` dan
+`Pegboard.unduh.hasil.txt` di folder yang sama. Data pengguna tidak ikut diganti.
 
 ## Data pengguna
 
-Data skin tidak disimpan di folder proyek. Lokasinya:
+Data skin disimpan di `%APPDATA%\Rainmeter`, bukan di folder paket:
 
-```
+```text
 %APPDATA%\Rainmeter\PapanKerja.data.lua
 %APPDATA%\Rainmeter\PapanKerja.foto\
 %APPDATA%\Rainmeter\PojokKerja.data.lua
@@ -92,16 +86,20 @@ Data skin tidak disimpan di folder proyek. Lokasinya:
 %APPDATA%\Rainmeter\PojokKerja.waktu.txt
 ```
 
-Paket `.rmskin` tidak membawa data pengguna. Saat memindahkan skin ke komputer
-lain, salin juga berkas data yang ingin dipertahankan.
+Paket `.rmskin` tidak membawa data pengguna. Saat memindahkan skin ke komputer lain,
+salin juga berkas data yang ingin dipertahankan.
 
-## Memeriksa paket
+## Publikasi
 
-Setiap folder `release/` berisi berkas `.sha256`. Di PowerShell:
+GitHub Pages disajikan dari branch `main` folder `docs/`. Paket `.rmskin` diunggah
+ke GitHub Releases dan tidak disimpan di git.
+
+Contoh membuat rilis untuk satu skin:
 
 ```powershell
-Get-FileHash .\PapanKerja\release\PapanKerja_1.0.rmskin -Algorithm SHA256
-Get-FileHash .\PojokKerja\release\PojokKerja_1.0.rmskin -Algorithm SHA256
+gh release create bluepastel-v1.1.0 "BluePastel\release\BluePastel_1.1.0.rmskin" `
+  --title "BluePastel 1.1.0" --notes "Pemeriksa pembaruan, panel unduhan, dan pemeriksaan SHA-256."
 ```
 
-Bandingkan hasilnya dengan isi berkas `.sha256` masing-masing.
+Gunakan URL `github.io` di manifest dan tautan unduhan, termasuk setelah domain
+kustom dipasang, supaya skin versi lama tetap memeriksa alamat yang sama.

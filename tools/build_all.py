@@ -1,0 +1,44 @@
+"""Bangun ulang ketiga skin, paket .rmskin, dan situs dari satu perintah.
+
+Urutan:
+  1. generator INI masing-masing skin
+  2. patch badge/tautan pembaruan dan versi 1.1.0
+  3. paket .rmskin (termasuk panel Pegboard\\Pembaruan)
+  4. situs docs/ dan manifest pembaruan
+
+Pemakaian:
+    py tools/build_all.py
+"""
+
+from __future__ import annotations
+
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+LANGKAH = [
+    ("BluePastel: INI", ["py", str(ROOT / "BluePastel" / "source" / "scripts" / "make_skin.py")]),
+    ("Papan Kerja: papan", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_board_ini.py")]),
+    ("Papan Kerja: pengaturan", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_pengaturan_ini.py")]),
+    ("Pojok Kerja: INI", ["py", str(ROOT / "PojokKerja" / "source" / "scripts" / "build_skin.py")]),
+    ("Patch pembaruan", ["py", str(ROOT / "tools" / "patch_skins.py")]),
+    ("Paket BluePastel", ["py", str(ROOT / "BluePastel" / "source" / "scripts" / "make_rmskin.py")]),
+    ("Paket Papan Kerja", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_rmskin.py")]),
+    ("Paket Pojok Kerja", ["py", str(ROOT / "PojokKerja" / "source" / "scripts" / "make_rmskin.py")]),
+    ("Situs", ["py", str(ROOT / "tools" / "build_site.py")]),
+]
+
+
+def main() -> None:
+    for label, command in LANGKAH:
+        print(f"\n== {label} ==", flush=True)
+        hasil = subprocess.run(command, cwd=ROOT)
+        if hasil.returncode != 0:
+            raise SystemExit(f"Gagal: {label} (kode {hasil.returncode})")
+    print("\nSelesai.")
+
+
+if __name__ == "__main__":
+    main()

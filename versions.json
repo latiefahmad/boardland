@@ -16,12 +16,12 @@
       "tagline": "Papan pastel untuk hari yang tenang.",
       "description": "Kanvas biru-ungu dengan kalender, to-do, self-care, catatan, rak buku, dan hewan kecil. Semua menempel di wallpaper, tanpa jendela yang menutupi desktop.",
       "fit": "BluePastel cocok kalau kamu ingin desktop yang lapang dan warna yang lembut. Semua widget menempel di wallpaper, jadi tidak ada jendela yang menghalangi pekerjaan.",
-      "version": "1.0",
-      "released": "2026-12-03",
-      "tag": "bluepastel-v1.0",
-      "file": "BluePastel_1.0.rmskin",
-      "size": 1688509,
-      "sha256": "cf706bc19758680dd7e44b683c5f48b47aa2583b9fb9772a35bad40567877855",
+      "version": "1.1.0",
+      "released": "2026-12-04",
+      "tag": "bluepastel-v1.1.0",
+      "file": "BluePastel_1.1.0.rmskin",
+      "size": 1814807,
+      "sha256": "a5a7b9c74582412d0a452daa990a51f21f9973da86eb94594ba46e1c5d795683",
       "minRainmeter": "5.0",
       "accent": "#6f4fd1",
       "cardFeatures": [
@@ -41,6 +41,17 @@
         "Tujuh hewan dan pengaturan monitor"
       ],
       "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": [
+            "Pemeriksa pembaruan di dalam papan: label kecil muncul saat versi baru tersedia.",
+            "Panel pembaruan bersama dengan pilihan Unduh Sekarang atau Nanti.",
+            "Unduhan memakai PowerShell bawaan Windows, tanpa plugin tambahan.",
+            "Unduhan diperiksa dengan SHA-256 sebelum installer dibuka.",
+            "Data dan pengaturan di folder Rainmeter tidak ikut diganti."
+          ]
+        },
         {
           "version": "1.0",
           "date": "2026-12-03",
@@ -67,12 +78,12 @@
       "tagline": "Papan kerja ceria untuk hari yang sibuk.",
       "description": "Meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus. Terlihat seperti meja kerja yang benar-benar dipakai.",
       "fit": "Papan Kerja cocok kalau kamu suka desktop yang ramai dan hangat. Isinya banyak, tapi tersusun seperti meja yang benar-benar dipakai.",
-      "version": "1.0",
-      "released": "2026-12-03",
-      "tag": "papankerja-v1.0",
-      "file": "PapanKerja_1.0.rmskin",
-      "size": 742838,
-      "sha256": "9e36f2e4a702e8f4f850d1edf952fa0c6763205b57db9c2c645cbbb3238c07d0",
+      "version": "1.1.0",
+      "released": "2026-12-04",
+      "tag": "papankerja-v1.1.0",
+      "file": "PapanKerja_1.1.0.rmskin",
+      "size": 869114,
+      "sha256": "b382996e1ce1c531cf7354d65b174cb45bb76d62c7b55912854eb5f2b76cd6b4",
       "minRainmeter": "5.0",
       "accent": "#b94a3f",
       "cardFeatures": [
@@ -92,6 +103,17 @@
         "Progres fokus dan tugas"
       ],
       "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": [
+            "Pemeriksa pembaruan di dalam papan: label kecil muncul saat versi baru tersedia.",
+            "Panel pembaruan bersama dengan pilihan Unduh Sekarang atau Nanti.",
+            "Unduhan memakai PowerShell bawaan Windows, tanpa plugin tambahan.",
+            "Unduhan diperiksa dengan SHA-256 sebelum installer dibuka.",
+            "Data dan pengaturan di folder Rainmeter tidak ikut diganti."
+          ]
+        },
         {
           "version": "1.0",
           "date": "2026-12-03",
@@ -118,12 +140,12 @@
       "tagline": "Sudut hangat untuk menutup hari.",
       "description": "Ruangan oranye dengan akuarium, papan catatan, tugas, event, timer, dan pintasan aplikasi. Lampu meja menyala mengikuti waktu.",
       "fit": "Pojok Kerja cocok kalau kamu suka suasana hangat dan detail kecil. Ruangannya berubah dari pagi ke malam, dan lampu meja menyala saat sore.",
-      "version": "1.0",
-      "released": "2026-12-03",
-      "tag": "pojokkerja-v1.0",
-      "file": "PojokKerja_1.0.rmskin",
-      "size": 7674904,
-      "sha256": "724af73916f59351454ef514713e1b626e78ec44edbc2ec2e91f62804ab1f24e",
+      "version": "1.1.0",
+      "released": "2026-12-04",
+      "tag": "pojokkerja-v1.1.0",
+      "file": "PojokKerja_1.1.0.rmskin",
+      "size": 7801206,
+      "sha256": "7d30b97131059b461aacb863a5cbf8d403367419a77c49511d338d8d65ee79d0",
       "minRainmeter": "5.0",
       "accent": "#b25e2f",
       "cardFeatures": [
@@ -143,6 +165,17 @@
         "Pengaturan nama, latar, lampu, dan taskbar"
       ],
       "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": [
+            "Pemeriksa pembaruan di dalam papan: label kecil muncul saat versi baru tersedia.",
+            "Panel pembaruan bersama dengan pilihan Unduh Sekarang atau Nanti.",
+            "Unduhan memakai PowerShell bawaan Windows, tanpa plugin tambahan.",
+            "Unduhan diperiksa dengan SHA-256 sebelum installer dibuka.",
+            "Data dan pengaturan di folder Rainmeter tidak ikut diganti."
+          ]
+        },
         {
           "version": "1.0",
           "date": "2026-12-03",
