@@ -1,0 +1,136 @@
+"""Membuat paket .rmskin untuk BluePastel.
+
+Format .rmskin adalah berkas ZIP biasa yang diakhiri footer 16 byte:
+  int64 ukuran ZIP, uint8 flag, char[7] "RMSKIN".
+
+Isi arsip:
+  RMSKIN.ini
+  RMSKIN.bmp
+  Skins/BluePastel/...
+"""
+
+from __future__ import annotations
+
+import hashlib
+import shutil
+import struct
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+SRC = ROOT / "skin"
+BANNER = ROOT / "source" / "assets" / "rmskin.bmp"
+DIST = ROOT / "release"
+NAME = "BluePastel"
+VERSION = "1.0"
+OUT = DIST / f"BluePastel_{VERSION}.rmskin"
+
+REQUIRED = [
+    SRC / "BluePastel.ini",
+    SRC / "Hewan" / "Hewan.ini",
+    SRC / "Pengaturan" / "Pengaturan.ini",
+    SRC / "@Resources" / "Images" / "wallpaper.png",
+    SRC / "@Resources" / "Images" / "Focus" / "play.png",
+    SRC / "@Resources" / "Images" / "Focus" / "pause.png",
+    SRC / "@Resources" / "Lua" / "bluepastel.lua",
+    SRC / "@Resources" / "Lua" / "layar.lua",
+    SRC / "@Resources" / "Lua" / "kucing.lua",
+    SRC / "@Resources" / "Lua" / "papan.lua",
+    SRC / "@Resources" / "Lua" / "pengaturan.lua",
+    SRC / "@Resources" / "Scripts" / "AturTaskbar.ps1",
+    SRC / "@Resources" / "Scripts" / "BukaPanduan.ps1",
+    SRC / "@Resources" / "Scripts" / "ToggleDesktopIcons.ps1",
+    SRC / "@Resources" / "Panduan.txt",
+    SRC / "@Resources" / "Fonts" / "Fredoka-Regular.ttf",
+    SRC / "@Resources" / "Fonts" / "Fredoka-SemiBold.ttf",
+    SRC / "@Resources" / "Fonts" / "Fredoka-Bold.ttf",
+    SRC / "@Resources" / "Fonts" / "Chewy-Regular.ttf",
+    SRC / "@Resources" / "Fonts" / "Lisensi-Font.txt",
+]
+
+# Semua sprite hewan (7 hewan x 3 pose x 4 frame x 2 arah).
+REQUIRED += [
+    SRC / "@Resources" / "Images" / "Cat"
+    / f"{pet}-{action}-{frame}-{side}.png"
+    for pet in ("kucing", "rubah", "bebek", "capybara", "ayam", "hamster", "domba")
+    for action in ("idle", "walk", "run")
+    for frame in range(1, 5)
+    for side in ("kanan", "kiri")
+]
+
+
+def build_options() -> bytes:
+    text = (
+        "[rmskin]\n"
+        f"Name={NAME}\n"
+        "Author=Latief Ahmad\n"
+        f"Version={VERSION}\n"
+        "LoadType=Skin\n"
+        "Load=BluePastel\\BluePastel.ini\n"
+        "MinimumRainmeter=5.0\n"
+    )
+    return text.encode("utf-16")
+
+
+def main() -> None:
+    missing = [str(p) for p in REQUIRED if not p.is_file()]
+    if missing:
+        raise SystemExit("Berkas wajib tidak ditemukan:\n" + "\n".join(missing))
+    if not BANNER.is_file():
+        raise SystemExit(f"Banner tidak ditemukan: {BANNER}")
+
+    DIST.mkdir(parents=True, exist_ok=True)
+    tmp = DIST / f".{OUT.name}.tmp"
+    if tmp.exists():
+        tmp.unlink()
+
+    files = sorted(p for p in SRC.rglob("*") if p.is_file())
+    files = [p for p in files if "__pycache__" not in p.parts and not p.name.startswith(".")]
+
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        z.writestr("RMSKIN.ini", build_options())
+        z.write(BANNER, "RMSKIN.bmp")
+        for p in files:
+            rel = p.relative_to(SRC).as_posix()
+            z.write(p, "Skins/BluePastel/" + rel)
+
+    zip_size = tmp.stat().st_size
+    with tmp.open("ab") as f:
+        f.write(struct.pack("<qB7s", zip_size, 0, b"RMSKIN"))
+
+    if OUT.exists():
+        OUT.unlink()
+    tmp.replace(OUT)
+
+    total = OUT.stat().st_size
+    with OUT.open("rb") as f:
+        f.seek(-16, 2)
+        size, flags, key = struct.unpack("<qB7s", f.read(16))
+    if size != zip_size or flags != 0 or key.rstrip(b"\0") != b"RMSKIN":
+        raise SystemExit("Footer .rmskin tidak valid")
+    if total != zip_size + 16:
+        raise SystemExit("Ukuran berkas tidak cocok dengan footer")
+
+    with zipfile.ZipFile(OUT) as z:
+        names = z.namelist()
+        if "RMSKIN.ini" not in names:
+            raise SystemExit("RMSKIN.ini tidak ada di akar arsip")
+        if not any(n.startswith("Skins/BluePastel/") for n in names):
+            raise SystemExit("Folder skin tidak ada di arsip")
+
+    digest = hashlib.sha256(OUT.read_bytes()).hexdigest()
+    (DIST / (OUT.name + ".sha256")).write_text(
+        f"{digest}  {OUT.name}\n", encoding="ascii"
+    )
+
+    shutil.copy2(SRC / "@Resources" / "Panduan.txt", DIST / "Panduan.txt")
+
+    print(f"paket   : {OUT}")
+    print(f"zip     : {zip_size} byte")
+    print(f"total   : {total} byte ({total / 1024 / 1024:.2f} MB)")
+    print(f"berkas  : {len(files)} berkas skin + RMSKIN.ini + RMSKIN.bmp")
+    print(f"sha256  : {digest}")
+
+
+if __name__ == "__main__":
+    main()

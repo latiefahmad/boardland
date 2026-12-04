@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "generated": "2026-12-04",
+  "site": "https://latiefahmad.github.io/boardland",
+  "skins": [
+    {
+      "id": "bluepastel",
+      "name": "BluePastel",
+      "config": "BluePastel",
+      "version": "1.0",
+      "released": "2026-12-03",
+      "size": 1688509,
+      "sha256": "cf706bc19758680dd7e44b683c5f48b47aa2583b9fb9772a35bad40567877855",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/bluepastel-v1.0/BluePastel_1.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/bluepastel-v1.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/bluepastel.txt",
+      "minRainmeter": "5.0",
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-03",
+          "notes": [
+            "Rilis pertama: kalender, agenda, to-do, self-care, Focus FM, catatan, rak buku, dan hewan.",
+            "Kanvas 1920×1080 dengan skala otomatis di monitor lain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "papankerja",
+      "name": "Papan Kerja",
+      "config": "PapanKerja",
+      "version": "1.0",
+      "released": "2026-12-03",
+      "size": 742838,
+      "sha256": "9e36f2e4a702e8f4f850d1edf952fa0c6763205b57db9c2c645cbbb3238c07d0",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/papankerja-v1.0/PapanKerja_1.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/papankerja-v1.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/papankerja.txt",
+      "minRainmeter": "5.0",
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-03",
+          "notes": [
+            "Rilis pertama: jam, kalender, agenda, to-do, catatan, jurnal, timer fokus, radio fokus, polaroid, dan hewan.",
+            "Dirancang untuk 1920×1080 dengan skala Windows 100%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pojokkerja",
+      "name": "Pojok Kerja",
+      "config": "PojokKerja",
+      "version": "1.0",
+      "released": "2026-12-03",
+      "size": 7674904,
+      "sha256": "724af73916f59351454ef514713e1b626e78ec44edbc2ec2e91f62804ab1f24e",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/pojokkerja-v1.0/PojokKerja_1.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/pojokkerja-v1.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/pojokkerja.txt",
+      "minRainmeter": "5.0",
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-03",
+          "notes": [
+            "Rilis pertama: ruangan empat waktu, akuarium, tugas, event, timer, kartu berkas, aplikasi, dan buku folder.",
+            "Papan memenuhi layar dan bisa dipindah ke monitor lain."
+          ]
+        }
+      ]
+    }
+  ]
+}

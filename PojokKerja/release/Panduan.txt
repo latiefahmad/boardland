@@ -1,0 +1,227 @@
+POJOK KERJA by Latief Ahmad
+Panduan singkat
+
+Pojok Kerja adalah sudut kerja digital untuk desktop Windows. Semua data
+tersimpan otomatis di komputer kamu, tanpa akun dan tanpa internet.
+Pojok Kerja berdiri sendiri: tidak berbagi data atau gambar dengan skin
+lain. Karena memakai seluruh layar, jalankan Pojok Kerja sendiri, bukan
+bersama skin layar penuh lain.
+
+Tidak ada hewan peliharaan di Pojok Kerja. Sebagai gantinya ada akuarium
+kecil di bawah papan, lengkap dengan ikan, gelembung, dan tanaman air.
+
+--------------------------------------------------------------------
+APA SAJA YANG ADA DI POJOK?
+--------------------------------------------------------------------
+
+- Jam, tanggal, dan sapaan yang mengikuti waktu dan nama kamu.
+- Ruangan yang berubah mengikuti jam: pagi, siang, sore, dan malam.
+- Lampu meja yang menyala otomatis saat sore dan malam.
+- Akuarium kecil; ikan diberi makan di titik yang diklik.
+- Papan tugas hari ini: centang, ubah, tambah, atau hapus tugas.
+- Event: tiga acara terdekat, lengkap dengan tanggal dan jam.
+- Timer fokus: hitung mundur untuk sesi kerja.
+- Empat kartu berkas: buka berkas favorit dari meja.
+- Empat pintasan aplikasi di bangku depan.
+- Empat buku pintasan folder di kiri bawah, lengkap dengan label miring.
+- Empat papan catatan di bawah kartu berkas.
+- Kata hari ini: kalimat acak atau tulisanmu sendiri.
+- Kalkulator: membuka aplikasi Kalkulator Windows.
+- Pengaturan nama, suasana latar, lampu, akuarium, taskbar, dan durasi
+  fokus.
+
+--------------------------------------------------------------------
+CARA PAKAI
+--------------------------------------------------------------------
+
+Tugas
+  Klik kotak di kiri untuk menandai selesai atau belum.
+  Klik teks tugas untuk mengubahnya. Tekan Enter untuk menyimpan.
+  Klik tanda x di kanan untuk menghapusnya.
+  Tombol "+ tambah tugas" menambah tugas baru (maksimal 5 tugas).
+
+Event
+  Event menampilkan tiga acara terdekat.
+  Klik baris acara untuk membuka kalender dan pemilih jam.
+  Klik kanan baris acara untuk mengubah judulnya.
+  Klik tengah baris acara atau klik tanda x di kanan untuk menghapusnya.
+  Tombol "+ tambah acara" membuka kalender, lalu meminta judul.
+
+  Pilih tanggal di kalender, atur jam, lalu klik Pilih. Setelah itu
+  tulis judul acara dan tekan Enter. Acara yang tanggalnya sudah lewat
+  tidak ditampilkan di daftar Event.
+
+Timer fokus
+  Klik angka timer atau tombol hijau untuk memulai atau menjeda.
+  Klik tombol kuning untuk mengatur ulang ke durasi fokus.
+  Durasi fokus diatur di Pengaturan (5 sampai 180 menit).
+
+Kartu berkas
+  Ada empat kartu berkas, tersusun dua kali dua.
+  Klik kartu untuk membuka berkasnya. Kartu kosong membuka pemilih
+  berkas.
+  Klik kanan kartu untuk memilih atau mengganti berkas.
+  Klik tengah kartu atau klik tanda x kecil di pojok kartu untuk
+  melepas berkas dari kartu itu.
+  Kartu kosong bertuliskan "Pilih berkas" sampai kamu memilih berkas.
+  Ikon kartu mengikuti ikon berkas dari Windows.
+  Kalau ikon tidak bisa dibaca, dipakai ikon jenis berkas.
+  Berkas asli tidak dipindahkan atau diubah.
+
+Aplikasi
+  Empat ikon aplikasi ada di bangku depan.
+  Klik ikon untuk membuka aplikasi.
+  Klik kanan ikon untuk memilih aplikasi lain.
+  Klik tengah ikon untuk mengganti namanya.
+  Ikon diambil otomatis dari Windows, termasuk dari berkas .lnk.
+  Kalau ikon tidak bisa dibaca, dipakai ikon cadangan.
+  Pintasan bawaan: Browser, Berkas, Catatan, dan Pengaturan.
+
+Buku pintasan folder
+  Empat buku di kiri bawah adalah pintasan folder.
+  Label krem di punggung buku miring mengikuti bentuk buku.
+  Klik buku untuk membuka foldernya. Buku kosong membuka pemilih folder.
+  Klik kanan buku untuk memilih atau mengganti folder.
+  Klik tengah buku untuk mengosongkan pintasan.
+  Label di punggung buku mengikuti nama folder yang dipilih.
+  Pintasan bawaan: Dokumen, Unduhan, Gambar, dan Musik.
+  Buku tidak bisa digeser; posisinya tetap di atas meja.
+
+Akuarium
+  Klik titik mana pun di dalam akuarium untuk memberi makan ikan.
+  Pelet muncul di titik klik, lalu jatuh dan ikan mendekatinya.
+  Klik kanan akuarium untuk mengganti nama pada labelnya (maksimal 18
+  karakter). Nama awal: akuarium.
+  Animasi ikan dan gelembung bisa dimatikan lewat Pengaturan.
+  Saat animasi dimatikan, akuarium tetap terlihat tetapi ikan dan
+  gelembung disembunyikan.
+
+Papan catatan
+  Empat kertas di bawah kartu berkas adalah papan catatan.
+  Klik salah satu papan untuk menulis atau mengubah catatannya.
+  Tekan Enter untuk menyimpan. Setiap papan menyimpan catatan sendiri.
+  Kosongkan teks untuk mengosongkan papan itu.
+
+Kata hari ini
+  Klik kartu kata untuk memilih kalimat penyemangat secara acak.
+  Klik kanan kartu kata untuk menulis kalimat sendiri (maksimal 120
+  karakter). Ukuran huruf menyesuaikan agar tidak ada kata terpotong.
+  Kosongkan isian untuk kembali ke daftar acak.
+
+Kalkulator
+  Klik badan kalkulator untuk membuka aplikasi Kalkulator Windows.
+
+Pindah monitor
+  Klik kanan papan, buka "Custom skin actions", lalu pilih "Pindah monitor".
+  Papan berpindah ke monitor berikutnya dan diskalakan otomatis agar muat
+  penuh. Link "pindah monitor" di panel Pengaturan melakukan hal yang sama.
+  Menu "Display monitor" bawaan Rainmeter tidak dipakai karena Pojok Kerja
+  mengatur skala dan posisinya sendiri.
+  Pilihan monitor disimpan, jadi tetap dipakai setelah refresh atau
+  Rainmeter dijalankan ulang.
+  Kalau monitor tambahan dilepas, Pojok Kerja kembali ke monitor utama.
+  Panel Pengaturan ikut pindah dan tetap 100% selama layarnya cukup.
+
+Lampu
+  Klik lampu meja untuk menyalakan atau mematikannya.
+  Saat mode Otomatis, lampu menyala pada sore dan malam.
+
+--------------------------------------------------------------------
+RUANGAN DAN LAMPU
+--------------------------------------------------------------------
+
+Ruangan mengikuti jam komputer dan berganti pelan-pelan:
+
+  05.00 - 09.59  pagi
+  10.00 - 14.59  siang
+  15.00 - 17.59  sore
+  18.00 - 04.59  malam
+
+Lampu meja menyala saat sore dan malam, lalu mati pada pagi sampai
+siang. Di Pengaturan, mode lampu bisa diganti:
+
+  Otomatis   menyala saat sore dan malam, mati saat terang
+  Nyala      selalu menyala
+  Mati       selalu mati
+
+Perubahan ruangan dan lampu dibuat memudar halus, jadi tidak berkedip.
+
+--------------------------------------------------------------------
+PENGATURAN
+--------------------------------------------------------------------
+
+Klik ikon roda gigi di bagian atas papan untuk membuka pengaturan.
+
+- Nama panggilan: ubah nama yang tampil di jam dan sapaan.
+- Suasana latar: Auto, Pagi, Siang, Sore, atau Malam.
+- Lampu meja: Auto, Nyala, atau Mati.
+- Akuarium: nyalakan atau matikan animasi ikan dan gelembung.
+- Taskbar: Tampil atau Auto sembunyi (mengatur taskbar Windows asli).
+- Pindah monitor: memindahkan papan dan panel ke monitor berikutnya.
+- Timer fokus: kurangi atau tambah 5 menit (5 sampai 180 menit).
+- Buka folder data: melihat berkas data di Explorer.
+- Selesai: menyimpan perubahan dan menutup panel.
+
+Tombol x di kanan atas juga menutup panel pengaturan.
+
+--------------------------------------------------------------------
+DATA
+--------------------------------------------------------------------
+
+Data disimpan per pengguna Windows di:
+
+  %APPDATA%\Rainmeter\PojokKerja.data.lua
+
+Berkas pilihan sementara dari jendela pilih berkas, aplikasi, atau folder:
+
+  %APPDATA%\Rainmeter\PojokKerja.pilihan.txt
+
+Berkas sementara dari pemilih tanggal dan jam:
+
+  %APPDATA%\Rainmeter\PojokKerja.waktu.txt
+
+Berkas itu dibuat dan dihapus otomatis. Kalau jendela pilihan dibatalkan,
+data tidak berubah.
+
+Paket .rmskin tidak membawa berkas data. Saat dipasang di komputer lain,
+Pojok Kerja mulai dengan data contoh. Untuk memindahkan data, salin
+berkas PojokKerja.data.lua ke folder yang sama di komputer baru. Data
+bersifat opsional: tanpa berkas itu, Pojok Kerja tetap berjalan dan
+membuat data contoh baru.
+
+Jangan mengedit berkas data saat Rainmeter sedang berjalan. Untuk
+mencadangkan data, salin berkas tersebut ke tempat lain.
+
+--------------------------------------------------------------------
+TIPS DAN MASALAH UMUM
+--------------------------------------------------------------------
+
+- Jika kotak isian tidak muncul saat pertama diklik, klik sekali lagi.
+  Ini kadang terjadi setelah skin dimuat ulang.
+- Jika Pojok Kerja tertutup jendela lain, klik desktop atau tekan Win+D.
+- Jika taskbar Windows tiba-tiba tersembunyi, buka Pengaturan dan pilih
+  Tampil pada bagian Taskbar.
+- Pojok Kerja memakai seluruh layar. Jika skin layar penuh lain juga
+  aktif, nonaktifkan salah satunya supaya tidak saling menutupi.
+- Saat memilih berkas, aplikasi, atau folder, jendela pilihan Windows
+  bisa terbuka di belakang. Tekan Alt+Tab atau cek taskbar.
+- Kalau jendela pilihan ditutup, tidak ada yang berubah. Coba klik kanan
+  lagi.
+- Pojok Kerja mendeteksi monitor dan menyesuaikan zoom otomatis. Di
+  monitor 1366x768, papan memakai skala sekitar 71% agar muat penuh.
+  Gunakan "Pindah monitor" lewat klik kanan atau panel Pengaturan.
+  Kalau monitor tambahan dilepas, papan kembali ke monitor utama.
+- Data tersimpan di komputer ini. Di komputer lain angkanya mulai dari
+  contoh awal.
+- Rainmeter 5.0 atau lebih baru diperlukan.
+
+--------------------------------------------------------------------
+KREDIT
+--------------------------------------------------------------------
+
+Desain dan teks: Pojok Kerja by Latief Ahmad
+Font: Chewy (Apache License 2.0), Fredoka dan VT323 (SIL Open Font
+License 1.1). Teks lisensi lengkap ada di @Resources\Fonts\Lisensi-Font.txt.
+Dibuat dengan Rainmeter.
+
+Selamat bekerja. Sedikit-sedikit, lama-lama menjadi bukit.

@@ -1,0 +1,185 @@
+PAPAN KERJA by Latief Ahmad
+Panduan singkat
+
+Papan Kerja adalah papan kerja digital untuk desktop Windows. Semua data
+tersimpan otomatis di komputer kamu, tanpa akun. Internet hanya dipakai
+saat kamu mengimpor kalender Google atau membuka Spotify.
+
+--------------------------------------------------------------------
+APA SAJA YANG ADA DI PAPAN?
+--------------------------------------------------------------------
+
+- Jam dan tanggal, plus sapaan yang mengikuti waktu dan nama kamu.
+- Tugas hari ini: centang, ubah, atau hapus tugas.
+- Kalender dan agenda: pindah bulan, pilih tanggal, tambah acara, dan
+  impor agenda dari tautan iCal Google Calendar.
+- Radio fokus: timer 25 menit, istirahat 5 menit, atau istirahat+ 15 menit.
+- Catatan tempel: bisa ditambah, digeser, diganti warna, dan dihapus.
+- Polaroid: ganti gambarnya dengan fotomu sendiri, lengkap dengan atur
+  posisi dan zoom.
+- Jurnal: suasana hati, rasa syukur, cerita harian, dan kalender mini.
+- Panel musik: kontrol Spotify langsung dari papan.
+- Jendela langit di pojok kanan bawah: pagi, siang, sore, dan malam
+  mengikuti jam komputer.
+- Motto dan kemajuan harian.
+- Hewan piksel (Calico, Kitsune, atau Bebek) yang berjalan, berhenti,
+  dan berlari kecil di rak papan.
+
+--------------------------------------------------------------------
+CARA PAKAI
+--------------------------------------------------------------------
+
+Tugas
+  Klik kotak di kiri untuk menandai selesai.
+  Klik teks tugas untuk mengubahnya. Tekan Enter untuk menyimpan.
+  Klik tanda × di kanan untuk menghapus.
+  Tombol "+" di bawah daftar menambah tugas baru (maksimal 8).
+
+Kalender dan agenda
+  Panah kiri/kanan di atas kalender untuk pindah bulan.
+  Klik tanggal untuk memilihnya. Agenda baru akan disimpan pada tanggal
+  itu; tanggal yang sudah lewat tidak bisa dipakai.
+  Isi kolom acara di bawah, lalu klik "+".
+  Contoh penulisan: "14:30 rapat" akan dipecah menjadi jam dan judul.
+
+  Impor dari Google Calendar:
+  1. Buka Google Calendar di browser, pilih kalender yang ingin diimpor,
+     lalu buka Setelan kalender > Integrasikan kalender.
+  2. Salin "Alamat rahasia dalam format iCal" (berakhiran .ics).
+  3. Buka pengaturan Papan Kerja, klik "Impor kalender", tempel tautan,
+     lalu tekan Enter.
+  Papan mengambil acara untuk 90 hari ke depan (maksimal 250 acara).
+  Agenda yang kamu tulis sendiri tetap aman. Saat mengimpor ulang, acara
+  hasil impor sebelumnya diganti dengan yang baru. Internet hanya
+  dibutuhkan saat impor. Tombol "Hapus impor" membuang acara hasil impor.
+
+Radio fokus
+  Pilih mode fokus (25 menit), istirahat (5 menit), atau istirahat+
+  (15 menit). Tombol play memulai atau menjeda. Tombol panah memulai
+  ulang. Sesi yang selesai dihitung di kartu kemajuan.
+
+Catatan tempel
+  Klik "+ catatan tempel" di papan untuk menambah catatan.
+  Geser kartu catatan untuk memindahkannya. Posisinya diingat.
+  Klik teks untuk mengubah, klik bulatan warna untuk mengganti warna,
+  dan klik × di pojok kiri bawah untuk menghapus.
+
+Polaroid
+  Klik salah satu foto polaroid untuk memilih gambar dari komputer.
+  Foto ditampilkan utuh; ruang kosong di sekeliling foto diisi
+  warna kertas, seperti polaroid asli.
+  Klik kanan foto untuk membuka panel "atur foto". Di sana kamu bisa
+  memilih polaroid 1, 2, atau 3, menggeser posisi, memperbesar,
+  mengembalikan ke tengah, atau menghapus foto.
+  Tombol hapus perlu diklik dua kali. Setelah dihapus, ilustrasi awal
+  polaroid kembali.
+  Foto asli tidak dipindahkan atau diubah.
+
+Jurnal
+  Klik tombol "jurnal" di kanan bawah papan.
+  Pilih suasana hati, isi tiga hal yang kamu syukuri, dan tulis cerita
+  hari itu. Tekan Enter saat mengedit untuk menyimpan.
+  Gunakan "kemarin" dan "besok" untuk berpindah hari. Tanggal yang
+  belum terjadi tidak bisa dibuka.
+  Klik di luar buku atau tombol × untuk menutup jurnal.
+
+Panel musik
+  Kartu di layar TV kecil menampilkan lagu Spotify yang sedang diputar:
+  sampul, judul, artis, album, waktu, dan progres.
+  Tombol putar/jeda, sebelumnya/berikutnya, acak, dan ulangi mengontrol
+  Spotify. Klik sampul atau tombol hijau "BUKA SPOTIFY" untuk membuka
+  Spotify. Kalau aplikasi Spotify belum terpasang, Spotify Web akan dibuka.
+  Panel mengikuti sesi media Windows, jadi Spotify Web di browser juga
+  bisa tampil. Tidak perlu pengaturan tambahan.
+
+Langit
+  Jendela kecil di pojok kanan bawah mengikuti jam komputer: pagi
+  berwarna matahari terbit, siang matahari tinggi, sore matahari
+  terbenam, dan malam gelap berbintang. Tidak perlu internet atau
+  pengaturan.
+
+Motto
+  Klik kartu motto untuk mengganti kalimat penyemangat.
+
+--------------------------------------------------------------------
+PENGATURAN
+--------------------------------------------------------------------
+
+Klik ikon roda gigi di atas papan untuk membuka pengaturan.
+
+- Sapaan: ubah nama, lalu pilih otomatis mengikuti waktu, Selamat Pagi,
+  Selamat Siang, Selamat Malam, atau teks custom sendiri.
+- Buka folder data: melihat berkas data di Explorer.
+- Reset data contoh: mengembalikan tugas, agenda, catatan, jurnal, dan
+  kemajuan fokus ke contoh awal. Foto polaroid, pilihan hewan, serta
+  pengaturan desktop/taskbar tetap. Klik dua kali untuk memastikan.
+- Sembunyikan ikon desktop: membuat desktop lebih bersih. Latar papan
+  tetap terlihat. Klik lagi untuk menampilkan ikon.
+- Taskbar: bawaannya selalu tampil. Klik tombolnya untuk memilih
+  auto-hide, lalu klik lagi untuk menampilkan taskbar seperti semula.
+- Hewan: pilih Calico, Kitsune, atau Bebek yang berjalan di rak papan.
+  Pilihan tersimpan otomatis.
+- Tambah catatan: membuat slot catatan baru (maksimal 5).
+- Hapus semua catatan: menghapus seluruh catatan tempel. Klik dua
+  kali untuk memastikan.
+- Impor kalender: menempel tautan iCal publik dari Google Calendar.
+- Hapus impor: membuang acara hasil impor, agenda manual tetap ada.
+- Buka panduan: membuka berkas ini.
+- Tutup pengaturan: menutup panel.
+
+--------------------------------------------------------------------
+DATA
+--------------------------------------------------------------------
+
+Data dan kemajuan disimpan per pengguna Windows di:
+  %APPDATA%\Rainmeter\PapanKerja.data.lua
+
+Paket .rmskin tidak membawa berkas data. Jadi saat dipasang di komputer
+atau laptop lain, Papan Kerja mulai dengan data contoh dan kemajuan nol.
+Kalau ingin memindahkan data, salin berkas tersebut ke folder yang sama
+di komputer baru.
+
+Pengaturan foto polaroid disimpan di:
+  %APPDATA%\Rainmeter\PapanKerja.foto\
+
+Foto asli tetap di tempatmu. Papan hanya menyimpan salinan kecil untuk
+ditampilkan. Jangan mengedit berkas data saat Rainmeter sedang berjalan.
+Untuk mencadangkan data, salin berkas tersebut ke tempat lain.
+
+--------------------------------------------------------------------
+TIPS DAN MASALAH UMUM
+--------------------------------------------------------------------
+
+- Jika kotak isian tidak muncul saat pertama diklik, klik sekali lagi.
+  Ini kadang terjadi setelah skin dimuat ulang.
+- Jika papan tertutup jendela lain, klik desktop atau tekan Win+D.
+- Catatan tempel selalu tampil di atas papan. Geser kartunya untuk
+  mengatur posisi.
+- Jika jendela pilih foto tidak terlihat, tekan Alt+Tab atau cek taskbar.
+- Foto yang ingin digeser perlu diperbesar dulu lewat panel atur foto.
+- Jika impor kalender gagal, pastikan tautan diawali https://, berakhiran
+  .ics, dan bisa dibuka di browser. Periksa juga koneksi internet.
+- Jika panel musik kosong, pastikan Spotify sedang memutar lagu (bukan
+  dijeda) dan sesi media Windows tidak sedang dipakai aplikasi lain.
+- Kemajuan fokus dan tugas tersimpan di komputer ini. Di komputer lain
+  angkanya mulai dari nol. "Reset data contoh" mengembalikan kemajuan
+  di komputer ini ke contoh awal.
+- Papan menyesuaikan sendiri ukuran layar saat pertama dimuat. Rasio
+  papan tetap 16:9, jadi di layar yang rasionya berbeda mungkin ada tepi
+  kosong tipis. Tidak perlu mengatur apa pun.
+- Papan muncul di monitor utama. Untuk pindah ke monitor lain, buka
+  Pengaturan lalu klik "pindah monitor x/y" di bagian Desktop & Hewan,
+  atau klik kanan papan lalu pilih "Pindah monitor". Papan, panel,
+  catatan, dan hewan ikut pindah dan menyesuaikan ukuran sendiri.
+- Rainmeter 5.0 atau lebih baru diperlukan.
+
+--------------------------------------------------------------------
+KREDIT
+--------------------------------------------------------------------
+
+Desain dan teks: Papan Kerja by Latief Ahmad
+Font: Chewy (Apache License 2.0), Fredoka dan VT323 (SIL Open Font
+License 1.1). Teks lisensi lengkap ada di @Resources\Fonts\Lisensi-Font.txt.
+Dibuat dengan Rainmeter.
+
+Selamat bekerja. Sedikit-sedikit, lama-lama menjadi bukit.

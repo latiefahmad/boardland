@@ -1,0 +1,19 @@
+﻿[Variables]
+WarnaTinta=42,29,20,255
+WarnaRedup=122,106,92,255
+WarnaKoral=217,107,95,255
+WarnaKoralTua=176,88,76,255
+WarnaKoralMuda=240,179,168,255
+WarnaSage=111,139,90,255
+WarnaSageTua=109,137,89,255
+WarnaSageMuda=214,226,196,255
+WarnaMentega=245,217,139,255
+WarnaMentegaTua=181,137,47,255
+WarnaKertas=255,250,240,255
+WarnaKrem=255,247,232,255
+WarnaPeach=229,205,180,255
+WarnaCoklat=107,76,54,255
+FontJudul=Chewy
+FontIsi=Fredoka
+FontTebal=Fredoka Bold
+FontAngka=VT323

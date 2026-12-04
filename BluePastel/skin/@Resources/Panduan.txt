@@ -1,0 +1,180 @@
+BLUEPASTEL
+Papan kerja pastel biru untuk desktop
+oleh Latief Ahmad
+
+============================================================
+APA INI?
+============================================================
+BluePastel adalah papan kerja di desktop dengan nuansa pastel
+biru-ungu. Semua widget menempel pada wallpaper sehingga terlihat
+seperti satu dashboard: tanggal dan jam, kata-kata hari ini, to-do,
+self-care, kalender dan agenda, Focus FM, toples hari ini, catatan,
+rak buku, dan hewan kecil yang berjalan di atas rak.
+
+BluePastel memakai kanvas 1920x1080 dan menyesuaikan skala sendiri
+di monitor lain. Papan berada di lapisan desktop, jadi taskbar dan
+jendela lain tetap berada di atasnya.
+
+============================================================
+CARA MEMAKAI
+============================================================
+Klik kanan pada papan:
+  - Pindah monitor
+  - Buka pengaturan
+  - Muat ulang papan
+
+Kepala papan
+  Tanggal, jam, dan sapaan diperbarui otomatis. Nama dan sapaan
+  diatur dari panel pengaturan.
+
+Kata-kata hari ini
+  - Klik teks untuk menulis atau mengganti kata-kata.
+  - Klik sumber di bawahnya untuk menulis sumber atau catatan.
+  - Klik tombol "riwayat" untuk kembali ke kata-kata sebelumnya.
+  - Riwayat menyimpan sampai 20 kata-kata terakhir.
+
+To-do hari ini
+  - Klik kotak di kiri untuk menandai selesai.
+  - Klik teks tugas untuk mengubahnya.
+  - Klik tanda × untuk menghapus.
+  - Klik "tambah tugas..." atau tombol + untuk tugas baru.
+  - Ada 7 baris tugas yang bisa ditampilkan.
+
+Self-care
+  - Klik gelas air untuk mengisi sampai gelas itu. Klik gelas
+    yang sama lagi untuk mengurangi satu gelas.
+  - Klik kotak kebiasaan untuk menandai empat kebiasaan: Mandi
+    Pagi, Gym / Lari, Makan Siang, dan Tidur Cukup.
+  - Klik "ubah" di kanan nama kebiasaan untuk mengganti namanya.
+  - Klik "atur & riwayat" untuk membuka pengaturan.
+
+Kalender dan agenda
+  - Klik panah kiri/kanan untuk pindah bulan.
+  - Klik tanggal untuk memilih hari. Hari ini berwarna ungu,
+    akhir pekan berwarna merah, dan tanggal terpilih diberi
+    lingkaran ungu.
+  - Titik kecil menandakan tanggal yang punya agenda.
+  - Klik jam untuk memilih jam dan menit dari daftar, lalu klik
+    "simpan". Tidak perlu mengetik. Klik kolom "tambah agenda..."
+    untuk menyiapkan judul, lalu klik tombol +.
+  - Klik teks agenda untuk mengubah, klik × untuk menghapus.
+  - Jika agenda lebih dari dua, klik indikator halaman di kanan
+    judul "agenda hari ini" untuk melihat halaman berikutnya.
+
+Focus FM
+  - Pilih mode fokus, rehat, atau rehat lama.
+  - Klik tombol play untuk mulai atau jeda.
+  - Klik "ulang" untuk mengembalikan durasi mode aktif.
+  - Klik "lewat" untuk pindah ke mode berikutnya.
+  - Setiap sesi fokus yang selesai menambah jumlah sesi dan
+    menit fokus di "toples hari ini".
+
+Toples hari ini
+  - Menampilkan jumlah sesi fokus, menit fokus, dan tugas yang
+    selesai hari ini.
+  - Botol terisi sesuai jumlah gelas air yang diminum.
+
+Catatan
+  - Klik catatan untuk menulis atau mengubah isinya.
+  - Klik kanan catatan untuk mengganti warna.
+  - Klik × untuk menghapus.
+  - Klik "+ buku" untuk catatan bergaya buku, atau "+ sticky"
+    untuk catatan tempel.
+  - Ada 8 slot catatan dalam dua baris.
+
+Hewan
+  - Calico, Kitsune, Bebek, Capybara, Ayam, Hamster, atau Domba
+    berjalan di atas rak buku.
+  - Pilih hewan dari panel pengaturan.
+
+============================================================
+PENGATURAN
+============================================================
+Buka dari klik kanan > Buka pengaturan, atau klik "atur &
+riwayat" di kartu self-care.
+
+  Sapaan
+    - Nama panggilan.
+    - Mode sapaan: Auto, Pagi, Siang, Sore, Malam, atau Custom.
+    - Contoh sapaan langsung diperbarui.
+
+  Tampilan
+    - Pindah monitor: memindahkan papan, panel pengaturan, dan
+      hewan ke monitor berikutnya. Pilihan monitor diingat.
+    - Taskbar: tampil atau auto-hide.
+    - Ikon desktop: tampil atau sembunyikan.
+
+  Fokus & hewan
+    - Durasi fokus 5-180 menit (kelipatan 5).
+    - Pilih Calico, Kitsune, Bebek, Capybara, Ayam, Hamster, atau
+      Domba.
+
+  Data
+    - Buka data: membuka folder data di Explorer.
+    - Reset data: klik dua kali untuk mengembalikan data contoh.
+      Pilihan monitor, hewan, sapaan, dan pengaturan desktop
+      tetap dipertahankan.
+    - Panduan: membuka berkas ini.
+
+  Selesai menutup panel.
+
+============================================================
+MONITOR
+============================================================
+BluePastel menghitung skala dari area kerja monitor yang dipilih.
+Papan selalu muat penuh dan dipusatkan. Saat monitor dipindah,
+semua bagian ikut berpindah tanpa perlu install ulang:
+  - papan utama
+  - panel pengaturan
+  - hewan
+
+Pilihan monitor disimpan di data pengguna dan diterapkan lagi
+setiap skin dimuat. Jika nomor monitor berubah karena kabel atau
+driver, BluePastel kembali ke monitor utama secara aman.
+
+============================================================
+DATA
+============================================================
+Data disimpan di:
+  %APPDATA%\Rainmeter\BluePastel.data.lua
+
+Berkas ini menyimpan tugas, agenda, catatan, kata-kata, air,
+kebiasaan, sesi fokus, sapaan, hewan, dan pilihan monitor. Jangan
+mengeditnya saat Rainmeter berjalan. Untuk backup, tutup Rainmeter
+lalu salin berkas tersebut.
+
+Berkas status taskbar:
+  %APPDATA%\Rainmeter\BluePastel.taskbar
+
+============================================================
+PEMECAHAN MASALAH
+============================================================
+Papan tidak muncul:
+  - Pastikan Rainmeter berjalan.
+  - Klik kanan ikon Rainmeter di tray > Refresh all.
+  - Buka Rainmeter > Skins > BluePastel > BluePastel.ini.
+
+Teks atau ikon tidak rapi:
+  - Pastikan font Fredoka dan Chewy ada di
+    BluePastel\@Resources\Fonts.
+  - Muat ulang papan dari menu klik kanan.
+
+Papan pindah sendiri:
+  - BluePastel mengikuti pilihan monitor yang tersimpan. Buka
+    pengaturan > Pindah monitor untuk memilih monitor lain.
+
+Taskbar tertutup:
+  - Papan memang berada di lapisan desktop. Jika taskbar masih
+    tertutup, buka pengaturan > Taskbar > tampil.
+
+Data hilang:
+  - Periksa %APPDATA%\Rainmeter\BluePastel.data.lua.
+  - Jika ada backup, salin kembali saat Rainmeter tertutup.
+
+Log:
+  %APPDATA%\Rainmeter\Rainmeter.log
+
+============================================================
+TERIMA KASIH
+============================================================
+Selamat bekerja dengan tenang. Semoga hari-harimu lebih ringan.

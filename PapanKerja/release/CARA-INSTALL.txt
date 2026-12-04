@@ -1,0 +1,202 @@
+PAPAN KERJA 1.0
+Cara memasang di komputer atau laptop lain
+====================================================================
+
+Untuk pemasangan baru (fresh install), kamu hanya perlu:
+
+  1. Rainmeter 5.0 atau lebih baru
+  2. Berkas PapanKerja_1.0.rmskin
+
+Tidak perlu membawa folder proyek D:\Pegboard, berkas data, atau foto.
+Paket .rmskin sudah berisi seluruh skin, font, gambar, dan skrip.
+
+Berkas PapanKerja_1.0.rmskin.sha256 hanya untuk memeriksa keutuhan
+paket (opsional). Berkas PapanKerja.data.lua dan folder PapanKerja.foto
+hanya diperlukan kalau kamu ingin memindahkan data lama.
+
+--------------------------------------------------------------------
+1. SIAPKAN RAINMETER
+--------------------------------------------------------------------
+
+1. Buka https://www.rainmeter.net/ di komputer baru.
+2. Unduh dan pasang Rainmeter 5.0 atau lebih baru.
+3. Gunakan Windows 10/11 64-bit.
+4. Tidak perlu plugin, akun, atau API key tambahan.
+
+Kalau Rainmeter sudah terpasang tetapi versinya masih 4.x, perbarui
+dulu. Paket ini meminta Minimal Rainmeter 5.0.
+
+--------------------------------------------------------------------
+2. SALIN PAKET
+--------------------------------------------------------------------
+
+Salin PapanKerja_1.0.rmskin ke komputer baru lewat flashdisk, Google
+Drive, atau cara lain. Taruh dulu di Desktop atau folder Downloads.
+
+Kalau installer menolak menjalankan paket dari flashdisk atau folder
+jaringan, salin dulu berkasnya ke folder lokal.
+
+--------------------------------------------------------------------
+3. PASANG SKIN
+--------------------------------------------------------------------
+
+1. Klik dua kali PapanKerja_1.0.rmskin.
+2. Jendela Rainmeter Skin Installer akan terbuka.
+3. Biarkan opsi "Load skin after installation" / "Muat skin setelah
+   pemasangan" tercentang.
+4. Klik Install / Pasang.
+5. Tunggu sampai selesai.
+
+Kalau Windows SmartScreen muncul:
+
+  Windows protected your PC -> More info -> Run anyway
+
+Paket ini tidak ditandatangani secara digital, jadi peringatan itu
+wajar.
+
+Kalau klik dua kali tidak membuka installer:
+
+  - Klik kanan berkas -> Open with -> Rainmeter.
+  - Kalau tetap gagal, pasang ulang Rainmeter agar asosiasi berkas
+    .rmskin kembali normal.
+
+--------------------------------------------------------------------
+4. PASTIKAN PAPAN MUNCUL
+--------------------------------------------------------------------
+
+Setelah instalasi, papan biasanya langsung tampil di desktop.
+
+Kalau tidak muncul:
+
+  1. Klik kanan ikon Rainmeter di tray.
+  2. Pilih Skins -> PapanKerja -> PapanKerja.ini.
+  3. Atau buka Manage, pilih PapanKerja, lalu klik Load.
+
+Papan berada di lapisan desktop. Kalau tertutup jendela lain, tekan
+Win + D atau klik area kosong desktop.
+
+--------------------------------------------------------------------
+5. CEK KEUTUHAN PAKET (OPSIONAL)
+--------------------------------------------------------------------
+
+Buka PowerShell di folder tempat PapanKerja_1.0.rmskin disimpan, lalu
+jalankan:
+
+  Get-FileHash .\PapanKerja_1.0.rmskin -Algorithm SHA256
+
+Bandingkan hasilnya dengan isi PapanKerja_1.0.rmskin.sha256:
+
+  c931e660289687f1d6bb3876612128f7db8e570866d1abc6fea7cff307506452
+
+Angka ini khusus untuk paket versi ini. Kalau paket dibangun ulang,
+checksum-nya akan berubah.
+
+--------------------------------------------------------------------
+6. PINDAHKAN DATA LAMA (OPSIONAL)
+--------------------------------------------------------------------
+
+Lewati bagian ini kalau ingin mulai baru. Pemasangan baru otomatis
+memakai data contoh dan progres nol.
+
+Data disimpan per pengguna Windows di:
+
+  %APPDATA%\Rainmeter\PapanKerja.data.lua
+
+Foto polaroid disimpan di:
+
+  %APPDATA%\Rainmeter\PapanKerja.foto\
+
+Di komputer lama:
+
+  1. Klik kanan ikon Rainmeter di tray -> Exit.
+  2. Buka %APPDATA%\Rainmeter\.
+  3. Salin PapanKerja.data.lua dan folder PapanKerja.foto\.
+     Folder foto hanya perlu disalin kalau kamu pernah memasang foto
+     polaroid sendiri.
+
+Di komputer baru:
+
+  1. Pasang skinnya dulu seperti langkah di atas.
+  2. Tutup Rainmeter lewat tray -> Exit.
+  3. Buka %APPDATA%\Rainmeter\.
+  4. Tempel PapanKerja.data.lua dan folder PapanKerja.foto\.
+     Kalau ada nama yang sama, pilih Replace/Merge.
+  5. Jalankan Rainmeter lagi.
+
+Catatan:
+
+  - Jangan menyalin data saat Rainmeter sedang berjalan.
+  - Kalau hanya menyalin berkas data, foto polaroid tidak ikut.
+  - Pengaturan sembunyikan ikon desktop dan taskbar juga tersimpan
+    di data. Ubah lagi lewat panel pengaturan kalau perlu.
+  - Tombol "Buka folder data" di panel pengaturan membuka folder
+    %APPDATA%\Rainmeter\.
+  - Untuk mengembalikan data contoh: pengaturan -> Reset data contoh.
+    Foto, hewan, dan pengaturan desktop/taskbar tetap dipertahankan.
+
+--------------------------------------------------------------------
+7. SETELAH TERPASANG
+--------------------------------------------------------------------
+
+- Papan menyesuaikan ukuran layar otomatis. Desain dasar 1920 x 1080;
+  pada layar non-16:9 akan ada tepi kosong tipis.
+- Pindah monitor: buka Pengaturan, klik "pindah monitor x/y" di bagian
+  Desktop & Hewan, atau klik kanan papan lalu pilih "Pindah monitor".
+  Semua panel, catatan, dan hewan ikut pindah. Pilihan diingat.
+- Spotify: kalau aplikasi Spotify desktop terpasang, panel membaca
+  metadata dari Windows. Kalau belum, tombol BUKA SPOTIFY membuka
+  Spotify Web di browser.
+- Panduan lengkap: panel pengaturan -> Buka panduan.
+- Data dan kemajuan tersimpan otomatis. Tidak ada akun, server, atau
+  telemetri.
+
+--------------------------------------------------------------------
+8. KALAU ADA MASALAH
+--------------------------------------------------------------------
+
+Paket .rmskin tidak mau terbuka
+  Klik kanan -> Open with -> Rainmeter. Kalau tetap gagal, pasang
+  ulang Rainmeter agar asosiasi berkas diperbaiki.
+
+Skin tidak muncul
+  Rainmeter tray -> Skins -> PapanKerja -> PapanKerja.ini.
+
+Papan tertutup jendela lain
+  Tekan Win + D atau klik area kosong desktop.
+
+Font terlihat berbeda
+  Tutup Rainmeter, lalu jalankan lagi. Rainmeter memuat font dari
+  @Resources\Fonts saat skin dimuat.
+
+Data lama tidak terbaca
+  Pastikan Rainmeter sudah ditutup saat menyalin berkas. Nama berkas
+  harus tepat PapanKerja.data.lua.
+
+Ikon desktop hilang
+  Panel pengaturan -> tampilkan ikon desktop, atau klik kanan desktop
+  -> View -> Show desktop icons.
+
+Taskbar auto-hide
+  Panel pengaturan -> Taskbar -> tampilkan kembali.
+
+--------------------------------------------------------------------
+9. MENGHAPUS SKIN
+--------------------------------------------------------------------
+
+1. Klik kanan ikon Rainmeter di tray -> Manage.
+2. Pilih PapanKerja, klik Unload.
+3. Tutup Rainmeter.
+4. Hapus folder:
+
+     %USERPROFILE%\Documents\Rainmeter\Skins\PapanKerja
+
+5. Kalau ingin menghapus data juga, hapus:
+
+     %APPDATA%\Rainmeter\PapanKerja.data.lua
+     %APPDATA%\Rainmeter\PapanKerja.foto\
+
+Menghapus skin tidak otomatis menghapus foto asli di folder asalmu.
+
+--------------------------------------------------------------------
+Papan Kerja 1.0 - Latief Ahmad
+Paket: PapanKerja_1.0.rmskin (740.456 byte)

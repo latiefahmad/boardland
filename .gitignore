@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Hasil uji tangkapan layar
+site/qa/
+
+# Paket rilis tidak disimpan di git; unggah ke GitHub Releases.
+*/release/*.rmskin
+*/release/*.rmskin.sha256
+*/release/*.tmp
+
+# Berkas sementara lain
+*.log
+Thumbs.db
+desktop.ini

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "site": {
+    "title": "Pegboard",
+    "baseUrl": "https://latiefahmad.github.io/boardland",
+    "repoUrl": "https://github.com/latiefahmad/boardland",
+    "releasesUrl": "https://github.com/latiefahmad/boardland/releases",
+    "rainmeterUrl": "https://www.rainmeter.net/",
+    "updated": "2026-12-04"
+  },
+  "skins": [
+    {
+      "id": "bluepastel",
+      "name": "BluePastel",
+      "config": "BluePastel",
+      "tagline": "Papan pastel untuk hari yang tenang.",
+      "description": "Kanvas biru-ungu dengan kalender, to-do, self-care, catatan, rak buku, dan hewan kecil. Semua menempel di wallpaper, tanpa jendela yang menutupi desktop.",
+      "fit": "BluePastel cocok kalau kamu ingin desktop yang lapang dan warna yang lembut. Semua widget menempel di wallpaper, jadi tidak ada jendela yang menghalangi pekerjaan.",
+      "version": "1.0",
+      "released": "2026-12-03",
+      "tag": "bluepastel-v1.0",
+      "file": "BluePastel_1.0.rmskin",
+      "size": 1688509,
+      "sha256": "cf706bc19758680dd7e44b683c5f48b47aa2583b9fb9772a35bad40567877855",
+      "minRainmeter": "5.0",
+      "accent": "#6f4fd1",
+      "cardFeatures": [
+        "Kalender bulanan dan agenda harian",
+        "To-do, self-care, dan catatan",
+        "Focus FM dan toples progres",
+        "Tujuh hewan yang berjalan di rak"
+      ],
+      "features": [
+        "Kalender bulanan dan agenda harian",
+        "Tujuh baris to-do dengan centang dan hapus",
+        "Pelacak air minum dan empat kebiasaan",
+        "Kata-kata hari ini dengan riwayat 20 entri",
+        "Focus FM dengan mode fokus dan rehat",
+        "Toples progres untuk sesi, menit, dan tugas",
+        "Rak buku, catatan tempel, dan riwayat",
+        "Tujuh hewan dan pengaturan monitor"
+      ],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-03",
+          "notes": [
+            "Rilis pertama: kalender, agenda, to-do, self-care, Focus FM, catatan, rak buku, dan hewan.",
+            "Kanvas 1920×1080 dengan skala otomatis di monitor lain."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/bluepastel-800.webp",
+        "full": "assets/img/bluepastel.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1363,
+        "fullHeight": 767,
+        "alt": "BluePastel: papan pastel biru-ungu dengan kalender, to-do, self-care, rak buku, dan catatan."
+      }
+    },
+    {
+      "id": "papankerja",
+      "name": "Papan Kerja",
+      "config": "PapanKerja",
+      "tagline": "Papan kerja ceria untuk hari yang sibuk.",
+      "description": "Meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus. Terlihat seperti meja kerja yang benar-benar dipakai.",
+      "fit": "Papan Kerja cocok kalau kamu suka desktop yang ramai dan hangat. Isinya banyak, tapi tersusun seperti meja yang benar-benar dipakai.",
+      "version": "1.0",
+      "released": "2026-12-03",
+      "tag": "papankerja-v1.0",
+      "file": "PapanKerja_1.0.rmskin",
+      "size": 742838,
+      "sha256": "9e36f2e4a702e8f4f850d1edf952fa0c6763205b57db9c2c645cbbb3238c07d0",
+      "minRainmeter": "5.0",
+      "accent": "#b94a3f",
+      "cardFeatures": [
+        "Jam, sapaan, dan kalender",
+        "Agenda, to-do, dan catatan tempel",
+        "Jurnal, polaroid, dan timer fokus",
+        "Tiga hewan peliharaan"
+      ],
+      "features": [
+        "Jam, tanggal, dan sapaan",
+        "Kalender bulanan dan agenda",
+        "To-do harian dan catatan tempel",
+        "Jurnal dengan halaman sendiri",
+        "Timer fokus dan tombol Spotify",
+        "Polaroid dan foto favorit",
+        "Tiga hewan: kucing, rubah, bebek",
+        "Progres fokus dan tugas"
+      ],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-03",
+          "notes": [
+            "Rilis pertama: jam, kalender, agenda, to-do, catatan, jurnal, timer fokus, radio fokus, polaroid, dan hewan.",
+            "Dirancang untuk 1920×1080 dengan skala Windows 100%."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/papankerja-800.webp",
+        "full": "assets/img/papankerja.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1600,
+        "fullHeight": 900,
+        "alt": "Papan Kerja: papan mustard dengan tugas, kalender, radio fokus, catatan tempel, dan polaroid."
+      }
+    },
+    {
+      "id": "pojokkerja",
+      "name": "Pojok Kerja",
+      "config": "PojokKerja",
+      "tagline": "Sudut hangat untuk menutup hari.",
+      "description": "Ruangan oranye dengan akuarium, papan catatan, tugas, event, timer, dan pintasan aplikasi. Lampu meja menyala mengikuti waktu.",
+      "fit": "Pojok Kerja cocok kalau kamu suka suasana hangat dan detail kecil. Ruangannya berubah dari pagi ke malam, dan lampu meja menyala saat sore.",
+      "version": "1.0",
+      "released": "2026-12-03",
+      "tag": "pojokkerja-v1.0",
+      "file": "PojokKerja_1.0.rmskin",
+      "size": 7674904,
+      "sha256": "724af73916f59351454ef514713e1b626e78ec44edbc2ec2e91f62804ab1f24e",
+      "minRainmeter": "5.0",
+      "accent": "#b25e2f",
+      "cardFeatures": [
+        "Ruangan yang berubah mengikuti waktu",
+        "Tugas, event, dan kata hari ini",
+        "Akuarium dan pintasan aplikasi",
+        "Empat buku pintasan folder"
+      ],
+      "features": [
+        "Ruangan pagi, siang, sore, dan malam",
+        "Jam, tanggal, dan sapaan",
+        "Tugas, event, dan kata hari ini",
+        "Akuarium yang bisa diberi makan",
+        "Empat kartu berkas dan empat aplikasi",
+        "Empat buku pintasan folder",
+        "Timer fokus dan kalkulator",
+        "Pengaturan nama, latar, lampu, dan taskbar"
+      ],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-03",
+          "notes": [
+            "Rilis pertama: ruangan empat waktu, akuarium, tugas, event, timer, kartu berkas, aplikasi, dan buku folder.",
+            "Papan memenuhi layar dan bisa dipindah ke monitor lain."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/pojokkerja-800.webp",
+        "full": "assets/img/pojokkerja.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1600,
+        "fullHeight": 900,
+        "alt": "Pojok Kerja: ruangan oranye hangat dengan akuarium, papan catatan, tugas, dan lampu meja."
+      }
+    }
+  ]
+}
