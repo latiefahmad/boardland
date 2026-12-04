@@ -1,6 +1,6 @@
 version=1.1.0
 url=https://github.com/latiefahmad/boardland/releases/download/bluepastel-v1.1.0/BluePastel_1.1.0.rmskin
-sha256=a5a7b9c74582412d0a452daa990a51f21f9973da86eb94594ba46e1c5d795683
-size=1814807
+sha256=1fb18069749a80e914fa7ec34d50e5180b9d5a73033bbe55e0f151604766b6a5
+size=1814855
 notes=https://github.com/latiefahmad/boardland/releases/tag/bluepastel-v1.1.0
 highlight=Kanvas biru-ungu dengan kalender, to-do, self-care, catatan, rak buku, dan hewan kecil. Semua menempel di wallpaper, tanpa jendela yang menutupi desktop.

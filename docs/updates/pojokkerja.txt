@@ -1,6 +1,6 @@
 version=1.1.0
 url=https://github.com/latiefahmad/boardland/releases/download/pojokkerja-v1.1.0/PojokKerja_1.1.0.rmskin
-sha256=7d30b97131059b461aacb863a5cbf8d403367419a77c49511d338d8d65ee79d0
-size=7801206
+sha256=7340c79c68963f33cfb7604855778569cee9ea520e97ecccd0c61528bcf66c3d
+size=7801254
 notes=https://github.com/latiefahmad/boardland/releases/tag/pojokkerja-v1.1.0
 highlight=Ruangan oranye dengan akuarium, papan catatan, tugas, event, timer, dan pintasan aplikasi. Lampu meja menyala mengikuti waktu.

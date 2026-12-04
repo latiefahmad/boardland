@@ -19,6 +19,7 @@ local status = {}
 local remote = nil
 local sibuk = false
 local mulaiUnduh = 0
+local tutupPada = 0
 local siap = false
 
 local function siapkan()
@@ -268,6 +269,7 @@ function Mulai()
   status = bacaStatus()
   remote = nil
   sibuk = false
+  tutupPada = 0
   pakaiAksen(status.accent)
   set('MeterSub', 'Text', status.name or 'Pegboard')
   aturPosisi()
@@ -362,6 +364,7 @@ local function selesaikanUnduhan()
     tombolUtama('Tutup', 'Tutup()')
     tombolKedua('', '', false)
     SKIN:Bang('!ZPos', '0')
+    tutupPada = os.time() + 4
   else
     tampilGagalUnduh(hasil.message or 'Berkas tidak berhasil diunduh.')
     return true
@@ -401,6 +404,7 @@ function Unduh()
   end
   os.remove(RESULT)
   sibuk = true
+  tutupPada = 0
   mulaiUnduh = os.time()
   set('MeterJudulBaru', 'Text', 'Mengunduh ' .. remote.version)
   set('MeterVersi', 'Text', status.version and ('Kamu memakai ' .. status.version) or '')
@@ -415,6 +419,11 @@ end
 
 function Update()
   siapkan()
+  if tutupPada > 0 and os.time() >= tutupPada then
+    tutupPada = 0
+    Tutup()
+    return
+  end
   if not sibuk then return end
   if selesaikanUnduhan() then return end
   if os.time() - mulaiUnduh > 180 then
