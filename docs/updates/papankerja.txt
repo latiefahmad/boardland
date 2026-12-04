@@ -1,6 +1,6 @@
-version=1.1.0
-url=https://github.com/latiefahmad/boardland/releases/download/papankerja-v1.1.0/PapanKerja_1.1.0.rmskin
-sha256=c14929265bbd1a6b61b54007733be46e51439791a8050936c8c5e20b9f4d024c
-size=869127
-notes=https://github.com/latiefahmad/boardland/releases/tag/papankerja-v1.1.0
-highlight=Meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus. Terlihat seperti meja kerja yang benar-benar dipakai.
+version=1.1.1
+url=https://github.com/latiefahmad/boardland/releases/download/papankerja-v1.1.1/PapanKerja_1.1.1.rmskin
+sha256=bcd8d74d4f4c9f31d9b73ce873148f4ea5eda2771cb91af6cae1fdea373c454e
+size=875552
+notes=https://github.com/latiefahmad/boardland/releases/tag/papankerja-v1.1.1
+highlight=Lisensi seragam, skala monitor, dan panel pembaruan yang tetap rapi.

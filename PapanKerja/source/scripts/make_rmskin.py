@@ -65,6 +65,8 @@ REQUIRED = [
     SRC / "@Resources" / "Scripts" / "AturTaskbar.ps1",
     SRC / "@Resources" / "Scripts" / "BukaPanduan.ps1",
     SRC / "@Resources" / "Panduan.txt",
+    SRC / "@Resources" / "Lisensi.txt",
+    SRC / "@Resources" / "Fonts" / "Lisensi-Font.txt",
 ]
 
 # Semua sprite hewan (3 hewan x 3 pose x 4 frame x 2 arah) wajib ikut paket.
@@ -94,7 +96,7 @@ def build_options() -> bytes:
         f"Version={VERSION}\n"
         "LoadType=Skin\n"
         "Load=PapanKerja\\PapanKerja.ini\n"
-        "MinimumRainmeter=5.0\n"
+        "MinimumRainmeter=4.5.28\n"
     )
     return text.encode("utf-16")
 

@@ -1,4 +1,4 @@
-"""Pasang badge dan tautan pembaruan ke tiga skin Pegboard.
+"""Pasang badge dan tautan pembaruan ke semua skin BoardLand.
 
 Skrip ini dijalankan setelah generator INI dan sebelum pembuatan
 .rmskin. Semua INI tetap UTF-16LE; blok yang ditulis memakai penanda
@@ -140,6 +140,13 @@ def patch_metadata(text: str, version: str) -> str:
     if not match:
         raise SystemExit("Seksi [Metadata] tidak ditemukan")
     body = re.sub(r"(?m)^Version=.*$", f"Version={version}", match.group(1), count=1)
+    if not re.search(r"(?m)^License=", body):
+        body = re.sub(
+            r"(?m)^(Author=.*)$",
+            r"\1\nLicense=CC BY-NC 4.0",
+            body,
+            count=1,
+        )
     return text[:match.start(1)] + body + text[match.end(1):]
 
 
@@ -303,6 +310,14 @@ def patch_skin(skin_id: str, meta: dict) -> None:
 
     for nama in ("pembaruan_badge.lua", "pembaruan_pemicu.lua"):
         shutil.copy2(SHARED / nama, dir_skin / "@Resources" / "Lua" / nama)
+
+    # Lisensi skin dan font dipasang ulang setiap build agar semua paket
+    # membawa teks yang sama, termasuk setelah generator menimpa aset.
+    shutil.copy2(ROOT / "shared" / "Lisensi-Skin.txt", dir_skin / "@Resources" / "Lisensi.txt")
+    shutil.copy2(
+        ROOT / "shared" / "Lisensi-Font.txt",
+        dir_skin / "@Resources" / "Fonts" / "Lisensi-Font.txt",
+    )
 
     print(f"{meta['name']}: {version}, badge di {meta['badge']['x']},{meta['badge']['y']}")
 

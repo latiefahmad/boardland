@@ -171,15 +171,16 @@ TIPS DAN MASALAH UMUM
   Pengaturan lalu klik "pindah monitor x/y" di bagian Desktop & Hewan,
   atau klik kanan papan lalu pilih "Pindah monitor". Papan, panel,
   catatan, dan hewan ikut pindah dan menyesuaikan ukuran sendiri.
-- Rainmeter 5.0 atau lebih baru diperlukan.
+- Rainmeter 4.5.28 atau lebih baru diperlukan.
 
 --------------------------------------------------------------------
 KREDIT
 --------------------------------------------------------------------
 
-Desain dan teks: Papan Kerja by Latief Ahmad
+Desain dan teks: Papan Kerja by Latief Ahmad, bagian dari BoardLand.
+Lisensi skin: CC BY-NC 4.0. Teks lengkap ada di @Resources\Lisensi.txt.
 Font: Chewy (Apache License 2.0), Fredoka dan VT323 (SIL Open Font
-License 1.1). Teks lisensi lengkap ada di @Resources\Fonts\Lisensi-Font.txt.
+License 1.1). Teks lisensi font ada di @Resources\Fonts\Lisensi-Font.txt.
 Dibuat dengan Rainmeter.
 
 Selamat bekerja. Sedikit-sedikit, lama-lama menjadi bukit.

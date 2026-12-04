@@ -1,15 +1,27 @@
-# Pegboard
+# BoardLand
 
-Tiga skin Rainmeter untuk desktop Windows:
+Koleksi skin Rainmeter untuk desktop Windows:
 
-- **BluePastel** - papan pastel biru-ungu dengan kalender, to-do, self-care, catatan, rak buku, dan hewan kecil.
+- **BluePastel** - papan pastel biru-ungu dengan kalender, to-do, self-care, catatan, dan rak buku.
 - **Papan Kerja** - meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus.
 - **Pojok Kerja** - sudut meja hangat dengan akuarium, papan catatan, tugas, dan lampu meja.
 
 Situs: <https://latiefahmad.github.io/boardland/>  
 Rilis: <https://github.com/latiefahmad/boardland/releases>
 
-Semua skin memakai Rainmeter 5.0 atau lebih baru. Tidak perlu akun dan tidak ada langganan.
+Semua skin memakai Rainmeter 4.5.28 atau lebih baru. Tidak perlu akun dan tidak ada langganan. Seluruh skin dilisensikan CC BY-NC 4.0.
+
+## Lisensi
+
+Desain, teks, dan gambar skin dilisensikan di bawah
+[Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)
+(CC BY-NC 4.0). Kamu boleh memakai, menyalin, dan mengubah skin untuk
+keperluan pribadi atau nonkomersial dengan mencantumkan kredit. Penggunaan
+komersial memerlukan izin. Teks lengkap ada di `shared/Lisensi-Skin.txt`
+dan di dalam setiap paket sebagai `@Resources\Lisensi.txt`.
+
+Font yang disertakan memiliki lisensi masing-masing. Lihat
+`@Resources\Fonts\Lisensi-Font.txt` di dalam paket.
 
 ## Isi repo
 
@@ -41,7 +53,7 @@ py tools\build_all.py
 ```
 
 Perintah itu menjalankan generator INI, memasang badge/tautan pembaruan, membungkus
-ketiga `.rmskin`, lalu membangun ulang `docs/` dan manifest di `docs/updates/`.
+semua `.rmskin`, lalu membangun ulang `docs/` dan manifest di `docs/updates/`.
 Ukuran dan SHA-256 paket ditulis balik ke `versions.json` oleh `tools/build_site.py`.
 
 Build satu langkah bisa dijalankan terpisah, misalnya:
@@ -97,8 +109,8 @@ ke GitHub Releases dan tidak disimpan di git.
 Contoh membuat rilis untuk satu skin:
 
 ```powershell
-gh release create bluepastel-v1.1.0 "BluePastel\release\BluePastel_1.1.0.rmskin" `
-  --title "BluePastel 1.1.0" --notes "Pemeriksa pembaruan, panel unduhan, dan pemeriksaan SHA-256."
+gh release create bluepastel-v1.1.1 "BluePastel\release\BluePastel_1.1.1.rmskin" `
+  --title "BluePastel 1.1.1" --notes "Lisensi seragam, skala monitor, dan Rainmeter 4.5.28."
 ```
 
 Gunakan URL `github.io` di manifest dan tautan unduhan, termasuk setelah domain

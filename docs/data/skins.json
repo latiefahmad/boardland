@@ -2,20 +2,32 @@
   "schema": 1,
   "generated": "2026-12-04",
   "site": "https://latiefahmad.github.io/boardland",
+  "title": "BoardLand",
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
   "skins": [
     {
       "id": "bluepastel",
       "name": "BluePastel",
       "config": "BluePastel",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "released": "2026-12-04",
-      "size": 1814820,
-      "sha256": "9a49b5daf246745f3b3298292b2a7633f7fbc711d7c0a2c98dfb65db8820797f",
-      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/bluepastel-v1.1.0/BluePastel_1.1.0.rmskin",
-      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/bluepastel-v1.1.0",
+      "size": 1821691,
+      "sha256": "849fa1baf5982000624f35f78eecbec86f8249243b1b26b3c26a01f569323365",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/bluepastel-v1.1.1/BluePastel_1.1.1.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/bluepastel-v1.1.1",
       "manifestUrl": "https://latiefahmad.github.io/boardland/updates/bluepastel.txt",
-      "minRainmeter": "5.0",
+      "minRainmeter": "4.5.28",
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-04",
+          "notes": [
+            "Lisensi CC BY-NC 4.0 dipakai seragam oleh semua skin, dengan teks lengkap di dalam paket.",
+            "Skala otomatis monitor disamakan untuk BluePastel, Papan Kerja, dan Pojok Kerja.",
+            "Kebutuhan minimum memakai Rainmeter 4.5.28, versi stabil."
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",
@@ -31,7 +43,7 @@
           "version": "1.0",
           "date": "2026-12-03",
           "notes": [
-            "Rilis pertama: kalender, agenda, to-do, self-care, Focus FM, catatan, rak buku, dan hewan.",
+            "Rilis pertama: kalender, agenda, to-do, self-care, Focus FM, catatan, rak buku.",
             "Kanvas 1920×1080 dengan skala otomatis di monitor lain."
           ]
         }
@@ -41,15 +53,24 @@
       "id": "papankerja",
       "name": "Papan Kerja",
       "config": "PapanKerja",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "released": "2026-12-04",
-      "size": 869127,
-      "sha256": "c14929265bbd1a6b61b54007733be46e51439791a8050936c8c5e20b9f4d024c",
-      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/papankerja-v1.1.0/PapanKerja_1.1.0.rmskin",
-      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/papankerja-v1.1.0",
+      "size": 875552,
+      "sha256": "bcd8d74d4f4c9f31d9b73ce873148f4ea5eda2771cb91af6cae1fdea373c454e",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/papankerja-v1.1.1/PapanKerja_1.1.1.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/papankerja-v1.1.1",
       "manifestUrl": "https://latiefahmad.github.io/boardland/updates/papankerja.txt",
-      "minRainmeter": "5.0",
+      "minRainmeter": "4.5.28",
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-04",
+          "notes": [
+            "Lisensi CC BY-NC 4.0 dipakai seragam oleh semua skin, dengan teks lengkap di dalam paket.",
+            "Skala otomatis monitor disamakan untuk BluePastel, Papan Kerja, dan Pojok Kerja.",
+            "Kebutuhan minimum memakai Rainmeter 4.5.28, versi stabil."
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",
@@ -65,7 +86,7 @@
           "version": "1.0",
           "date": "2026-12-03",
           "notes": [
-            "Rilis pertama: jam, kalender, agenda, to-do, catatan, jurnal, timer fokus, radio fokus, polaroid, dan hewan.",
+            "Rilis pertama: jam, kalender, agenda, to-do, catatan, jurnal, timer fokus, radio fokus, polaroid.",
             "Dirancang untuk 1920×1080 dengan skala Windows 100%."
           ]
         }
@@ -75,15 +96,25 @@
       "id": "pojokkerja",
       "name": "Pojok Kerja",
       "config": "PojokKerja",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "released": "2026-12-04",
-      "size": 7801219,
-      "sha256": "6c9c9969dbdd18bd3671b1fb416290158e734e2fb5e57d6fe25898d9ed8f90c8",
-      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/pojokkerja-v1.1.0/PojokKerja_1.1.0.rmskin",
-      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/pojokkerja-v1.1.0",
+      "size": 2089515,
+      "sha256": "021a7bec88b3de9694ffceb036b6c91bade51357116ef2ced0f79a4e91975ad2",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/pojokkerja-v1.1.1/PojokKerja_1.1.1.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/pojokkerja-v1.1.1",
       "manifestUrl": "https://latiefahmad.github.io/boardland/updates/pojokkerja.txt",
-      "minRainmeter": "5.0",
+      "minRainmeter": "4.5.28",
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-04",
+          "notes": [
+            "Lisensi CC BY-NC 4.0 dipakai seragam oleh semua skin, dengan teks lengkap di dalam paket.",
+            "Skala otomatis monitor disamakan untuk BluePastel, Papan Kerja, dan Pojok Kerja.",
+            "Empat latar 1920x1080 disimpan sebagai JPEG kualitas tinggi, sehingga paket turun dari sekitar 7,3 MB menjadi sekitar 2 MB.",
+            "Kebutuhan minimum memakai Rainmeter 4.5.28, versi stabil."
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",

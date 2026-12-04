@@ -47,6 +47,7 @@ REQUIRED = [
     SRC / "@Resources" / "Fonts" / "Fredoka-SemiBold.ttf",
     SRC / "@Resources" / "Fonts" / "Fredoka-Bold.ttf",
     SRC / "@Resources" / "Fonts" / "VT323-Regular.ttf",
+    SRC / "@Resources" / "Lisensi.txt",
     SRC / "@Resources" / "Fonts" / "Lisensi-Font.txt",
     SRC / "@Resources" / "Lua" / "datapojok.lua",
     SRC / "@Resources" / "Lua" / "layar.lua",
@@ -56,10 +57,10 @@ REQUIRED = [
     SRC / "@Resources" / "Scripts" / "PilihWaktu.ps1",
     SRC / "@Resources" / "Scripts" / "AturTaskbar.ps1",
     SRC / "@Resources" / "Scripts" / "Ikon.ps1",
-    SRC / "@Resources" / "Images" / "Latar" / "pagi.png",
-    SRC / "@Resources" / "Images" / "Latar" / "siang.png",
-    SRC / "@Resources" / "Images" / "Latar" / "sore.png",
-    SRC / "@Resources" / "Images" / "Latar" / "malam.png",
+    SRC / "@Resources" / "Images" / "Latar" / "pagi.jpg",
+    SRC / "@Resources" / "Images" / "Latar" / "siang.jpg",
+    SRC / "@Resources" / "Images" / "Latar" / "sore.jpg",
+    SRC / "@Resources" / "Images" / "Latar" / "malam.jpg",
     SRC / "@Resources" / "Images" / "Latar" / "lampu.png",
     SRC / "@Resources" / "Images" / "Akuarium" / "akuarium.png",
     SRC / "@Resources" / "Images" / "Akuarium" / "akuarium_cahaya.png",
@@ -88,7 +89,7 @@ def build_options() -> bytes:
         f"Version={VERSION}\n"
         "LoadType=Skin\n"
         "Load=PojokKerja\\PojokKerja.ini\n"
-        "MinimumRainmeter=5.0\n"
+        "MinimumRainmeter=4.5.28\n"
     )
     return b"\xff\xfe" + text.encode("utf-16-le")
 
@@ -204,7 +205,7 @@ def main() -> None:
         text = opts[2:].decode("utf-16-le")
         if "Load=PojokKerja\\PojokKerja.ini" not in text:
             raise SystemExit("Load di RMSKIN.ini tidak sesuai")
-        if "MinimumRainmeter=5.0" not in text:
+        if "MinimumRainmeter=4.5.28" not in text:
             raise SystemExit("MinimumRainmeter di RMSKIN.ini tidak sesuai")
 
     digest = sha256(OUT)

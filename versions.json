@@ -1,12 +1,14 @@
 {
   "schema": 1,
   "site": {
-    "title": "Pegboard",
+    "title": "BoardLand",
     "baseUrl": "https://latiefahmad.github.io/boardland",
     "repoUrl": "https://github.com/latiefahmad/boardland",
     "releasesUrl": "https://github.com/latiefahmad/boardland/releases",
     "rainmeterUrl": "https://www.rainmeter.net/",
-    "updated": "2026-12-04"
+    "updated": "2026-12-04",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
   "skins": [
     {
@@ -14,21 +16,21 @@
       "name": "BluePastel",
       "config": "BluePastel",
       "tagline": "Papan pastel untuk hari yang tenang.",
-      "description": "Kanvas biru-ungu dengan kalender, to-do, self-care, catatan, rak buku, dan hewan kecil. Semua menempel di wallpaper, tanpa jendela yang menutupi desktop.",
+      "description": "Kanvas biru-ungu dengan kalender, to-do, self-care, catatan, dan rak buku. Semua menempel di wallpaper, tanpa jendela yang menutupi desktop.",
       "fit": "BluePastel cocok kalau kamu ingin desktop yang lapang dan warna yang lembut. Semua widget menempel di wallpaper, jadi tidak ada jendela yang menghalangi pekerjaan.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "released": "2026-12-04",
-      "tag": "bluepastel-v1.1.0",
-      "file": "BluePastel_1.1.0.rmskin",
-      "size": 1814820,
-      "sha256": "9a49b5daf246745f3b3298292b2a7633f7fbc711d7c0a2c98dfb65db8820797f",
-      "minRainmeter": "5.0",
+      "tag": "bluepastel-v1.1.1",
+      "file": "BluePastel_1.1.1.rmskin",
+      "size": 1821691,
+      "sha256": "849fa1baf5982000624f35f78eecbec86f8249243b1b26b3c26a01f569323365",
+      "minRainmeter": "4.5.28",
       "accent": "#6f4fd1",
       "cardFeatures": [
         "Kalender bulanan dan agenda harian",
         "To-do, self-care, dan catatan",
         "Focus FM dan toples progres",
-        "Tujuh hewan yang berjalan di rak"
+        "Skala otomatis mengikuti monitor"
       ],
       "features": [
         "Kalender bulanan dan agenda harian",
@@ -38,9 +40,18 @@
         "Focus FM dengan mode fokus dan rehat",
         "Toples progres untuk sesi, menit, dan tugas",
         "Rak buku, catatan tempel, dan riwayat",
-        "Tujuh hewan dan pengaturan monitor"
+        "Pengaturan monitor dan skala otomatis"
       ],
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-04",
+          "notes": [
+            "Lisensi CC BY-NC 4.0 dipakai seragam oleh semua skin, dengan teks lengkap di dalam paket.",
+            "Skala otomatis monitor disamakan untuk BluePastel, Papan Kerja, dan Pojok Kerja.",
+            "Kebutuhan minimum memakai Rainmeter 4.5.28, versi stabil."
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",
@@ -56,7 +67,7 @@
           "version": "1.0",
           "date": "2026-12-03",
           "notes": [
-            "Rilis pertama: kalender, agenda, to-do, self-care, Focus FM, catatan, rak buku, dan hewan.",
+            "Rilis pertama: kalender, agenda, to-do, self-care, Focus FM, catatan, rak buku.",
             "Kanvas 1920×1080 dengan skala otomatis di monitor lain."
           ]
         }
@@ -69,7 +80,13 @@
         "fullWidth": 1363,
         "fullHeight": 767,
         "alt": "BluePastel: papan pastel biru-ungu dengan kalender, to-do, self-care, rak buku, dan catatan."
-      }
+      },
+      "soft": "#ebe3ff",
+      "tape": "rgba(185, 166, 232, 0.62)",
+      "data": [
+        "BluePastel.data.lua"
+      ],
+      "highlight": "Lisensi seragam, skala monitor, dan panel pembaruan yang tetap rapi."
     },
     {
       "id": "papankerja",
@@ -78,19 +95,19 @@
       "tagline": "Papan kerja ceria untuk hari yang sibuk.",
       "description": "Meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus. Terlihat seperti meja kerja yang benar-benar dipakai.",
       "fit": "Papan Kerja cocok kalau kamu suka desktop yang ramai dan hangat. Isinya banyak, tapi tersusun seperti meja yang benar-benar dipakai.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "released": "2026-12-04",
-      "tag": "papankerja-v1.1.0",
-      "file": "PapanKerja_1.1.0.rmskin",
-      "size": 869127,
-      "sha256": "c14929265bbd1a6b61b54007733be46e51439791a8050936c8c5e20b9f4d024c",
-      "minRainmeter": "5.0",
+      "tag": "papankerja-v1.1.1",
+      "file": "PapanKerja_1.1.1.rmskin",
+      "size": 875552,
+      "sha256": "bcd8d74d4f4c9f31d9b73ce873148f4ea5eda2771cb91af6cae1fdea373c454e",
+      "minRainmeter": "4.5.28",
       "accent": "#b94a3f",
       "cardFeatures": [
         "Jam, sapaan, dan kalender",
         "Agenda, to-do, dan catatan tempel",
         "Jurnal, polaroid, dan timer fokus",
-        "Tiga hewan peliharaan"
+        "Skala otomatis mengikuti monitor"
       ],
       "features": [
         "Jam, tanggal, dan sapaan",
@@ -99,10 +116,19 @@
         "Jurnal dengan halaman sendiri",
         "Timer fokus dan tombol Spotify",
         "Polaroid dan foto favorit",
-        "Tiga hewan: kucing, rubah, bebek",
-        "Progres fokus dan tugas"
+        "Progres fokus dan tugas",
+        "Pengaturan monitor dan skala otomatis"
       ],
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-04",
+          "notes": [
+            "Lisensi CC BY-NC 4.0 dipakai seragam oleh semua skin, dengan teks lengkap di dalam paket.",
+            "Skala otomatis monitor disamakan untuk BluePastel, Papan Kerja, dan Pojok Kerja.",
+            "Kebutuhan minimum memakai Rainmeter 4.5.28, versi stabil."
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",
@@ -118,7 +144,7 @@
           "version": "1.0",
           "date": "2026-12-03",
           "notes": [
-            "Rilis pertama: jam, kalender, agenda, to-do, catatan, jurnal, timer fokus, radio fokus, polaroid, dan hewan.",
+            "Rilis pertama: jam, kalender, agenda, to-do, catatan, jurnal, timer fokus, radio fokus, polaroid.",
             "Dirancang untuk 1920×1080 dengan skala Windows 100%."
           ]
         }
@@ -131,7 +157,14 @@
         "fullWidth": 1600,
         "fullHeight": 900,
         "alt": "Papan Kerja: papan mustard dengan tugas, kalender, radio fokus, catatan tempel, dan polaroid."
-      }
+      },
+      "soft": "#ffe7a8",
+      "tape": "rgba(242, 193, 78, 0.7)",
+      "data": [
+        "PapanKerja.data.lua",
+        "PapanKerja.foto/"
+      ],
+      "highlight": "Lisensi seragam, skala monitor, dan panel pembaruan yang tetap rapi."
     },
     {
       "id": "pojokkerja",
@@ -140,19 +173,19 @@
       "tagline": "Sudut hangat untuk menutup hari.",
       "description": "Ruangan oranye dengan akuarium, papan catatan, tugas, event, timer, dan pintasan aplikasi. Lampu meja menyala mengikuti waktu.",
       "fit": "Pojok Kerja cocok kalau kamu suka suasana hangat dan detail kecil. Ruangannya berubah dari pagi ke malam, dan lampu meja menyala saat sore.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "released": "2026-12-04",
-      "tag": "pojokkerja-v1.1.0",
-      "file": "PojokKerja_1.1.0.rmskin",
-      "size": 7801219,
-      "sha256": "6c9c9969dbdd18bd3671b1fb416290158e734e2fb5e57d6fe25898d9ed8f90c8",
-      "minRainmeter": "5.0",
+      "tag": "pojokkerja-v1.1.1",
+      "file": "PojokKerja_1.1.1.rmskin",
+      "size": 2089515,
+      "sha256": "021a7bec88b3de9694ffceb036b6c91bade51357116ef2ced0f79a4e91975ad2",
+      "minRainmeter": "4.5.28",
       "accent": "#b25e2f",
       "cardFeatures": [
         "Ruangan yang berubah mengikuti waktu",
         "Tugas, event, dan kata hari ini",
         "Akuarium dan pintasan aplikasi",
-        "Empat buku pintasan folder"
+        "Skala otomatis mengikuti monitor"
       ],
       "features": [
         "Ruangan pagi, siang, sore, dan malam",
@@ -162,9 +195,19 @@
         "Empat kartu berkas dan empat aplikasi",
         "Empat buku pintasan folder",
         "Timer fokus dan kalkulator",
-        "Pengaturan nama, latar, lampu, dan taskbar"
+        "Pengaturan monitor dan skala otomatis"
       ],
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-04",
+          "notes": [
+            "Lisensi CC BY-NC 4.0 dipakai seragam oleh semua skin, dengan teks lengkap di dalam paket.",
+            "Skala otomatis monitor disamakan untuk BluePastel, Papan Kerja, dan Pojok Kerja.",
+            "Empat latar 1920x1080 disimpan sebagai JPEG kualitas tinggi, sehingga paket turun dari sekitar 7,3 MB menjadi sekitar 2 MB.",
+            "Kebutuhan minimum memakai Rainmeter 4.5.28, versi stabil."
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",
@@ -193,7 +236,16 @@
         "fullWidth": 1600,
         "fullHeight": 900,
         "alt": "Pojok Kerja: ruangan oranye hangat dengan akuarium, papan catatan, tugas, dan lampu meja."
-      }
+      },
+      "soft": "#ffddb2",
+      "tape": "rgba(233, 138, 78, 0.48)",
+      "data": [
+        "PojokKerja.data.lua",
+        "PojokKerja.pilihan.txt",
+        "PojokKerja.waktu.txt"
+      ],
+      "highlight": "Paket jauh lebih ringan, lisensi seragam, dan skala monitor aktif.",
+      "sizeNote": "Empat latar 1920x1080 disimpan sebagai JPEG kualitas tinggi agar paket tetap ringan tanpa mengurangi resolusi."
     }
   ]
 }

@@ -1,16 +1,16 @@
-PAPAN KERJA 1.0
+PAPAN KERJA 1.1.1
 Cara memasang di komputer atau laptop lain
 ====================================================================
 
 Untuk pemasangan baru (fresh install), kamu hanya perlu:
 
-  1. Rainmeter 5.0 atau lebih baru
-  2. Berkas PapanKerja_1.0.rmskin
+  1. Rainmeter 4.5.28 atau lebih baru
+  2. Berkas PapanKerja_1.1.1.rmskin
 
 Tidak perlu membawa folder proyek D:\Pegboard, berkas data, atau foto.
 Paket .rmskin sudah berisi seluruh skin, font, gambar, dan skrip.
 
-Berkas PapanKerja_1.0.rmskin.sha256 hanya untuk memeriksa keutuhan
+Berkas PapanKerja_1.1.1.rmskin.sha256 hanya untuk memeriksa keutuhan
 paket (opsional). Berkas PapanKerja.data.lua dan folder PapanKerja.foto
 hanya diperlukan kalau kamu ingin memindahkan data lama.
 
@@ -19,18 +19,18 @@ hanya diperlukan kalau kamu ingin memindahkan data lama.
 --------------------------------------------------------------------
 
 1. Buka https://www.rainmeter.net/ di komputer baru.
-2. Unduh dan pasang Rainmeter 5.0 atau lebih baru.
+2. Unduh dan pasang Rainmeter 4.5.28 atau lebih baru.
 3. Gunakan Windows 10/11 64-bit.
 4. Tidak perlu plugin, akun, atau API key tambahan.
 
-Kalau Rainmeter sudah terpasang tetapi versinya masih 4.x, perbarui
-dulu. Paket ini meminta Minimal Rainmeter 5.0.
+Kalau Rainmeter sudah terpasang tetapi versinya masih di bawah 4.5.28,
+perbarui dulu. Paket ini meminta Minimal Rainmeter 4.5.28.
 
 --------------------------------------------------------------------
 2. SALIN PAKET
 --------------------------------------------------------------------
 
-Salin PapanKerja_1.0.rmskin ke komputer baru lewat flashdisk, Google
+Salin PapanKerja_1.1.1.rmskin ke komputer baru lewat flashdisk, Google
 Drive, atau cara lain. Taruh dulu di Desktop atau folder Downloads.
 
 Kalau installer menolak menjalankan paket dari flashdisk atau folder
@@ -40,7 +40,7 @@ jaringan, salin dulu berkasnya ke folder lokal.
 3. PASANG SKIN
 --------------------------------------------------------------------
 
-1. Klik dua kali PapanKerja_1.0.rmskin.
+1. Klik dua kali PapanKerja_1.1.1.rmskin.
 2. Jendela Rainmeter Skin Installer akan terbuka.
 3. Biarkan opsi "Load skin after installation" / "Muat skin setelah
    pemasangan" tercentang.
@@ -79,14 +79,14 @@ Win + D atau klik area kosong desktop.
 5. CEK KEUTUHAN PAKET (OPSIONAL)
 --------------------------------------------------------------------
 
-Buka PowerShell di folder tempat PapanKerja_1.0.rmskin disimpan, lalu
+Buka PowerShell di folder tempat PapanKerja_1.1.1.rmskin disimpan, lalu
 jalankan:
 
-  Get-FileHash .\PapanKerja_1.0.rmskin -Algorithm SHA256
+  Get-FileHash .\PapanKerja_1.1.1.rmskin -Algorithm SHA256
 
-Bandingkan hasilnya dengan isi PapanKerja_1.0.rmskin.sha256:
+Bandingkan hasilnya dengan isi PapanKerja_1.1.1.rmskin.sha256:
 
-  c931e660289687f1d6bb3876612128f7db8e570866d1abc6fea7cff307506452
+  bcd8d74d4f4c9f31d9b73ce873148f4ea5eda2771cb91af6cae1fdea373c454e
 
 Angka ini khusus untuk paket versi ini. Kalau paket dibangun ulang,
 checksum-nya akan berubah.
@@ -198,5 +198,6 @@ Taskbar auto-hide
 Menghapus skin tidak otomatis menghapus foto asli di folder asalmu.
 
 --------------------------------------------------------------------
-Papan Kerja 1.0 - Latief Ahmad
-Paket: PapanKerja_1.0.rmskin (740.456 byte)
+Papan Kerja 1.1.1 - Latief Ahmad
+Lisensi skin: CC BY-NC 4.0. Teks lengkap ada di @Resources\Lisensi.txt
+di dalam paket. Font memakai lisensi masing-masing.

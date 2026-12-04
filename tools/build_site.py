@@ -1,4 +1,4 @@
-"""Bangun situs statis Pegboard dari versions.json.
+"""Bangun situs statis BoardLand dari versions.json.
 
 Jalankan dari akar repo:
     py tools/build_site.py
@@ -75,6 +75,30 @@ def latest_version(skins: list[dict]) -> str:
     return max((skin["version"] for skin in skins), key=version_key)
 
 
+ANGKA = {
+    1: "satu",
+    2: "dua",
+    3: "tiga",
+    4: "empat",
+    5: "lima",
+    6: "enam",
+    7: "tujuh",
+    8: "delapan",
+    9: "sembilan",
+    10: "sepuluh",
+    11: "sebelas",
+    12: "dua belas",
+}
+
+
+def jumlah_kata(value: int) -> str:
+    return ANGKA.get(value, str(value))
+
+
+def jumlah_kapital(value: int) -> str:
+    return jumlah_kata(value).capitalize()
+
+
 def download_url(site: dict, skin: dict) -> str:
     return f"{site['repoUrl']}/releases/download/{skin['tag']}/{quote(skin['file'])}"
 
@@ -118,50 +142,48 @@ def sync_packages(data: dict) -> bool:
 
 
 def hero_preview(skins: list[dict], site: dict) -> str:
-    first = skins[0]
-    tabs = []
+    """Papan koleksi: semua skin tampil setara, bukan satu skin utama."""
+    cards = []
     for skin in skins:
-        active = skin["id"] == first["id"]
-        tabs.append(
-            f'<button class="preview__tab preview__tab--{esc(skin["id"])}" type="button" '
-            f'role="tab" id="preview-tab-{esc(skin["id"])}" aria-selected="{str(active).lower()}" '
-            f'aria-controls="preview-stage" tabindex="{0 if active else -1}" '
-            f'data-preview-tab="{esc(skin["id"])}" data-accent="{esc(skin["accent"])}" '
-            f'data-name="{esc(skin["name"])}" '
-            f'data-meta="v{esc(skin["version"])} · {format_size(skin["size"])}">'
-            f'{esc(skin["name"])}</button>'
+        cards.append(
+            f"""<a class="preview__card" href="#detail-{esc(skin['id'])}" data-tab-link="{esc(skin['id'])}" style="--card-accent: {esc(skin['accent'])}" aria-label="Lihat {esc(skin['name'])}">
+  <img src="{esc(skin['image']['thumb'])}" width="{skin['image']['thumbWidth']}" height="{skin['image']['thumbHeight']}" alt="{esc(skin['image']['alt'])}" loading="lazy">
+  <span class="preview__card-top"><span class="preview__card-dot" aria-hidden="true"></span><span>{esc(skin['name'])}</span><span class="preview__card-meta">v{esc(skin['version'])} · {format_size(skin['size'])}</span></span>
+</a>"""
         )
 
-    images = []
-    for skin in skins:
-        active = skin["id"] == first["id"]
-        loading = "eager" if active else "lazy"
-        priority = "high" if active else "low"
-        hidden = "" if active else " hidden"
-        images.append(
-            f'<img class="preview__img{" is-active" if active else ""}" '
-            f'src="{esc(skin["image"]["full"])}" '
-            f'width="{skin["image"]["fullWidth"]}" height="{skin["image"]["fullHeight"]}" '
-            f'alt="{esc(skin["image"]["alt"])}" loading="{loading}" fetchpriority="{priority}" '
-            f'data-preview-img="{esc(skin["id"])}"{hidden}>'
-        )
-
-    return f"""<div class="preview" data-preview style="--preview-accent: {esc(first['accent'])}">
+    return f"""<div class="preview preview--collection">
   <span class="preview__pin" aria-hidden="true"></span>
-  <div class="preview__tabs" role="tablist" aria-label="Pratinjau skin">
-    {''.join(tabs)}
-  </div>
-  <figure class="preview__print">
-    <div class="preview__stage" id="preview-stage" role="tabpanel" aria-labelledby="preview-tab-{esc(first['id'])}">
-      {''.join(images)}
+  <div class="preview__deck">
+    {''.join(cards)}
+    <div class="preview__note" aria-hidden="true">
+      <strong>{len(skins)}</strong>
+      <span>papan dalam koleksi</span>
     </div>
-    <figcaption class="preview__caption">
-      <span class="preview__dot" aria-hidden="true"></span>
-      <span class="preview__name" data-preview-name>{esc(first['name'])}</span>
-      <span class="preview__meta" data-preview-meta>v{esc(first['version'])} · {format_size(first['size'])}</span>
-    </figcaption>
-  </figure>
+  </div>
+  <p class="preview__hint">Klik papan untuk melihat isi dan catatan rilis.</p>
 </div>"""
+
+
+def detail_tabs(skins: list[dict]) -> str:
+    buttons = []
+    for index, skin in enumerate(skins):
+        active = index == 0
+        buttons.append(
+            f'<button class="tab tab--{esc(skin["id"])}" id="tab-{esc(skin["id"])}" '
+            f'role="tab" aria-selected="{str(active).lower()}" '
+            f'aria-controls="detail-{esc(skin["id"])}" data-tab="{esc(skin["id"])}" '
+            f'tabindex="{0 if active else -1}">{esc(skin["name"])}</button>'
+        )
+    return "\n          ".join(buttons)
+
+
+def faq_data_list(skins: list[dict]) -> str:
+    rows = []
+    for skin in skins:
+        files = " dan ".join(f"<code>{esc(name)}</code>" for name in skin["data"])
+        rows.append(f"<li>{esc(skin['name'])}: {files}</li>")
+    return "\n                ".join(rows)
 
 
 def skin_cards(skins: list[dict], site: dict) -> str:
@@ -182,6 +204,7 @@ def skin_cards(skins: list[dict], site: dict) -> str:
     <p class="skin-card__tagline">{esc(skin['tagline'])}</p>
     <ul class="checklist">{features}</ul>
     <p class="skin-card__meta"><span>{format_size(skin['size'])}</span><span>Rainmeter {esc(skin['minRainmeter'])}+</span></p>
+    {'<p class="skin-card__note">' + esc(skin['sizeNote']) + '</p>' if skin.get('sizeNote') else ''}
     <div class="skin-card__actions">
       <a class="btn btn--small btn--primary" href="{esc(download_url(site, skin))}" aria-label="Unduh {esc(skin['name'])} {esc(skin['version'])}">Unduh</a>
       <a class="text-link" href="#detail-{esc(skin['id'])}" data-tab-link="{esc(skin['id'])}">Lihat isi</a>
@@ -213,6 +236,7 @@ def skin_details(skins: list[dict], site: dict) -> str:
   </figure>
   <div class="skin-detail__copy">
     <p class="skin-detail__fit">{esc(skin['fit'])}</p>
+    {'<p class="skin-detail__note">' + esc(skin['sizeNote']) + '</p>' if skin.get('sizeNote') else ''}
     <h3>Yang ada di papan</h3>
     <ul class="checklist checklist--two">{features}</ul>
     <h3>Catatan rilis</h3>
@@ -269,9 +293,10 @@ def jsonld(skins: list[dict], site: dict) -> str:
     payload = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "Pegboard",
-        "description": "Tiga skin Rainmeter untuk desktop Windows.",
+        "name": site["title"],
+        "description": "Koleksi skin Rainmeter untuk desktop Windows.",
         "url": site["baseUrl"],
+        "license": site.get("licenseUrl"),
         "itemListElement": items,
     }
     return '<script type="application/ld+json">' + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "</script>"
@@ -319,6 +344,9 @@ def write_data(data: dict, site: dict) -> None:
         "schema": 1,
         "generated": data["site"]["updated"],
         "site": data["site"]["baseUrl"],
+        "title": data["site"]["title"],
+        "license": data["site"].get("license"),
+        "licenseUrl": data["site"].get("licenseUrl"),
         "skins": skins,
     }
     (DATA / "skins.json").write_text(
@@ -349,6 +377,7 @@ def build() -> None:
     data = json.loads(VERSIONS.read_text(encoding="utf-8"))
     site = data["site"]
     skins = data["skins"]
+    jumlah = len(skins)
 
     if sync_packages(data):
         VERSIONS.write_text(
@@ -357,14 +386,27 @@ def build() -> None:
             newline="\n",
         )
 
+    pojok = next((skin for skin in skins if skin["id"] == "pojokkerja"), None)
+    pojok_size = format_size(pojok["size"]) if pojok else "lebih kecil"
+
     template = TEMPLATE.read_text(encoding="utf-8")
     replacements = {
         "<!-- BUILD:HERO_PREVIEW -->": hero_preview(skins, site),
         "<!-- BUILD:SKIN_CARDS -->": skin_cards(skins, site),
         "<!-- BUILD:SKIN_DETAILS -->": skin_details(skins, site),
+        "<!-- BUILD:TABS -->": detail_tabs(skins),
         "<!-- BUILD:CHECKSUMS -->": checksums(skins, site),
         "<!-- BUILD:LATEST -->": latest_version(skins),
         "<!-- BUILD:JSONLD -->": jsonld(skins, site),
+        "<!-- BUILD:KICKER -->": f"{jumlah_kapital(jumlah)} skin Rainmeter untuk Windows",
+        "<!-- BUILD:HERO_LEDE -->": (
+            f"BoardLand mengumpulkan {jumlah_kata(jumlah)} papan untuk desktop Windows, "
+            "dari yang tenang sampai yang hangat. Pilih satu, pasang, lalu biarkan "
+            "desktop terasa seperti tempat sendiri."
+        ),
+        "<!-- BUILD:SECTION_TITLE -->": f"{jumlah_kapital(jumlah)} papan, banyak suasana.",
+        "<!-- BUILD:DATA_LIST -->": faq_data_list(skins),
+        "<!-- BUILD:POJOK_SIZE -->": pojok_size,
     }
 
     output = template
@@ -377,6 +419,8 @@ def build() -> None:
         raise SystemExit("Teks mengandung em dash. Ganti dengan koma atau titik.")
     if "—" in output:
         raise SystemExit("Teks mengandung em dash. Ganti dengan koma atau titik.")
+
+    output = "\n".join(line.rstrip() for line in output.splitlines()) + "\n"
 
     DOCS.mkdir(parents=True, exist_ok=True)
     (DOCS / "index.html").write_text(output, encoding="utf-8", newline="\n")

@@ -213,15 +213,16 @@ TIPS DAN MASALAH UMUM
   Kalau monitor tambahan dilepas, papan kembali ke monitor utama.
 - Data tersimpan di komputer ini. Di komputer lain angkanya mulai dari
   contoh awal.
-- Rainmeter 5.0 atau lebih baru diperlukan.
+- Rainmeter 4.5.28 atau lebih baru diperlukan.
 
 --------------------------------------------------------------------
 KREDIT
 --------------------------------------------------------------------
 
-Desain dan teks: Pojok Kerja by Latief Ahmad
+Desain dan teks: Pojok Kerja by Latief Ahmad, bagian dari BoardLand.
+Lisensi skin: CC BY-NC 4.0. Teks lengkap ada di @Resources\Lisensi.txt.
 Font: Chewy (Apache License 2.0), Fredoka dan VT323 (SIL Open Font
-License 1.1). Teks lisensi lengkap ada di @Resources\Fonts\Lisensi-Font.txt.
+License 1.1). Teks lisensi font ada di @Resources\Fonts\Lisensi-Font.txt.
 Dibuat dengan Rainmeter.
 
 Selamat bekerja. Sedikit-sedikit, lama-lama menjadi bukit.

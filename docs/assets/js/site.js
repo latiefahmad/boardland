@@ -4,62 +4,6 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 
-  /* ---------- Pratinjau skin di hero ---------- */
-
-  const preview = $("[data-preview]");
-  if (preview) {
-    const tabs = $$("[data-preview-tab]", preview);
-    const images = $$("[data-preview-img]", preview);
-    const stage = $("[data-preview-stage]", preview);
-    const name = $("[data-preview-name]", preview);
-    const meta = $("[data-preview-meta]", preview);
-
-    const activate = (id, focus = false) => {
-      tabs.forEach((tab) => {
-        const active = tab.dataset.previewTab === id;
-        tab.setAttribute("aria-selected", String(active));
-        tab.tabIndex = active ? 0 : -1;
-        if (active && focus) tab.focus();
-      });
-
-      let activeTab = null;
-      images.forEach((image) => {
-        const active = image.dataset.previewImg === id;
-        image.hidden = !active;
-        image.classList.toggle("is-active", active);
-        if (active) {
-          const tab = tabs.find((item) => item.dataset.previewTab === id);
-          if (tab) {
-            activeTab = tab;
-            preview.style.setProperty("--preview-accent", tab.dataset.accent || "#b23d37");
-            if (name) name.textContent = tab.dataset.name || "";
-            if (meta) meta.textContent = tab.dataset.meta || "";
-          }
-        }
-      });
-
-      if (stage && activeTab) {
-        stage.setAttribute("aria-labelledby", activeTab.id);
-      }
-    };
-
-    tabs.forEach((tab) => {
-      tab.addEventListener("click", () => activate(tab.dataset.previewTab));
-      tab.addEventListener("keydown", (event) => {
-        const index = tabs.indexOf(tab);
-        let next = null;
-        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
-        if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
-        if (event.key === "Home") next = 0;
-        if (event.key === "End") next = tabs.length - 1;
-        if (next !== null) {
-          event.preventDefault();
-          activate(tabs[next].dataset.previewTab, true);
-        }
-      });
-    });
-  }
-
   /* ---------- Tab detail skin ---------- */
 
   const detailTabs = $$("[data-tab]");
@@ -97,12 +41,13 @@
 
     // Tanpa JavaScript semua panel terlihat. Setelah JavaScript aktif,
     // sembunyikan panel lain dan tampilkan tab yang cocok dengan hash.
+    const firstTab = detailTabs[0].dataset.tab;
     const hash = window.location.hash;
     const fromHash = hash.startsWith("#detail-") ? hash.replace("#detail-", "") : null;
     if (fromHash && panels.some((panel) => panel.dataset.panel === fromHash)) {
       activateDetail(fromHash);
     } else {
-      activateDetail("bluepastel");
+      activateDetail(firstTab);
     }
 
     $$("[data-tab-link]").forEach((link) => {
@@ -140,6 +85,40 @@
     });
     window.addEventListener("resize", () => {
       if (window.innerWidth > 900) mobileMenu.open = false;
+    });
+  }
+
+  /* ---------- Kembali ke atas ---------- */
+
+  const toTop = $("[data-to-top]");
+  if (toTop) {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let ticking = false;
+
+    const syncToTop = () => {
+      const visible = window.scrollY > 600;
+      toTop.classList.toggle("is-visible", visible);
+      toTop.tabIndex = visible ? 0 : -1;
+      ticking = false;
+    };
+
+    syncToTop();
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(syncToTop);
+        }
+      },
+      { passive: true }
+    );
+
+    toTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: reduceMotion.matches ? "auto" : "smooth",
+      });
     });
   }
 

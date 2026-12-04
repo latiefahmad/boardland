@@ -1,6 +1,6 @@
-LISENSI FONT - PAPAN KERJA
+LISENSI FONT - BOARDLAND
 
-Papan Kerja menyertakan tiga keluarga font:
+BoardLand menyertakan tiga keluarga font:
 
 - Chewy (Apache License 2.0)
   Copyright (c) 2010 by Font Diner, Inc DBA Sideshow.

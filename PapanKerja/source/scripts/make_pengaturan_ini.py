@@ -1,7 +1,11 @@
 from pathlib import Path
+import json
 
+ROOT = Path(__file__).resolve().parents[3]
 OUT = Path(__file__).resolve().parents[2] / "skin" / "Pengaturan" / "Pengaturan.ini"
 OUT.parent.mkdir(parents=True, exist_ok=True)
+VERSIONS = json.loads((ROOT / "versions.json").read_text(encoding="utf-8"))
+VERSION = next(s["version"] for s in VERSIONS["skins"] if s["id"] == "papankerja")
 
 INK = "42,29,20,255"
 MUTE = "122,106,92,255"
@@ -148,6 +152,7 @@ a("[Metadata]")
 a("Name=Pengaturan")
 a("Author=Latief Ahmad")
 a("Version=1.0")
+a("License=CC BY-NC 4.0")
 a("Information=Pengaturan Papan Kerja: sapaan, data, ikon desktop, hewan, catatan, kalender, dan bantuan.")
 a("")
 a("[Variables]")
@@ -286,7 +291,7 @@ a("FontFace=VT323")
 a("FontSize=18")
 a("FontColor=" + MUTE)
 a("AntiAlias=1")
-a("Text=Papan Kerja · Latief Ahmad · v1.0")
+a(f"Text=Papan Kerja · Latief Ahmad · v{VERSION}")
 a("")
 a("[MeterCloseHit]")
 a("Meter=Shape")

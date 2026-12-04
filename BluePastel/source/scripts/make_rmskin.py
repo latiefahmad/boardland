@@ -57,6 +57,7 @@ REQUIRED = [
     SRC / "@Resources" / "Fonts" / "Fredoka-SemiBold.ttf",
     SRC / "@Resources" / "Fonts" / "Fredoka-Bold.ttf",
     SRC / "@Resources" / "Fonts" / "Chewy-Regular.ttf",
+    SRC / "@Resources" / "Lisensi.txt",
     SRC / "@Resources" / "Fonts" / "Lisensi-Font.txt",
 ]
 
@@ -82,7 +83,7 @@ def build_options() -> bytes:
         f"Version={VERSION}\n"
         "LoadType=Skin\n"
         "Load=BluePastel\\BluePastel.ini\n"
-        "MinimumRainmeter=5.0\n"
+        "MinimumRainmeter=4.5.28\n"
     )
     return text.encode("utf-16")
 

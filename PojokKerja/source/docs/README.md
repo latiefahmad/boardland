@@ -1,4 +1,4 @@
-# Pojok Kerja 1.0
+# Pojok Kerja 1.1.1
 
 Pojok Kerja adalah sudut kerja digital untuk desktop Windows. Satu layar
 berisi jam, ruangan yang berubah mengikuti waktu, lampu meja, tugas, event,
@@ -20,7 +20,7 @@ dengan mengklik titik mana pun di dalam akuarium.
 
 - Resolusi: menyesuaikan layar otomatis (desain dasar **1920 x 1080**)
 - Mendukung beberapa monitor; papan diskalakan otomatis agar muat
-- Rainmeter **5.0** atau lebih baru
+- Rainmeter **4.5.28** atau lebih baru
 - Windows 10/11 64-bit
 - Data tersimpan lokal di `%APPDATA%\Rainmeter\PojokKerja.data.lua`
 - Tanpa audio latar, tanpa akun, dan tanpa sinkronisasi cloud
@@ -33,24 +33,24 @@ dengan mengklik titik mana pun di dalam akuarium.
 
 | Berkas | Keterangan |
 | --- | --- |
-| `PojokKerja_1.0.rmskin` | Paket skin yang dipasang lewat Rainmeter |
+| `PojokKerja_1.1.1.rmskin` | Paket skin yang dipasang lewat Rainmeter |
 | `CARA-INSTALL.txt` | Langkah pemasangan singkat |
 | `Panduan.txt` | Panduan singkat pemakaian |
 | `README.md` | Berkas yang sedang kamu baca |
-| `PojokKerja_1.0.rmskin.sha256` | Checksum untuk memeriksa keutuhan paket |
+| `PojokKerja_1.1.1.rmskin.sha256` | Checksum untuk memeriksa keutuhan paket |
 
 ## Cara memasang
 
 Untuk pemasangan baru, kamu hanya perlu:
 
-1. Rainmeter **5.0** atau lebih baru dari [rainmeter.net](https://www.rainmeter.net/).
-2. Berkas `PojokKerja_1.0.rmskin`.
+1. Rainmeter **4.5.28** atau lebih baru dari [rainmeter.net](https://www.rainmeter.net/).
+2. Berkas `PojokKerja_1.1.1.rmskin`.
 
 Tidak perlu membawa folder proyek, berkas data, atau gambar. Paket sudah
 berisi seluruh skin, font, gambar, dan skrip.
 
-1. Pasang Rainmeter 5.0 atau lebih baru.
-2. Klik dua kali `PojokKerja_1.0.rmskin`.
+1. Pasang Rainmeter 4.5.28 atau lebih baru.
+2. Klik dua kali `PojokKerja_1.1.1.rmskin`.
 3. Di jendela pemasang, biarkan opsi **Muat skin setelah pemasangan**
    tercentang.
 4. Klik **Pasang**.
@@ -66,7 +66,7 @@ menampilkan peringatan, pilih **More info** lalu **Run anyway**. Kamu juga
 bisa memeriksa checksum dengan perintah:
 
 ```powershell
-Get-FileHash .\PojokKerja_1.0.rmskin -Algorithm SHA256
+Get-FileHash .\PojokKerja_1.1.1.rmskin -Algorithm SHA256
 ```
 
 Bandingkan hasilnya dengan isi berkas `.sha256`.
@@ -294,15 +294,20 @@ berkas itu dan akan membuat data contoh baru.
   Kalau monitor tambahan dilepas, papan kembali ke monitor utama.
 - Data tersimpan di komputer ini. Di komputer lain angkanya mulai dari
   contoh awal.
-- Rainmeter 5.0 atau lebih baru diperlukan.
+- Rainmeter 4.5.28 atau lebih baru diperlukan.
 
-## Kredit
+## Lisensi dan kredit
 
-Desain dan teks: Pojok Kerja oleh Latief Ahmad.
+Pojok Kerja adalah bagian dari koleksi **BoardLand** oleh Latief Ahmad.
+Desain, teks, dan gambar skin dilisensikan di bawah
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Kamu boleh
+memakai, menyalin, dan mengubah skin untuk keperluan nonkomersial dengan
+mencantumkan kredit. Penggunaan komersial memerlukan izin. Teks lisensi
+lengkap ada di `@Resources\Lisensi.txt` di dalam folder skin.
 
-Font: Chewy (Apache License 2.0), Fredoka dan VT323 (SIL Open Font
-License 1.1). Teks lisensi lengkap ada di
-`@Resources\Fonts\Lisensi-Font.txt`.
+Font yang disertakan memiliki lisensi masing-masing: Chewy (Apache License
+2.0), Fredoka dan VT323 (SIL Open Font License 1.1). Teks lisensi font ada
+di `@Resources\Fonts\Lisensi-Font.txt`.
 
 Dibuat dengan [Rainmeter](https://www.rainmeter.net/).
 

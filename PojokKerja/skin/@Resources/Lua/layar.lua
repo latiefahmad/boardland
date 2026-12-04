@@ -57,6 +57,19 @@ function L.monitors()
   return daftar
 end
 
+-- Baca pilihan monitor dari data pengguna tanpa memuat seluruh data.
+-- Dipakai panel dan pemeriksaan berkala agar papan mengikuti pilihan yang
+-- disimpan, sama seperti BluePastel dan Papan Kerja.
+function L.savedMonitor()
+  local path = SKIN:GetVariable('SETTINGSPATH', '') .. 'PojokKerja.data.lua'
+  local f = io.open(path, 'r')
+  if not f then return nil end
+  local body = f:read('*a')
+  f:close()
+  local n = body:match('\n%s*%["monitor"%]%s*=%s*(%d+)')
+  return tonumber(n)
+end
+
 -- Sidik jari tata letak monitor. Dipakai untuk mendeteksi monitor yang
 -- dicabut/dipasang atau resolusi yang berubah saat skin sedang berjalan.
 function L.signature()

@@ -6,7 +6,6 @@ Jalankan dari akar repo:
 
 from __future__ import annotations
 
-import shutil
 from pathlib import Path
 
 from fontTools import subset
@@ -92,11 +91,6 @@ def make_images() -> None:
         source = SHOTS / f"{name}.png"
         webp(source, IMG_OUT / f"{name}.webp", full_size)
         webp(source, IMG_OUT / f"{name}-800.webp", (800, 450))
-    shutil.copy2(
-        ROOT / "BluePastel" / "skin" / "@Resources" / "Images" / "Cat" / "kucing-idle-1-kanan.png",
-        IMG_OUT / "kucing.png",
-    )
-    print("image", (IMG_OUT / "kucing.png").relative_to(ROOT))
 
 
 def rounded_card(image: Image.Image, border: int = 3) -> Image.Image:
@@ -141,7 +135,7 @@ def make_og() -> None:
     fredoka_semibold = ImageFont.truetype(str(FONT_SRC / "Fredoka-SemiBold.ttf"), 22)
     fredoka_small = ImageFont.truetype(str(FONT_SRC / "Fredoka-Regular.ttf"), 20)
 
-    draw.text((58, 50), "Pegboard", font=fredoka_semibold, fill=RED)
+    draw.text((58, 50), "BoardLand", font=fredoka_semibold, fill=RED)
     draw.text((58, 112), "Meja kerja,", font=chewy, fill=INK)
     draw.text((58, 204), "sesuai suasana.", font=chewy, fill=INK)
 
@@ -153,9 +147,9 @@ def make_og() -> None:
     )
     draw.text((58, 204), "sesuai suasana.", font=chewy, fill=INK)
 
-    draw.text((60, 336), "Tiga skin Rainmeter untuk Windows.", font=fredoka, fill=MUTED)
+    draw.text((60, 336), "Koleksi skin Rainmeter untuk Windows.", font=fredoka, fill=MUTED)
     draw.line((60, 394, 360, 394), fill=RED, width=4)
-    draw.text((60, 430), "Rainmeter 5.0+   ·   Windows 10/11   ·   Gratis", font=fredoka_small, fill=MUTED)
+    draw.text((60, 430), "Rainmeter 4.5.28+   ·   Windows 10/11   ·   Gratis", font=fredoka_small, fill=MUTED)
     draw.text((60, 524), "latiefahmad.github.io/boardland", font=fredoka_small, fill=INK)
 
     cards = [

@@ -235,7 +235,7 @@ local function setLatarInstan(fase)
   fade = nil
   latarSekarang = fase
   latarAktif = 'A'
-  SKIN:Bang('!SetOption', 'MeterLatarA', 'ImageName', '#@#Images\\Latar\\' .. fase .. '.png')
+  SKIN:Bang('!SetOption', 'MeterLatarA', 'ImageName', '#@#Images\\Latar\\' .. fase .. '.jpg')
   setOpt('MeterLatarA', 'ImageAlpha', 255)
   show('MeterLatarA')
   hide('MeterLatarB')
@@ -262,7 +262,7 @@ local function gantiLatar(fase, instan)
   selesaikanFade()
   local target = latarAktif == 'A' and 'B' or 'A'
   SKIN:Bang('!SetOption', 'MeterLatar' .. target, 'ImageName',
-    '#@#Images\\Latar\\' .. fase .. '.png')
+    '#@#Images\\Latar\\' .. fase .. '.jpg')
   setOpt('MeterLatar' .. target, 'ImageAlpha', 0)
   show('MeterLatar' .. target)
   fade = { target = target, fase = fase, t = 0 }
@@ -1580,10 +1580,14 @@ function Update()
       hideToast()
     end
 
+    local mon = layar.savedMonitor()
     local sig = layar.signature()
-    if sig ~= monitorSignature then
+    if (mon and mon ~= appliedMonitor) or sig ~= monitorSignature then
+      if mon then
+        D.setelan.monitor = mon
+        appliedMonitor = mon
+      end
       monitorSignature = sig
-      appliedMonitor = D.setelan.monitor
       layar.applyCurrent(0, 0, appliedMonitor)
     end
   end

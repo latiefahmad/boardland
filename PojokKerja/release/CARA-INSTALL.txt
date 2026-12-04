@@ -1,11 +1,11 @@
-POJOK KERJA 1.0
+POJOK KERJA 1.1.1
 Cara memasang di komputer atau laptop lain
 ====================================================================
 
 Untuk pemasangan baru (fresh install), kamu hanya perlu:
 
-  1. Rainmeter 5.0 atau lebih baru
-  2. Berkas PojokKerja_1.0.rmskin
+  1. Rainmeter 4.5.28 atau lebih baru
+  2. Berkas PojokKerja_1.1.1.rmskin
 
 Tidak perlu membawa folder proyek D:\Pegboard, berkas data, atau gambar.
 Paket .rmskin sudah berisi seluruh skin, font, gambar, dan skrip.
@@ -14,9 +14,9 @@ Paket .rmskin sudah berisi seluruh skin, font, gambar, dan skrip.
 LANGKAH PEMASANGAN
 --------------------------------------------------------------------
 
-  1. Unduh dan pasang Rainmeter 5.0 atau lebih baru dari
+  1. Unduh dan pasang Rainmeter 4.5.28 atau lebih baru dari
      https://www.rainmeter.net/
-  2. Klik dua kali berkas PojokKerja_1.0.rmskin.
+  2. Klik dua kali berkas PojokKerja_1.1.1.rmskin.
   3. Di jendela pemasang, biarkan opsi "Muat skin setelah pemasangan"
      tercentang.
   4. Klik "Pasang".
@@ -59,16 +59,18 @@ MASALAH UMUM
 - Punya dua monitor atau lebih? Klik kanan papan, buka "Custom skin actions",
   lalu pilih "Pindah monitor". Papan pindah dan diskalakan otomatis agar muat.
   Menu "Display monitor" bawaan Rainmeter tidak dipakai. Pilihan tersimpan.
-- Rainmeter 5.0 atau lebih baru diperlukan.
+- Rainmeter 4.5.28 atau lebih baru diperlukan.
 
 --------------------------------------------------------------------
 ISI PAKET
 --------------------------------------------------------------------
 
-  PojokKerja_1.0.rmskin
-  PojokKerja_1.0.rmskin.sha256
+  PojokKerja_1.1.1.rmskin
+  PojokKerja_1.1.1.rmskin.sha256
   CARA-INSTALL.txt
   Panduan.txt
   README.md
 
 Pojok Kerja by Latief Ahmad. Dibuat dengan Rainmeter.
+Lisensi skin: CC BY-NC 4.0. Teks lengkap ada di @Resources\Lisensi.txt
+di dalam paket. Font memakai lisensi masing-masing.

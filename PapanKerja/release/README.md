@@ -10,7 +10,7 @@ dipakai saat kamu mengimpor kalender Google atau membuka Spotify.
 ## Sekilas
 
 - Resolusi: menyesuaikan layar otomatis (desain dasar **1920 x 1080**)
-- Rainmeter **5.0** atau lebih baru
+- Rainmeter **4.5.28** atau lebih baru
 - Windows 10/11 64-bit
 - Data tersimpan lokal di `%APPDATA%\Rainmeter\PapanKerja.data.lua`
 - Pemakaian RAM Rainmeter sekitar 70–85 MB saat papan dan catatan aktif
@@ -22,15 +22,15 @@ dipakai saat kamu mengimpor kalender Google atau membuka Spotify.
 
 | Berkas | Keterangan |
 | --- | --- |
-| `PapanKerja_1.0.rmskin` | Paket skin yang dipasang lewat Rainmeter |
+| `PapanKerja_1.1.1.rmskin` | Paket skin yang dipasang lewat Rainmeter |
 | `Panduan.txt` | Panduan singkat, juga bisa dibuka dari panel pengaturan |
 | `README.md` | Berkas yang sedang kamu baca |
-| `PapanKerja_1.0.rmskin.sha256` | Checksum untuk memeriksa keutuhan paket |
+| `PapanKerja_1.1.1.rmskin.sha256` | Checksum untuk memeriksa keutuhan paket |
 
 ## Cara memasang
 
-1. Pasang Rainmeter 5.0 atau lebih baru dari [rainmeter.net](https://www.rainmeter.net/).
-2. Klik dua kali `PapanKerja_1.0.rmskin`.
+1. Pasang Rainmeter 4.5.28 atau lebih baru dari [rainmeter.net](https://www.rainmeter.net/).
+2. Klik dua kali `PapanKerja_1.1.1.rmskin`.
 3. Di jendela pemasang, biarkan opsi **Muat skin setelah pemasangan** tercentang.
 4. Klik **Pasang**.
 5. Papan akan muncul di desktop. Kalau jendela lain sedang terbuka, tekan
@@ -45,7 +45,7 @@ menampilkan peringatan, pilih **More info** lalu **Run anyway**. Kamu juga
 bisa memeriksa checksum dengan perintah:
 
 ```powershell
-Get-FileHash .\PapanKerja_1.0.rmskin -Algorithm SHA256
+Get-FileHash .\PapanKerja_1.1.1.rmskin -Algorithm SHA256
 ```
 
 Bandingkan hasilnya dengan isi berkas `.sha256`.
@@ -294,7 +294,7 @@ kemajuan di komputer ini ke contoh awal.
 **Teks terlihat kecil atau terpotong.**
 Papan menyesuaikan ukuran layar otomatis. Kalau tampilan masih aneh,
 tutup Rainmeter, hapus folder skin lama, lalu pasang ulang paket. Pastikan
-Rainmeter 5.0 atau lebih baru sudah terpasang.
+Rainmeter 4.5.28 atau lebih baru sudah terpasang.
 
 ## Menghapus
 
@@ -308,19 +308,30 @@ Rainmeter 5.0 atau lebih baru sudah terpasang.
 
 ## Lisensi dan kredit
 
-- Desain dan teks: Papan Kerja.
-- Font **Chewy** oleh Font Diner, Inc DBA Sideshow (Apache License 2.0).
-- Font **Fredoka** oleh The Fredoka Project Authors (SIL Open Font License 1.1).
-- Font **VT323** oleh The VT323 Project Authors (SIL Open Font License 1.1).
+Papan Kerja adalah bagian dari koleksi **BoardLand** oleh Latief Ahmad.
+Desain, teks, dan gambar skin dilisensikan di bawah
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Kamu boleh
+memakai, menyalin, dan mengubah skin untuk keperluan nonkomersial dengan
+mencantumkan kredit. Penggunaan komersial memerlukan izin. Teks lisensi
+lengkap ada di `@Resources\Lisensi.txt` di dalam folder skin.
 
-Teks lisensi lengkap ada di `@Resources\Fonts\Lisensi-Font.txt` di dalam
-folder skin.
+Font yang disertakan memiliki lisensi masing-masing:
+
+- **Chewy** oleh Font Diner, Inc DBA Sideshow (Apache License 2.0).
+- **Fredoka** oleh The Fredoka Project Authors (SIL Open Font License 1.1).
+- **VT323** oleh The VT323 Project Authors (SIL Open Font License 1.1).
+
+Teks lisensi font ada di `@Resources\Fonts\Lisensi-Font.txt`.
 
 Rainmeter adalah perangkat lunak terpisah dan tidak disertakan dalam paket
 ini. Unduh Rainmeter dari situs resminya.
 
 ## Versi
 
-**1.0** - Desember 2026
+**1.1.1** - Desember 2026
+
+- Lisensi CC BY-NC 4.0 dipakai seragam oleh semua skin.
+- Skala otomatis monitor disamakan dengan BluePastel dan Pojok Kerja.
+- Kebutuhan minimum memakai Rainmeter 4.5.28, versi stabil.
 
 Selamat bekerja. Sedikit-sedikit, lama-lama menjadi bukit.

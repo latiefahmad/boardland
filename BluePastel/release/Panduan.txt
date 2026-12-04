@@ -175,6 +175,17 @@ Log:
   %APPDATA%\Rainmeter\Rainmeter.log
 
 ============================================================
+LISENSI
+============================================================
+BluePastel by Latief Ahmad, bagian dari BoardLand.
+Desain, teks, dan gambar skin dilisensikan CC BY-NC 4.0.
+Boleh dipakai dan diubah untuk keperluan nonkomersial dengan
+kredit. Penggunaan komersial memerlukan izin. Teks lengkap ada
+di @Resources\Lisensi.txt.
+Font memakai lisensi masing-masing. Lihat
+@Resources\Fonts\Lisensi-Font.txt.
+
+============================================================
 TERIMA KASIH
 ============================================================
 Selamat bekerja dengan tenang. Semoga hari-harimu lebih ringan.

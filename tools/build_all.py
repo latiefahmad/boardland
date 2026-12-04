@@ -1,9 +1,9 @@
-"""Bangun ulang ketiga skin, paket .rmskin, dan situs dari satu perintah.
+"""Bangun ulang koleksi skin, paket .rmskin, dan situs dari satu perintah.
 
 Urutan:
   1. generator INI masing-masing skin
-  2. patch badge/tautan pembaruan dan versi 1.1.0
-  3. paket .rmskin (termasuk panel Pegboard\\Pembaruan)
+  2. patch badge/tautan pembaruan dan versi terbaru
+  3. paket .rmskin (termasuk panel BoardLand\\Pembaruan)
   4. situs docs/ dan manifest pembaruan
 
 Pemakaian:

@@ -7,6 +7,7 @@ oleh langkah pemasangan.
 
 from __future__ import annotations
 
+import json
 import math
 import shutil
 from pathlib import Path
@@ -17,6 +18,11 @@ SKIN = ROOT / "skin"
 LUA = SKIN / "@Resources" / "Lua"
 SCRIPTS = SKIN / "@Resources" / "Scripts"
 PENGATURAN = SKIN / "Pengaturan"
+VERSIONS = json.loads((ROOT.parent / "versions.json").read_text(encoding="utf-8"))
+VERSION = next(s["version"] for s in VERSIONS["skins"] if s["id"] == "pojokkerja")
+MIN_RAINMETER = next(
+    s["minRainmeter"] for s in VERSIONS["skins"] if s["id"] == "pojokkerja"
+)
 
 for p in (LUA, SCRIPTS, PENGATURAN):
     p.mkdir(parents=True, exist_ok=True)
@@ -110,7 +116,7 @@ add(
     "[Metadata]",
     "Name=Pojok Kerja",
     "Author=Latief Ahmad",
-    "Version=1.0",
+    f"Version={VERSION}",
     "License=CC BY-NC 4.0",
     "Information=Meja kerja hangat dengan akuarium, catatan, tugas, dan pintasan folder.",
     "",
@@ -204,7 +210,7 @@ add(
     "Y=0",
     "W=1920",
     "H=1080",
-    "ImageName=#@#Images\\Latar\\pagi.png",
+    "ImageName=#@#Images\\Latar\\pagi.jpg",
     "UpdateDivider=-1",
     "",
     "[MeterLatarB]",
@@ -213,7 +219,7 @@ add(
     "Y=0",
     "W=1920",
     "H=1080",
-    "ImageName=#@#Images\\Latar\\pagi.png",
+    "ImageName=#@#Images\\Latar\\pagi.jpg",
     "ImageAlpha=0",
     "Hidden=1",
     "UpdateDivider=-1",
@@ -1427,7 +1433,8 @@ sadd(
     "[Metadata]",
     "Name=Pojok Kerja - Pengaturan",
     "Author=Latief Ahmad",
-    "Version=1.0",
+    f"Version={VERSION}",
+    "License=CC BY-NC 4.0",
     "",
     "[Variables]",
     "@Include=#@#Variables.inc",
@@ -2039,7 +2046,7 @@ sadd(
     "FontSize=7.4",
     "FontColor=#WarnaRedup#",
     "AntiAlias=1",
-    "Text=Pojok Kerja 1.0  ·  Rainmeter 5.0+",
+    f"Text=Pojok Kerja {VERSION}  ·  Rainmeter {MIN_RAINMETER}+",
     "",
     "[MeterPindahMonitorBg]",
     "Meter=Shape",

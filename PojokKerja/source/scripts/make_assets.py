@@ -170,8 +170,21 @@ def make_wallpapers(base: Image.Image):
         im = pagi if phase == "pagi" else (
             color_phase(pagi, "malam") if phase == "malam" else color_phase(base, phase)
         )
-        im.save(LATAR / f"{phase}.png", optimize=True)
+        im.save(
+            LATAR / f"{phase}.jpg",
+            "JPEG",
+            quality=90,
+            optimize=True,
+            progressive=True,
+            subsampling=1,
+        )
         im.resize((960, 540), Image.LANCZOS).save(PREVIEW / f"latar_{phase}.jpg", quality=88)
+    # Bersihkan latar PNG dari versi lama supaya paket tidak membawa
+    # gambar ganda. lampu.png tetap PNG karena memakai transparansi.
+    for phase in ("pagi", "siang", "sore", "malam"):
+        lama = LATAR / f"{phase}.png"
+        if lama.exists():
+            lama.unlink()
 
 
 def make_lamp_glow():
@@ -651,7 +664,7 @@ def make_pellet():
 # ---------------------------------------------------------------------------
 
 def make_banner():
-    base = Image.open(LATAR / "pagi.png").convert("RGB")
+    base = Image.open(LATAR / "pagi.jpg").convert("RGB")
     # crop area papan dan meja
     crop = base.crop((110, 20, 1250, 760)).resize((600, 390), Image.LANCZOS)
     crop = crop.crop((0, 65, 600, 325))
@@ -665,7 +678,7 @@ def make_banner():
     d.text((300, 137), "meja kecil, ide besar", font=font("Fredoka-SemiBold.ttf", 12),
            fill=MUTE + (255,), anchor="mm")
     d.line([(150, 160), (450, 160)], fill=(229, 203, 178, 255), width=2)
-    d.text((300, 181), "Rainmeter 5.0+  •  papan kerja hangat", font=font("Fredoka-Regular.ttf", 9),
+    d.text((300, 181), "Rainmeter 4.5.28+  •  papan kerja hangat", font=font("Fredoka-Regular.ttf", 9),
            fill=MUTE + (255,), anchor="mm")
     crop.convert("RGB").save(SRC / "assets" / "rmskin.bmp", format="BMP")
     crop.convert("RGB").save(PREVIEW / "banner.jpg", quality=92)
