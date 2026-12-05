@@ -135,6 +135,33 @@
           ]
         }
       ]
+    },
+    {
+      "id": "blackboard",
+      "name": "Black Board",
+      "config": "BlackBoard",
+      "version": "1.0",
+      "released": "2026-12-05",
+      "size": 722028,
+      "sha256": "86484819a9cc48ee5ccb04e90d6821d67305ab5012d2ef8224c8e89e4779c56b",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/blackboard-v1.0/BlackBoard_1.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/blackboard-v1.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/blackboard.txt",
+      "minRainmeter": "4.5.28",
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "notes": [
+            "Rilis pertama: target, tiga catatan progresif, timer, kalender, agenda, jadwal salat, dan pemutar musik.",
+            "Galeri foto bisa diganti lewat dialog; klik kanan untuk mengembalikan ilustrasi awal.",
+            "Jadwal salat Kemenag mengikuti kota pilihan, dengan hitungan lokal sebagai cadangan.",
+            "Volume memakai HUD dan spectrum musik ikut bergerak.",
+            "Titik dua jam berkedip tiap detik, taskbar tetap terlihat, dan teks musik tidak terpotong.",
+            "Tanggal Hijriah memakai tabel Umm al-Qura; skala otomatis dan pilihan monitor seperti papan lain."
+          ]
+        }
+      ]
     }
   ]
 }

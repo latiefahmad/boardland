@@ -245,6 +245,72 @@
         "PojokKerja.waktu.txt"
       ],
       "highlight": "Paket jauh lebih ringan, lisensi seragam, dan skala monitor aktif."
+    },
+    {
+      "id": "blackboard",
+      "name": "Black Board",
+      "config": "BlackBoard",
+      "tagline": "Papan gelap untuk hari yang fokus.",
+      "description": "Kanvas gelap dengan target, catatan tempel, timer, kalender Hijriah, jadwal salat Kemenag, dan pemutar musik. Galeri foto bisa diganti dan volume punya HUD sendiri.",
+      "fit": "Black Board cocok kalau kamu suka desktop gelap yang tenang. Semua alat penting ada di satu layar, dengan aksen ungu yang lembut.",
+      "version": "1.0",
+      "released": "2026-12-05",
+      "tag": "blackboard-v1.0",
+      "file": "BlackBoard_1.0.rmskin",
+      "size": 722028,
+      "sha256": "86484819a9cc48ee5ccb04e90d6821d67305ab5012d2ef8224c8e89e4779c56b",
+      "minRainmeter": "4.5.28",
+      "accent": "#8b5cf6",
+      "cardFeatures": [
+        "Target, tiga catatan, dan galeri foto",
+        "Timer, kalender Hijriah, dan agenda",
+        "Jadwal salat Kemenag sesuai kota",
+        "Pemutar musik dengan spectrum dan HUD volume"
+      ],
+      "features": [
+        "Jam dengan titik dua berkedip dan tiga foto galeri yang bisa diganti",
+        "Tiga target harian dengan centang dan progres",
+        "Tiga catatan tempel per halaman dengan empat warna",
+        "Timer Fokus 25, Rehat 5, dan Panjang 15 menit",
+        "Kalender Masehi dengan tanggal Hijriah Umm al-Qura",
+        "Agenda harian dengan penanda di kalender",
+        "Jadwal salat Kemenag per kota, dengan hitungan lokal saat offline",
+        "Pemutar musik Windows dengan sampul bulat dan spectrum bergerak",
+        "HUD volume yang menyatu dengan tombol speaker",
+        "Tombol cepat ikon desktop dan Spotify",
+        "Skala otomatis mengikuti monitor"
+      ],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "notes": [
+            "Rilis pertama: target, tiga catatan progresif, timer, kalender, agenda, jadwal salat, dan pemutar musik.",
+            "Galeri foto bisa diganti lewat dialog; klik kanan untuk mengembalikan ilustrasi awal.",
+            "Jadwal salat Kemenag mengikuti kota pilihan, dengan hitungan lokal sebagai cadangan.",
+            "Volume memakai HUD dan spectrum musik ikut bergerak.",
+            "Titik dua jam berkedip tiap detik, taskbar tetap terlihat, dan teks musik tidak terpotong.",
+            "Tanggal Hijriah memakai tabel Umm al-Qura; skala otomatis dan pilihan monitor seperti papan lain."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/blackboard-800.webp",
+        "full": "assets/img/blackboard.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1600,
+        "fullHeight": 900,
+        "alt": "Black Board: papan gelap dengan target, catatan progresif, timer, kalender, jadwal salat Kemenag, galeri foto, dan pemutar musik."
+      },
+      "soft": "#e7ddff",
+      "tape": "rgba(177, 140, 255, 0.55)",
+      "data": [
+        "BlackBoard.data.lua",
+        "BlackBoard.foto/",
+        "BlackBoard.shalat/"
+      ],
+      "highlight": "Galeri foto, jadwal Kemenag, HUD volume, dan spectrum dalam satu papan gelap."
     }
   ]
 }

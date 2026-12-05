@@ -1,6 +1,6 @@
-# UnduhPembaruan.ps1 - unduh, verifikasi, lalu buka installer Pegboard
+# UnduhPembaruan.ps1 - unduh, verifikasi, lalu buka installer BoardLand
 #
-# Dipanggil oleh panel Pegboard\Pembaruan lewat os.execute. Berkas
+# Dipanggil oleh panel Pembaruan BoardLand lewat os.execute. Berkas
 # permintaan berisi url, sha256, size, dan file. Skrip ini tidak pernah
 # menjalankan berkas sebelum checksum cocok.
 
@@ -57,7 +57,7 @@ try {
     $ukuran = [string]$data['size']
 
     if ($url -notmatch '^https://github\.com/latiefahmad/boardland/releases/download/') {
-        throw 'Alamat unduhan bukan rilis resmi Pegboard.'
+        throw 'Alamat unduhan bukan rilis resmi BoardLand.'
     }
     if ($sha -notmatch '^[0-9a-f]{64}$') {
         throw 'Checksum SHA-256 di manifest tidak valid.'
@@ -66,7 +66,7 @@ try {
         throw 'Nama berkas unduhan tidak valid.'
     }
 
-    $folder = Join-Path ([System.IO.Path]::GetTempPath()) 'Pegboard'
+    $folder = Join-Path ([System.IO.Path]::GetTempPath()) 'BoardLand'
     if (-not (Test-Path -LiteralPath $folder)) {
         New-Item -ItemType Directory -Path $folder | Out-Null
     }

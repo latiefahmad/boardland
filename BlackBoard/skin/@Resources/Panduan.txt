@@ -1,0 +1,279 @@
+PANDUAN BLACK BOARD
+============================================================
+
+Black Board adalah papan kerja gelap untuk Rainmeter. Semua widget
+menempel di wallpaper 1920x1080, jadi desktop tetap terlihat seperti
+satu papan utuh, bukan kumpulan jendela.
+
+Papan ini bagian dari koleksi BoardLand karya Latief Ahmad.
+
+
+KEBUTUHAN
+------------------------------------------------------------
+- Windows 10 atau Windows 11
+- Rainmeter 4.5.28 atau lebih baru
+- Resolusi yang disarankan: 1920x1080
+- Koneksi internet dipakai untuk jadwal salat Kemenag, memeriksa
+  pembaruan, dan membuka Spotify Web. Papan tetap bisa dipakai
+  tanpa internet dengan jadwal hitungan lokal.
+
+
+MEMASANG
+------------------------------------------------------------
+1. Pasang Rainmeter lebih dulu dari https://www.rainmeter.net.
+2. Buka BlackBoard_1.0.rmskin, lalu ikuti petunjuk pemasangan.
+3. Setelah selesai, papan langsung tampil di desktop.
+
+Kalau papan tidak muncul, buka Rainmeter Manage, pilih folder
+BlackBoard, lalu muat BlackBoard.ini.
+
+Papan memakai AlwaysOnTop -2 (menempel di desktop). Jadi papan
+berada di belakang jendela lain dan tidak menghalangi pekerjaan.
+Klik kanan papan untuk membuka menu:
+- Pindah monitor
+- Buka panduan
+- Muat ulang papan
+
+
+ISI PAPAN
+------------------------------------------------------------
+KIRI
+- Jam kecil di rak.
+- Tiga foto galeri di bawah rak. Klik foto untuk menggantinya
+  dengan gambarmu, atau klik kanan untuk kembali ke ilustrasi awal.
+
+TENGAH
+- Target hari ini: tiga baris target dengan kotak centang.
+- Pemutar musik: judul, artis, sampul bulat, dan tombol sebelumnya,
+  putar/jeda, berikutnya.
+- Catatan: tiga catatan tempel per halaman dengan warna bergiliran.
+
+KANAN
+- Timer: mode Fokus 25 menit, Rehat 5 menit, dan Panjang 15 menit.
+- Kalender: bulan Masehi, tanggal Hijriah, agenda harian, dan
+  penanda tanggal yang punya agenda.
+- Jadwal salat: Subuh, Dzuhur, Ashar, Maghrib, Isya, dan hitung
+  mundur ke salat berikutnya.
+
+POJOK KANAN ATAS
+- Tombol matahari: sembunyikan atau tampilkan ikon desktop.
+- Tombol speaker: tampilkan HUD volume. Scroll untuk mengatur
+  volume, klik tengah untuk bisu, klik lagi untuk menutup HUD.
+- Tombol musik: buka Spotify (aplikasi, lalu Spotify Web).
+
+
+TARGET HARI INI
+------------------------------------------------------------
+- Klik kotak centang untuk menandai target selesai.
+- Klik teks target untuk mengubahnya.
+- Klik tanda x di kanan untuk menghapus satu target.
+- Klik "hapus yang sudah selesai" untuk membersihkan semua target
+  yang sudah dicentang.
+- Klik kolom "tambah target, lalu Enter" untuk menulis target baru.
+  Tekan Enter untuk menyimpan, Esc untuk membatalkan.
+
+Papan menyimpan maksimal tiga target. Ini disengaja agar daftar
+tetap ringkas dan bisa dibaca sekali lihat.
+
+
+CATATAN
+------------------------------------------------------------
+- Tombol panah atas dan bawah memindahkan halaman catatan.
+- Tombol "+ catatan" menambah catatan baru.
+- Klik catatan untuk mengubah isinya.
+- Klik kanan catatan untuk menghapusnya.
+- Warna catatan bergiliran otomatis: peach, kuning, hijau, pink.
+
+Papan menyimpan maksimal dua belas catatan. Setiap halaman
+menampilkan tiga catatan, jadi ada empat halaman. Catatan baru
+masuk ke slot berikutnya; halaman berpindah sendiri saat slot
+pertama halaman baru terisi.
+
+
+GALERI FOTO
+------------------------------------------------------------
+- Klik salah satu foto di bawah rak untuk memilih gambar.
+- Dialog Windows terbuka; pilih gambar JPG, PNG, atau format lain
+  yang didukung Windows.
+- Papan memotong gambar agar pas di bingkai dan menyimpan salinan
+  kecil di @Resources\Images\Foto. Berkas aslimu tidak diubah.
+- Klik kanan foto untuk mengembalikan ilustrasi awal.
+- Kalau dialog ditutup tanpa memilih gambar, foto lama tetap
+  dipakai.
+
+
+KALENDER DAN AGENDA
+------------------------------------------------------------
+- Tombol panah di kiri dan kanan judul bulan berpindah bulan.
+- Klik tanggal untuk memilihnya. Tanggal terpilih berwarna pink.
+- Tanggal hari ini diberi garis ungu.
+- Titik kecil di bawah tanggal menandakan ada agenda.
+- Kolom di bawah kalender menampilkan ringkasan agenda tanggal
+  terpilih.
+- Tulis agenda di kolom "tambah agenda, lalu Enter".
+  Awali dengan jam bila perlu, contoh: 09.30 Rapat mingguan.
+- Klik tanda x di kanan ringkasan untuk menghapus semua agenda
+  pada tanggal itu.
+
+Tanggal Hijriah memakai tabel Umm al-Qura, bukan hitungan
+aritmetika, supaya awal bulan mendekati kalender resmi.
+
+
+TIMER
+------------------------------------------------------------
+- Tab Fokus: 25 menit.
+- Tab Rehat: 5 menit.
+- Tab Panjang: 15 menit.
+- Tombol tengah memulai atau menjeda timer.
+- Tombol kiri mengatur ulang timer ke durasi mode aktif.
+- Tombol kanan berpindah ke mode berikutnya.
+- Empat titik menunjukkan sesi fokus yang sudah selesai hari ini.
+  Setiap empat sesi, papan menawarkan Rehat Panjang.
+
+Timer tetap berjalan walau Rainmeter ditutup. Saat papan dimuat
+lagi, sisa waktu dihitung dari jam sistem.
+
+
+JADWAL SALAT
+------------------------------------------------------------
+Jadwal diambil dari Kemenag lewat layanan MyQuran. Kota acuan
+disimpan di komputer dan dipakai lagi saat papan dimuat.
+
+- Klik baris "Menuju ..." atau label kota di bawahnya untuk
+  mengganti kota.
+- Tulis nama kota, misalnya Bandung atau Surabaya, lalu Enter.
+- Papan mencari kota dan mengunduh jadwal bulan berjalan.
+- Jadwal disimpan supaya tidak perlu diunduh terus-menerus.
+
+Kalau internet tidak tersedia atau kota tidak ditemukan, papan
+memakai hitungan matahari lokal dengan Jakarta sebagai acuan.
+Untuk mengubah acuan lokal, buka BlackBoard.ini dan ubah variabel
+ShalatLat, ShalatLon, dan ShalatTz di bagian [Variables]. Setelah
+itu klik kanan papan, lalu pilih Muat ulang papan.
+
+Hitung mundur berjalan setiap detik dan otomatis berpindah ke
+salat berikutnya. Jadwal Kemenag tetap mengikuti jadwal resmi
+setempat.
+
+
+PEMUTAR MUSIK
+------------------------------------------------------------
+Papan membaca sesi media Windows (Spotify, aplikasi musik lain,
+atau browser). Kalau belum ada yang diputar, kolom judul
+menampilkan "Belum ada musik".
+
+- Tombol sebelumnya dan berikutnya mengganti lagu.
+- Tombol tengah memutar atau menjeda.
+- Klik sampul untuk membuka Spotify.
+
+Kalau aplikasi Spotify tidak ditemukan, tombol musik membuka
+Spotify Web di browser.
+
+
+TOMBOL CEPAT
+------------------------------------------------------------
+- Matahari menjalankan skrip PowerShell kecil yang menyembunyikan
+  atau menampilkan ikon desktop. Wallpaper tidak berubah.
+- Speaker menampilkan HUD volume di pojok kanan atas. Scroll pada
+  tombol atau HUD untuk menaikkan/menurunkan volume 5%, klik tengah
+  untuk bisu, dan klik tombol untuk menyembunyikan HUD. HUD menutup
+  sendiri setelah tiga detik.
+- Musik membuka Spotify.
+
+Skrip ikon desktop memakai API Windows biasa, tanpa plugin
+tambahan. Setelah Explorer dimulai ulang, ikon desktop kembali
+tampil; klik tombol matahari lagi bila ingin menyembunyikannya.
+
+
+DATA DAN PRIVASI
+------------------------------------------------------------
+Data pribadi disimpan di:
+
+  %APPDATA%\Rainmeter\BlackBoard.data.lua
+  %APPDATA%\Rainmeter\BlackBoard.foto\
+  %APPDATA%\Rainmeter\BlackBoard.shalat\
+
+Berkas data berisi target, catatan, agenda, pilihan tanggal, sesi
+timer, dan pilihan monitor. Folder foto menyimpan catatan gambar
+pilihanmu. Folder salat menyimpan kota acuan dan jadwal Kemenag
+yang sudah diunduh. Foto galeri yang sudah dipotong disimpan di
+@Resources\Images\Foto di folder skin.
+
+Kota yang dipilih dikirim ke layanan MyQuran untuk mengambil
+jadwal salat. Target, catatan, agenda, timer, dan foto tidak
+dikirim ke server.
+
+Memperbarui skin tidak menghapus berkas data ini. Menghapus skin
+lewat Rainmeter juga tidak menghapus data. Kalau ingin memulai
+dari awal, tutup Rainmeter, hapus BlackBoard.data.lua, lalu muat
+papan lagi.
+
+Papan memakai plugin yang disertakan Rainmeter: InputText,
+NowPlaying, RunCommand, WebParser, AudioLevel, dan Win7Audio.
+
+
+MONITOR DAN SKALA
+------------------------------------------------------------
+Klik kanan papan, pilih Pindah monitor. Papan akan berpindah ke
+monitor berikutnya dan menskalakan kanvas 1920x1080 agar muat
+penuh. Pilihan monitor disimpan dan dipakai lagi saat papan
+dimuat.
+
+Kalau monitor dicabut, papan kembali ke monitor utama. Skala
+Windows boleh 100%, 125%, atau 150%; papan menyesuaikan sendiri.
+
+
+PEMBARUAN
+------------------------------------------------------------
+Papan memeriksa manifest pembaruan setiap dua jam. Kalau ada versi
+baru, label kecil muncul di kiri bawah. Klik label itu untuk
+membuka panel pembaruan, lalu pilih Unduh Sekarang atau Nanti.
+
+Unduhan memakai PowerShell bawaan Windows dan diperiksa dengan
+SHA-256 sebelum installer dibuka. Data pengguna tidak ikut
+diganti.
+
+
+MASALAH UMUM
+------------------------------------------------------------
+Papan tidak muncul
+- Pastikan Rainmeter berjalan.
+- Buka Manage, pilih BlackBoard, muat BlackBoard.ini.
+- Pastikan resolusi monitor minimal 1280x720.
+
+Teks terlihat sebagai kotak
+- Font Fredoka dan Chewy harus terpasang. Paket .rmskin sudah
+  memasangnya. Pasang ulang paket bila perlu.
+
+Jadwal salat terlihat aneh
+- Klik label kota dan pilih kota yang benar.
+- Periksa koneksi internet untuk jadwal Kemenag.
+- Saat offline, papan memakai hitungan lokal dari ShalatLat,
+  ShalatLon, dan ShalatTz di BlackBoard.ini. Muat ulang papan
+  setelah mengubahnya.
+
+Lagu tidak muncul
+- Putar lagu di Spotify atau aplikasi lain lebih dulu.
+- Beberapa aplikasi tidak membagikan info lagu ke Windows.
+
+Foto galeri tidak berubah
+- Dialog foto mungkin tertutup jendela lain; klik foto lagi.
+- Pastikan gambar bisa dibuka di Windows.
+- Klik kanan foto untuk kembali ke ilustrasi awal.
+
+Ikon desktop tidak kembali
+- Klik tombol matahari sekali lagi.
+- Kalau perlu, mulai ulang Explorer dari Task Manager.
+
+Timer tidak berbunyi
+- Black Board belum memakai suara. Timer hanya menampilkan waktu
+  dan pesan di papan.
+
+
+KREDIT
+------------------------------------------------------------
+Desain dan kode: Latief Ahmad
+Font: Fredoka (SIL Open Font License), Chewy (Apache License 2.0)
+Lisensi skin: CC BY-NC 4.0
+
+Terima kasih sudah memakai BoardLand.

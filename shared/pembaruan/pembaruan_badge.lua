@@ -3,7 +3,7 @@
 -- Setiap papan utama punya satu WebParser yang membaca manifest di
 -- https://latiefahmad.github.io/boardland/updates/<id>.txt. Skrip ini
 -- membandingkan versi manifest dengan versi skin, menampilkan label
--- kecil di bawah papan, lalu membuka panel bersama Pegboard\Pembaruan.
+-- kecil di bawah papan, lalu membuka panel pembaruan BoardLand.
 --
 -- Berkas ini hanya memakai ASCII. Data non-ASCII tidak pernah ditulis
 -- ke berkas status; panel membaca teks lengkap langsung dari manifest.

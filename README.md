@@ -5,11 +5,14 @@ Koleksi skin Rainmeter untuk desktop Windows:
 - **BluePastel** - papan pastel biru-ungu dengan kalender, to-do, self-care, catatan, dan rak buku.
 - **Papan Kerja** - meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus.
 - **Pojok Kerja** - sudut meja hangat dengan akuarium, papan catatan, tugas, dan lampu meja.
+- **Black Board** - papan gelap dengan target, catatan progresif, timer, kalender Hijriah, agenda, jadwal salat Kemenag per kota, galeri foto yang bisa diganti, HUD volume, dan pemutar musik berspectrum.
 
 Situs: <https://latiefahmad.github.io/boardland/>  
 Rilis: <https://github.com/latiefahmad/boardland/releases>
 
 Semua skin memakai Rainmeter 4.5.28 atau lebih baru. Tidak perlu akun dan tidak ada langganan. Seluruh skin dilisensikan CC BY-NC 4.0.
+
+Black Board mengambil jadwal salat dari Kemenag lewat MyQuran. Kalau internet tidak tersedia, jadwal dihitung lokal dari tanggal. Foto galeri pilihanmu dirender ke folder skin supaya bisa dibaca Rainmeter, sedangkan data catatan dan timer tetap di `%APPDATA%\Rainmeter`.
 
 ## Lisensi
 
@@ -27,7 +30,7 @@ Font yang disertakan memiliki lisensi masing-masing. Lihat
 
 | Folder | Isi |
 |---|---|
-| `BluePastel/`, `PapanKerja/`, `PojokKerja/` | sumber, INI hasil generate, dan paket rilis tiap skin |
+| `BluePastel/`, `PapanKerja/`, `PojokKerja/`, `BlackBoard/` | sumber, INI hasil generate, dan paket rilis tiap skin |
 | `shared/pembaruan/` | panel pembaruan, skrip badge, dan pengunduh PowerShell |
 | `site/` | templat halaman landing |
 | `docs/` | hasil situs untuk GitHub Pages dan manifest pembaruan |
@@ -41,7 +44,8 @@ Skin yang benar-benar dipakai Rainmeter ada di:
 %USERPROFILE%\Documents\Rainmeter\Skins\BluePastel
 %USERPROFILE%\Documents\Rainmeter\Skins\PapanKerja
 %USERPROFILE%\Documents\Rainmeter\Skins\PojokKerja
-%USERPROFILE%\Documents\Rainmeter\Skins\Pegboard
+%USERPROFILE%\Documents\Rainmeter\Skins\BlackBoard
+%USERPROFILE%\Documents\Rainmeter\Skins\BoardLand
 ```
 
 ## Build
@@ -56,7 +60,19 @@ Perintah itu menjalankan generator INI, memasang badge/tautan pembaruan, membung
 semua `.rmskin`, lalu membangun ulang `docs/` dan manifest di `docs/updates/`.
 Ukuran dan SHA-256 paket ditulis balik ke `versions.json` oleh `tools/build_site.py`.
 
-Build satu langkah bisa dijalankan terpisah, misalnya:
+Tiga skin lama (BluePastel, Papan Kerja, Pojok Kerja) dibekukan. Untuk merilis
+Black Board saja, jangan jalankan `build_all.py` karena langkah itu ikut membungkus
+ulang paket lama. Jalankan urutan khusus berikut:
+
+```powershell
+py BlackBoard\source\scripts\make_assets.py
+py BlackBoard\source\scripts\make_skin.py
+py BlackBoard\source\scripts\make_preview.py
+py BlackBoard\source\scripts\make_rmskin.py
+py tools\build_site.py
+```
+
+Build satu langkah juga bisa dijalankan terpisah, misalnya:
 
 ```powershell
 py tools\patch_skins.py
@@ -77,14 +93,14 @@ py tools\build_site.py
 Alur pembaruan di dalam skin:
 
 - Badge kecil di papan memeriksa `https://latiefahmad.github.io/boardland/updates/<id>.txt`.
-- Saat ada versi lebih baru, badge membuka panel `Pegboard\Pembaruan`.
+- Saat ada versi lebih baru, badge membuka panel `BoardLand\Pembaruan`.
 - Panel menawarkan **Unduh Sekarang** atau **Nanti**. Tidak ada unduhan diam-diam.
 - Unduhan memakai PowerShell bawaan Windows, dicek ukuran dan SHA-256, lalu installer dibuka.
 - Pilihan **Nanti** menyimpan versi yang dilewati; badge hanya muncul lagi untuk versi yang lebih baru.
 
-Status pembaruan disimpan di `%APPDATA%\Rainmeter\Pegboard.pembaruan`. Berkas
-permintaan dan hasil unduhan memakai nama `Pegboard.unduh.txt` dan
-`Pegboard.unduh.hasil.txt` di folder yang sama. Data pengguna tidak ikut diganti.
+Status pembaruan disimpan di `%APPDATA%\Rainmeter\BoardLand.pembaruan`. Berkas
+permintaan dan hasil unduhan memakai nama `BoardLand.unduh.txt` dan
+`BoardLand.unduh.hasil.txt` di folder yang sama. Data pengguna tidak ikut diganti.
 
 ## Data pengguna
 
@@ -96,6 +112,9 @@ Data skin disimpan di `%APPDATA%\Rainmeter`, bukan di folder paket:
 %APPDATA%\Rainmeter\PojokKerja.data.lua
 %APPDATA%\Rainmeter\PojokKerja.pilihan.txt
 %APPDATA%\Rainmeter\PojokKerja.waktu.txt
+%APPDATA%\Rainmeter\BlackBoard.data.lua
+%APPDATA%\Rainmeter\BlackBoard.foto\
+%APPDATA%\Rainmeter\BlackBoard.shalat\
 ```
 
 Paket `.rmskin` tidak membawa data pengguna. Saat memindahkan skin ke komputer lain,

@@ -1,0 +1,6 @@
+version=1.0
+url=https://github.com/latiefahmad/boardland/releases/download/blackboard-v1.0/BlackBoard_1.0.rmskin
+sha256=86484819a9cc48ee5ccb04e90d6821d67305ab5012d2ef8224c8e89e4779c56b
+size=722028
+notes=https://github.com/latiefahmad/boardland/releases/tag/blackboard-v1.0
+highlight=Galeri foto, jadwal Kemenag, HUD volume, dan spectrum dalam satu papan gelap.

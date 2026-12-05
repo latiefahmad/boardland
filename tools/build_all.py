@@ -23,10 +23,14 @@ LANGKAH = [
     ("Papan Kerja: papan", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_board_ini.py")]),
     ("Papan Kerja: pengaturan", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_pengaturan_ini.py")]),
     ("Pojok Kerja: INI", ["py", str(ROOT / "PojokKerja" / "source" / "scripts" / "build_skin.py")]),
+    ("BlackBoard: aset", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_assets.py")]),
+    ("BlackBoard: INI", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_skin.py")]),
+    ("BlackBoard: pratinjau", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_preview.py")]),
     ("Patch pembaruan", ["py", str(ROOT / "tools" / "patch_skins.py")]),
     ("Paket BluePastel", ["py", str(ROOT / "BluePastel" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket Papan Kerja", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket Pojok Kerja", ["py", str(ROOT / "PojokKerja" / "source" / "scripts" / "make_rmskin.py")]),
+    ("Paket BlackBoard", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_rmskin.py")]),
     ("Situs", ["py", str(ROOT / "tools" / "build_site.py")]),
 ]
 

@@ -1,4 +1,4 @@
--- pembaruan.lua - panel pembaruan bersama Pegboard
+-- pembaruan.lua - panel pembaruan bersama BoardLand
 --
 -- Panel ini dibuka oleh badge di papan utama atau oleh tautan
 -- "periksa pembaruan" di panel pengaturan. Semua data identitas skin
@@ -199,7 +199,7 @@ local function tampilMemeriksa()
   set('MeterJudulBaru', 'Text', 'Memeriksa pembaruan...')
   set('MeterVersi', 'Text', status.version and ('Kamu memakai ' .. status.version) or '')
   set('MeterPesan', 'Text',
-    'Pegboard membaca manifest pembaruan. Hanya beberapa kilobyte, tanpa mengunduh installer.')
+    'BoardLand membaca manifest pembaruan. Hanya beberapa kilobyte, tanpa mengunduh installer.')
   set('MeterCatatan', 'Text', '')
   set('MeterUkuran', 'Text', '')
   sembunyikanTombol()
@@ -271,7 +271,7 @@ function Mulai()
   sibuk = false
   tutupPada = 0
   pakaiAksen(status.accent)
-  set('MeterSub', 'Text', status.name or 'Pegboard')
+  set('MeterSub', 'Text', status.name or 'BoardLand')
   aturPosisi()
   if not status.manifest or status.manifest == '' then
     tampilKosong()

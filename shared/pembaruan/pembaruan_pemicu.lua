@@ -2,7 +2,7 @@
 --
 -- Panel pengaturan tidak perlu WebParser sendiri. Skrip kecil ini
 -- menulis identitas skin ke berkas status, lalu membuka panel
--- Pegboard\Pembaruan. Panel yang akan memeriksa manifest terbaru.
+-- Panel Pembaruan BoardLand. Panel yang akan memeriksa manifest terbaru.
 
 local SETTINGS = ''
 local STATUS = ''
