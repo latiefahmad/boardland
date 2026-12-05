@@ -66,6 +66,14 @@ def format_size(size: int) -> str:
     return f"{math.ceil(size / 1024)} KB"
 
 
+def asset_version(path: Path) -> str:
+    """Hash isi aset agar URL berubah saat berkas berubah."""
+    if not path.exists():
+        raise SystemExit(f"Aset tidak ditemukan: {path}")
+    data = path.read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()[:10]
+
+
 def version_key(value: str) -> tuple[int, ...]:
     parts = re.findall(r"\d+", value)
     return tuple(int(part) for part in parts) or (0,)
@@ -388,7 +396,11 @@ def build() -> None:
     pojok_size = format_size(pojok["size"]) if pojok else "lebih kecil"
 
     template = TEMPLATE.read_text(encoding="utf-8")
+    css_version = asset_version(DOCS / "assets" / "css" / "site.css")
+    js_version = asset_version(DOCS / "assets" / "js" / "site.js")
     replacements = {
+        "<!-- BUILD:CSS_VER -->": css_version,
+        "<!-- BUILD:JS_VER -->": js_version,
         "<!-- BUILD:HERO_PREVIEW -->": hero_preview(skins, site),
         "<!-- BUILD:SKIN_CARDS -->": skin_cards(skins, site),
         "<!-- BUILD:SKIN_DETAILS -->": skin_details(skins, site),
