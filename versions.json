@@ -6,7 +6,7 @@
     "repoUrl": "https://github.com/latiefahmad/boardland",
     "releasesUrl": "https://github.com/latiefahmad/boardland/releases",
     "rainmeterUrl": "https://www.rainmeter.net/",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "license": "CC BY-NC 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
@@ -244,8 +244,7 @@
         "PojokKerja.pilihan.txt",
         "PojokKerja.waktu.txt"
       ],
-      "highlight": "Paket jauh lebih ringan, lisensi seragam, dan skala monitor aktif.",
-      "sizeNote": "Empat latar 1920x1080 disimpan sebagai JPEG kualitas tinggi agar paket tetap ringan tanpa mengurangi resolusi."
+      "highlight": "Paket jauh lebih ringan, lisensi seragam, dan skala monitor aktif."
     }
   ]
 }

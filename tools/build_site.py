@@ -204,7 +204,6 @@ def skin_cards(skins: list[dict], site: dict) -> str:
     <p class="skin-card__tagline">{esc(skin['tagline'])}</p>
     <ul class="checklist">{features}</ul>
     <p class="skin-card__meta"><span>{format_size(skin['size'])}</span><span>Rainmeter {esc(skin['minRainmeter'])}+</span></p>
-    {'<p class="skin-card__note">' + esc(skin['sizeNote']) + '</p>' if skin.get('sizeNote') else ''}
     <div class="skin-card__actions">
       <a class="btn btn--small btn--primary" href="{esc(download_url(site, skin))}" aria-label="Unduh {esc(skin['name'])} {esc(skin['version'])}">Unduh</a>
       <a class="text-link" href="#detail-{esc(skin['id'])}" data-tab-link="{esc(skin['id'])}">Lihat isi</a>
@@ -236,7 +235,6 @@ def skin_details(skins: list[dict], site: dict) -> str:
   </figure>
   <div class="skin-detail__copy">
     <p class="skin-detail__fit">{esc(skin['fit'])}</p>
-    {'<p class="skin-detail__note">' + esc(skin['sizeNote']) + '</p>' if skin.get('sizeNote') else ''}
     <h3>Yang ada di papan</h3>
     <ul class="checklist checklist--two">{features}</ul>
     <h3>Catatan rilis</h3>

@@ -1476,7 +1476,7 @@ pre {
 
 .site-foot {
   position: relative;
-  padding: 88px 0 28px;
+  padding: 88px 0 max(84px, calc(env(safe-area-inset-bottom) + 58px));
   background: #241a13;
   color: #fff3dc;
   overflow: hidden;
@@ -1644,6 +1644,43 @@ pre {
 .copy-toast.is-visible {
   opacity: 1;
   transform: translate(-50%, 0);
+}
+
+.saweria {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 110;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 3px 4px 0 rgba(46, 33, 24, 0.2);
+  transition: right 0.2s ease, background 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+.saweria.is-shifted {
+  right: calc(max(18px, env(safe-area-inset-right)) + 56px);
+}
+.saweria:hover {
+  background: var(--yellow);
+}
+.saweria:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+.saweria__icon {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+.saweria:active {
+  transform: translateY(2px);
+  box-shadow: 2px 2px 0 rgba(46, 33, 24, 0.2);
 }
 
 .to-top {

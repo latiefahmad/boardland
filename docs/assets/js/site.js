@@ -88,38 +88,46 @@
     });
   }
 
-  /* ---------- Kembali ke atas ---------- */
+  /* ---------- Kembali ke atas dan dukungan ---------- */
 
   const toTop = $("[data-to-top]");
-  if (toTop) {
+  const saweria = $("[data-saweria]");
+  if (toTop || saweria) {
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let ticking = false;
 
-    const syncToTop = () => {
+    const syncFloating = () => {
       const visible = window.scrollY > 600;
-      toTop.classList.toggle("is-visible", visible);
-      toTop.tabIndex = visible ? 0 : -1;
+      if (toTop) {
+        toTop.classList.toggle("is-visible", visible);
+        toTop.tabIndex = visible ? 0 : -1;
+      }
+      if (saweria) {
+        saweria.classList.toggle("is-shifted", visible);
+      }
       ticking = false;
     };
 
-    syncToTop();
+    syncFloating();
     window.addEventListener(
       "scroll",
       () => {
         if (!ticking) {
           ticking = true;
-          window.requestAnimationFrame(syncToTop);
+          window.requestAnimationFrame(syncFloating);
         }
       },
       { passive: true }
     );
 
-    toTop.addEventListener("click", () => {
-      window.scrollTo({
-        top: 0,
-        behavior: reduceMotion.matches ? "auto" : "smooth",
+    if (toTop) {
+      toTop.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: reduceMotion.matches ? "auto" : "smooth",
+        });
       });
-    });
+    }
   }
 
   /* ---------- Salin checksum ---------- */
