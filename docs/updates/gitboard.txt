@@ -1,0 +1,6 @@
+version=1.0
+url=https://github.com/latiefahmad/boardland/releases/download/gitboard-v1.0/GitBoard_1.0.rmskin
+sha256=0b4a68b589716a8f1e6e0d30251156da80f39dd8957ad99840abaf77db0f5152
+size=838693
+notes=https://github.com/latiefahmad/boardland/releases/tag/gitboard-v1.0
+highlight=Cuaca Open-Meteo, jadwal Kemenag, dan akuarium dalam satu papan gelap.

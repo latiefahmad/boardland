@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "site": "https://latiefahmad.github.io/boardland",
   "title": "BoardLand",
   "license": "CC BY-NC 4.0",
@@ -159,6 +159,38 @@
             "Volume memakai HUD dan spectrum musik ikut bergerak.",
             "Titik dua jam berkedip tiap detik, taskbar tetap terlihat, dan teks musik tidak terpotong.",
             "Tanggal Hijriah memakai tabel Umm al-Qura; skala otomatis dan pilihan monitor seperti papan lain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gitboard",
+      "name": "Git Board",
+      "config": "GitBoard",
+      "version": "1.0",
+      "released": "2026-12-06",
+      "size": 838693,
+      "sha256": "0b4a68b589716a8f1e6e0d30251156da80f39dd8957ad99840abaf77db0f5152",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/gitboard-v1.0/GitBoard_1.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/gitboard-v1.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/gitboard.txt",
+      "minRainmeter": "4.5.28",
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-06",
+          "notes": [
+            "Rilis pertama: kalender, agenda, target, catatan tempel, timer, kebiasaan, akuarium, dan pintasan aplikasi.",
+            "Cuaca Open-Meteo dan jadwal salat Kemenag bisa diubah lewat kota masing-masing.",
+            "Palet gelap bergaya editor kode dengan aksen cyan, ungu, pink, dan hijau; headset, cangkir kopi, dan penyu baru, serta bebek, ikan, dan tanaman digambar ulang agar lebih hidup.",
+            "Jam memakai titik dua berkedip; cuaca tampil satu baris dan indikator baterai mengikuti daya laptop (100% di komputer tanpa baterai).",
+            "Teks antarmuka mendukung karakter Indonesia dan simbol derajat; data disimpan di %APPDATA%\\Rainmeter.",
+            "Tampilan terminal memakai JetBrains Mono, dengan kolom input gelap yang selalu terbaca.",
+            "Pintasan aplikasi bisa diubah lewat klik kanan dengan format Label | target | ikon.",
+            "Kanvas 1920×1050 pas di area kerja; panel, header, dan judul berkas dirapikan mengikuti konsep terminal.",
+            "Dua catatan besar per halaman dengan area tulis yang lebih lega.",
+            "Posisi mengikuti area kerja monitor sehingga taskbar tidak tertutup.",
+            "Skala otomatis dan pilihan monitor seperti papan lain."
           ]
         }
       ]

@@ -6,7 +6,7 @@
     "repoUrl": "https://github.com/latiefahmad/boardland",
     "releasesUrl": "https://github.com/latiefahmad/boardland/releases",
     "rainmeterUrl": "https://www.rainmeter.net/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "license": "CC BY-NC 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
@@ -311,6 +311,79 @@
         "BlackBoard.shalat/"
       ],
       "highlight": "Galeri foto, jadwal Kemenag, HUD volume, dan spectrum dalam satu papan gelap."
+    },
+    {
+      "id": "gitboard",
+      "name": "Git Board",
+      "config": "GitBoard",
+      "tagline": "Editor kode untuk hari yang sibuk.",
+      "description": "Papan gelap bergaya editor kode dengan kalender, agenda, target, catatan tempel, timer fokus, jadwal salat Kemenag, cuaca Open-Meteo, kebiasaan, akuarium, dan pintasan aplikasi.",
+      "fit": "Git Board cocok kalau kamu suka desktop gelap yang rapi dan serba bisa. Cuaca dan jadwal salat mengikuti kota pilihanmu, sementara akuarium dan timer menemani sesi kerja.",
+      "version": "1.0",
+      "released": "2026-12-06",
+      "tag": "gitboard-v1.0",
+      "file": "GitBoard_1.0.rmskin",
+      "size": 838693,
+      "sha256": "0b4a68b589716a8f1e6e0d30251156da80f39dd8957ad99840abaf77db0f5152",
+      "minRainmeter": "4.5.28",
+      "accent": "#109e96",
+      "cardFeatures": [
+        "Kalender, agenda, target, dan catatan tempel",
+        "Timer fokus dengan cincin progres",
+        "Jadwal salat Kemenag dan cuaca Open-Meteo",
+        "Kebiasaan, akuarium, dan pintasan yang bisa diubah"
+      ],
+      "features": [
+        "Jam dengan titik dua berkedip, tanggal, dan cuaca Open-Meteo satu baris",
+        "Indikator baterai mengikuti daya laptop; komputer tanpa baterai menampilkan 100%",
+        "Kalender Masehi dengan tanggal Hijriah dan penanda agenda",
+        "Agenda harian dengan tambah dan hapus",
+        "Lima target harian dengan centang dan progres",
+        "Dua catatan tempel besar per halaman dengan empat warna",
+        "Timer Fokus 25, Rehat 5, dan Panjang 15 menit dengan cincin progres",
+        "Jadwal salat Kemenag per kota, dengan hitungan lokal saat offline",
+        "Empat kebiasaan mingguan dengan kotak centang",
+        "Akuarium dengan tiga ikan dan seekor penyu yang bisa diberi makan",
+        "Sembilan pintasan aplikasi yang bisa diubah lewat klik kanan",
+        "Tampilan terminal JetBrains Mono dengan kolom input yang selalu terbaca",
+        "Posisi mengikuti area kerja monitor, taskbar tetap terlihat"
+      ],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-06",
+          "notes": [
+            "Rilis pertama: kalender, agenda, target, catatan tempel, timer, kebiasaan, akuarium, dan pintasan aplikasi.",
+            "Cuaca Open-Meteo dan jadwal salat Kemenag bisa diubah lewat kota masing-masing.",
+            "Palet gelap bergaya editor kode dengan aksen cyan, ungu, pink, dan hijau; headset, cangkir kopi, dan penyu baru, serta bebek, ikan, dan tanaman digambar ulang agar lebih hidup.",
+            "Jam memakai titik dua berkedip; cuaca tampil satu baris dan indikator baterai mengikuti daya laptop (100% di komputer tanpa baterai).",
+            "Teks antarmuka mendukung karakter Indonesia dan simbol derajat; data disimpan di %APPDATA%\\Rainmeter.",
+            "Tampilan terminal memakai JetBrains Mono, dengan kolom input gelap yang selalu terbaca.",
+            "Pintasan aplikasi bisa diubah lewat klik kanan dengan format Label | target | ikon.",
+            "Kanvas 1920×1050 pas di area kerja; panel, header, dan judul berkas dirapikan mengikuti konsep terminal.",
+            "Dua catatan besar per halaman dengan area tulis yang lebih lega.",
+            "Posisi mengikuti area kerja monitor sehingga taskbar tidak tertutup.",
+            "Skala otomatis dan pilihan monitor seperti papan lain."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/gitboard-800.webp",
+        "full": "assets/img/gitboard.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1600,
+        "fullHeight": 900,
+        "alt": "Git Board: papan gelap bergaya editor kode dengan kalender, agenda, target, timer, jadwal salat Kemenag, cuaca, kebiasaan, dan akuarium."
+      },
+      "soft": "#d9f7f4",
+      "tape": "rgba(94, 231, 224, 0.45)",
+      "data": [
+        "GitBoard.data.lua",
+        "GitBoard.shalat/",
+        "GitBoard.cuaca/"
+      ],
+      "highlight": "Cuaca Open-Meteo, jadwal Kemenag, dan akuarium dalam satu papan gelap."
     }
   ]
 }

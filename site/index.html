@@ -169,14 +169,14 @@
         <div class="update__copy">
           <p class="section-label">Pembaruan</p>
           <h2>Versi baru, tanpa kehilangan catatan.</h2>
-          <p>Mulai versi 1.1.0, papan memeriksa pembaruan saat dijalankan. Kalau ada versi baru, muncul label kecil di bawah papan. Klik label itu untuk melihat versi dan memilih Unduh Sekarang atau Nanti.</p>
+          <p>Papan memeriksa pembaruan saat dijalankan. Kalau ada versi baru, muncul label kecil di bawah papan. Klik label itu untuk melihat versi dan memilih Unduh Sekarang atau Nanti.</p>
           <ul class="checklist">
             <li>Tidak ada unduhan diam-diam. Installer hanya dibuka setelah kamu memilih.</li>
             <li>File dicek SHA-256 sebelum dibuka. Kalau tidak cocok, file dihapus.</li>
             <li>Data di <code>%APPDATA%\Rainmeter</code> tidak ikut diganti.</li>
             <li>Saat offline, pemeriksaan dilewati tanpa pesan error.</li>
           </ul>
-          <p class="update__note">Pemeriksa pembaruan mulai aktif di versi 1.1.0. Versi 1.0 dipasang manual satu kali.</p>
+          <p class="update__note">Black Board dan Git Board sudah memeriksa pembaruan sejak versi 1.0. BluePastel, Papan Kerja, dan Pojok Kerja mendapatkannya mulai versi 1.1.0.</p>
         </div>
         <figure class="update-mock">
           <div class="update-mock__card" aria-hidden="true">
@@ -210,7 +210,11 @@
           </details>
           <details>
             <summary>Apakah butuh internet?</summary>
-            <div><p>Tidak untuk memakai papan. Catatan, timer, dan data jalan offline. Internet dipakai untuk memeriksa pembaruan, mengambil jadwal salat Kemenag, dan saat kamu membuka tautan eksternal. Kalau offline, jadwal salat memakai hitungan lokal.</p></div>
+            <div><p>Tidak untuk memakai papan. Catatan, timer, dan data jalan offline. Internet dipakai untuk memeriksa pembaruan, mengambil cuaca Open-Meteo, jadwal salat Kemenag, dan saat kamu membuka tautan eksternal. Kalau offline, jadwal salat memakai hitungan lokal.</p></div>
+          </details>
+          <details>
+            <summary>Bagaimana mengganti kota cuaca dan jadwal salat?</summary>
+            <div><p>Di Git Board, klik kartu cuaca atau tombol ganti di panel jadwal salat. Satu kota dipakai untuk cuaca Open-Meteo dan jadwal salat Kemenag. Ketik nama kota, lalu tekan Enter. Pilihan kota disimpan otomatis.</p></div>
           </details>
           <details>
             <summary>Di mana data saya disimpan?</summary>
@@ -228,7 +232,7 @@
           </details>
           <details>
             <summary>Resolusi berapa yang cocok?</summary>
-            <div><p>Semua skin dibuat untuk kanvas 1920×1080 dan menyesuaikan skala sendiri di monitor lain. Papan, panel, dan isinya ikut mengecil atau membesar dan dipusatkan di monitor yang dipilih. Tata letak paling lapang tetap di 1920×1080.</p></div>
+            <div><p>Semua skin dibuat untuk layar 1920×1080 dan menyesuaikan skala sendiri di monitor lain. Papan, panel, dan isinya ikut mengecil atau membesar dan dipusatkan di monitor yang dipilih; tinggi kanvas mengikuti area kerja agar taskbar tetap terlihat. Tata letak paling lapang tetap di 1920×1080.</p></div>
           </details>
           <details>
             <summary>Kenapa paket Pojok Kerja lebih besar?</summary>
@@ -315,7 +319,7 @@
       </div>
 
       <div class="foot__bottom">
-        <p>Versi terbaru: <strong><!-- BUILD:LATEST --></strong> · Diperbarui <time datetime="2026-12-05">5 Desember 2026</time></p>
+        <p>Versi terbaru: <strong><!-- BUILD:LATEST --></strong> · Diperbarui <time datetime="2026-12-06">6 Desember 2026</time></p>
         <p>Dibuat dengan Rainmeter. Tanpa analytics.</p>
       </div>
     </div>

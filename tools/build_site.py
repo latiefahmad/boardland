@@ -189,7 +189,13 @@ def detail_tabs(skins: list[dict]) -> str:
 def faq_data_list(skins: list[dict]) -> str:
     rows = []
     for skin in skins:
-        files = " dan ".join(f"<code>{esc(name)}</code>" for name in skin["data"])
+        names = [f"<code>{esc(name)}</code>" for name in skin["data"]]
+        if len(names) < 2:
+            files = "".join(names)
+        elif len(names) == 2:
+            files = " dan ".join(names)
+        else:
+            files = ", ".join(names[:-1]) + ", dan " + names[-1]
         rows.append(f"<li>{esc(skin['name'])}: {files}</li>")
     return "\n                ".join(rows)
 

@@ -26,11 +26,15 @@ LANGKAH = [
     ("BlackBoard: aset", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_assets.py")]),
     ("BlackBoard: INI", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_skin.py")]),
     ("BlackBoard: pratinjau", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_preview.py")]),
+    ("GitBoard: aset", ["py", str(ROOT / "GitBoard" / "source" / "scripts" / "make_assets.py")]),
+    ("GitBoard: INI", ["py", str(ROOT / "GitBoard" / "source" / "scripts" / "make_skin.py")]),
+    ("GitBoard: pratinjau", ["py", str(ROOT / "GitBoard" / "source" / "scripts" / "make_preview.py")]),
     ("Patch pembaruan", ["py", str(ROOT / "tools" / "patch_skins.py")]),
     ("Paket BluePastel", ["py", str(ROOT / "BluePastel" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket Papan Kerja", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket Pojok Kerja", ["py", str(ROOT / "PojokKerja" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket BlackBoard", ["py", str(ROOT / "BlackBoard" / "source" / "scripts" / "make_rmskin.py")]),
+    ("Paket GitBoard", ["py", str(ROOT / "GitBoard" / "source" / "scripts" / "make_rmskin.py")]),
     ("Situs", ["py", str(ROOT / "tools" / "build_site.py")]),
 ]
 

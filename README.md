@@ -6,13 +6,14 @@ Koleksi skin Rainmeter untuk desktop Windows:
 - **Papan Kerja** - meja mustard dengan tugas, kalender, jurnal, catatan tempel, polaroid, dan radio fokus.
 - **Pojok Kerja** - sudut meja hangat dengan akuarium, papan catatan, tugas, dan lampu meja.
 - **Black Board** - papan gelap dengan target, catatan progresif, timer, kalender Hijriah, agenda, jadwal salat Kemenag per kota, galeri foto yang bisa diganti, HUD volume, dan pemutar musik berspectrum.
+- **Git Board** - papan gelap bergaya editor kode dengan kalender, agenda, target, catatan tempel, timer, kebiasaan, akuarium, cuaca Open-Meteo, dan jadwal salat Kemenag per kota.
 
 Situs: <https://latiefahmad.github.io/boardland/>  
 Rilis: <https://github.com/latiefahmad/boardland/releases>
 
 Semua skin memakai Rainmeter 4.5.28 atau lebih baru. Tidak perlu akun dan tidak ada langganan. Seluruh skin dilisensikan CC BY-NC 4.0.
 
-Black Board mengambil jadwal salat dari Kemenag lewat MyQuran. Kalau internet tidak tersedia, jadwal dihitung lokal dari tanggal. Foto galeri pilihanmu dirender ke folder skin supaya bisa dibaca Rainmeter, sedangkan data catatan dan timer tetap di `%APPDATA%\Rainmeter`.
+Black Board mengambil jadwal salat dari Kemenag lewat MyQuran. Git Board memakai sumber Kemenag yang sama untuk jadwal salat, lalu mengambil cuaca terkini dari Open-Meteo. Kalau internet tidak tersedia, jadwal salat dihitung lokal dari tanggal. Foto galeri pilihanmu dirender ke folder skin supaya bisa dibaca Rainmeter, sedangkan data catatan dan timer tetap di `%APPDATA%\Rainmeter`. Kota cuaca di Git Board mengikuti kota jadwal salat, jadi cukup diisi sekali lewat antarmuka dan disimpan otomatis.
 
 ## Lisensi
 
@@ -30,7 +31,7 @@ Font yang disertakan memiliki lisensi masing-masing. Lihat
 
 | Folder | Isi |
 |---|---|
-| `BluePastel/`, `PapanKerja/`, `PojokKerja/`, `BlackBoard/` | sumber, INI hasil generate, dan paket rilis tiap skin |
+| `BluePastel/`, `PapanKerja/`, `PojokKerja/`, `BlackBoard/`, `GitBoard/` | sumber, INI hasil generate, dan paket rilis tiap skin |
 | `shared/pembaruan/` | panel pembaruan, skrip badge, dan pengunduh PowerShell |
 | `site/` | templat halaman landing |
 | `docs/` | hasil situs untuk GitHub Pages dan manifest pembaruan |
@@ -45,6 +46,7 @@ Skin yang benar-benar dipakai Rainmeter ada di:
 %USERPROFILE%\Documents\Rainmeter\Skins\PapanKerja
 %USERPROFILE%\Documents\Rainmeter\Skins\PojokKerja
 %USERPROFILE%\Documents\Rainmeter\Skins\BlackBoard
+%USERPROFILE%\Documents\Rainmeter\Skins\GitBoard
 %USERPROFILE%\Documents\Rainmeter\Skins\BoardLand
 ```
 
@@ -60,17 +62,21 @@ Perintah itu menjalankan generator INI, memasang badge/tautan pembaruan, membung
 semua `.rmskin`, lalu membangun ulang `docs/` dan manifest di `docs/updates/`.
 Ukuran dan SHA-256 paket ditulis balik ke `versions.json` oleh `tools/build_site.py`.
 
-Tiga skin lama (BluePastel, Papan Kerja, Pojok Kerja) dibekukan. Untuk merilis
-Black Board saja, jangan jalankan `build_all.py` karena langkah itu ikut membungkus
-ulang paket lama. Jalankan urutan khusus berikut:
+Paket yang sudah dirilis dibekukan. Untuk merilis Git Board saja, jangan jalankan
+`build_all.py` karena langkah itu ikut membungkus ulang paket lama. Jalankan
+urutan khusus berikut:
 
 ```powershell
-py BlackBoard\source\scripts\make_assets.py
-py BlackBoard\source\scripts\make_skin.py
-py BlackBoard\source\scripts\make_preview.py
-py BlackBoard\source\scripts\make_rmskin.py
+py GitBoard\source\scripts\make_assets.py
+py GitBoard\source\scripts\make_skin.py
+py GitBoard\source\scripts\make_preview.py
+py GitBoard\source\scripts\make_rmskin.py
 py tools\build_site.py
 ```
+
+Black Board memakai urutan yang sama; ganti `GitBoard` dengan `BlackBoard`.
+Karena paket lama dibekukan, `build_all.py` hanya dipakai untuk membangun ulang
+seluruh koleksi sekaligus.
 
 Build satu langkah juga bisa dijalankan terpisah, misalnya:
 
@@ -115,6 +121,9 @@ Data skin disimpan di `%APPDATA%\Rainmeter`, bukan di folder paket:
 %APPDATA%\Rainmeter\BlackBoard.data.lua
 %APPDATA%\Rainmeter\BlackBoard.foto\
 %APPDATA%\Rainmeter\BlackBoard.shalat\
+%APPDATA%\Rainmeter\GitBoard.data.lua
+%APPDATA%\Rainmeter\GitBoard.shalat\
+%APPDATA%\Rainmeter\GitBoard.cuaca\
 ```
 
 Paket `.rmskin` tidak membawa data pengguna. Saat memindahkan skin ke komputer lain,

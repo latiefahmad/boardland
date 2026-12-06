@@ -1,0 +1,299 @@
+PANDUAN GIT BOARD
+============================================================
+
+Git Board adalah papan kerja gelap bergaya editor kode untuk
+Rainmeter. Semua panel menempel di satu kanvas yang mengikuti area
+kerja, jadi desktop terlihat seperti satu papan utuh, bukan
+kumpulan jendela.
+
+Papan ini bagian dari koleksi BoardLand karya Latief Ahmad.
+
+
+KEBUTUHAN
+------------------------------------------------------------
+- Windows 10 atau Windows 11
+- Rainmeter 4.5.28 atau lebih baru
+- Resolusi yang disarankan: 1920x1080
+- Koneksi internet untuk cuaca Open-Meteo, jadwal salat Kemenag,
+  dan pemeriksaan pembaruan.
+
+Cuaca dan jadwal salat tetap menampilkan data terakhir yang sudah
+tersimpan saat internet putus. Data baru diambil lagi otomatis
+ketika koneksi kembali.
+
+
+MEMASANG
+------------------------------------------------------------
+1. Pasang Rainmeter lebih dulu dari https://www.rainmeter.net.
+2. Buka GitBoard_1.0.rmskin, lalu ikuti petunjuk pemasangan.
+3. Setelah selesai, papan langsung tampil di desktop.
+
+Kalau papan tidak muncul, buka Rainmeter Manage, pilih folder
+GitBoard, lalu muat GitBoard.ini.
+
+Papan memakai AlwaysOnTop -2 (menempel di desktop). Jadi papan
+berada di belakang jendela lain dan tidak menghalangi pekerjaan.
+Klik kanan papan untuk membuka menu:
+- Pindah monitor
+- Buka panduan
+- Muat ulang papan
+
+
+ISI PAPAN
+------------------------------------------------------------
+ATAS
+- Kartu tanggal dan jam. Titik dua pada jam berkedip sebagai
+  penanda detik.
+- Kartu cuaca Open-Meteo: ikon, suhu, serta kota | kondisi
+  saat ini dalam satu baris.
+- Indikator baterai mengikuti daya laptop. Di komputer tanpa
+  baterai, indikator menampilkan 100%.
+- Deretan ikon meja: tanaman, laptop, kopi, bebek, headset,
+  baterai, dan chip alat.
+
+KIRI
+- Timer fokus dengan tiga mode dan cincin kemajuan.
+- Pintasan aplikasi: browser, Explorer, Notepad, Kalkulator,
+  Setelan Windows, Recycle Bin, Chat, Musik, dan Kamera.
+
+TENGAH
+- Catatan tempel dua kartu besar per halaman.
+- Akuarium dengan tiga ikan dan seekor penyu yang bisa diberi
+  pelet.
+
+KANAN
+- Kalender Masehi, tanggal Hijriah, agenda harian, dan penanda
+  tanggal yang punya agenda.
+- Daftar target harian dengan centang dan progres.
+- Pelacak empat kebiasaan selama satu minggu.
+- Jadwal salat Kemenag dan hitung mundur ke salat berikutnya.
+- README pribadi: kutipan yang bisa diubah.
+
+
+TARGET
+------------------------------------------------------------
+- Klik teks atau kotak centang untuk menandai target selesai.
+- Klik kanan teks target untuk mengubahnya.
+- Klik tanda x di kanan untuk menghapus satu target.
+- Klik "bersihkan yang selesai" untuk membuang semua target
+  yang sudah dicentang.
+- Klik "+ tambah target" untuk menulis target baru.
+  Tekan Enter untuk menyimpan, Esc untuk membatalkan.
+
+Papan menyimpan maksimal lima target agar daftar tetap ringkas
+dan bisa dibaca sekali lihat.
+
+
+CATATAN TEMPEL
+------------------------------------------------------------
+- Tombol panah kiri dan kanan memindahkan halaman catatan.
+- Tombol "+ catatan" menambah catatan baru.
+- Klik catatan untuk mengubah isinya.
+- Klik kanan catatan untuk menghapusnya.
+- Warna catatan bergiliran otomatis: kuning, pink, hijau, ungu.
+
+Papan menyimpan maksimal delapan catatan. Setiap halaman
+menampilkan dua catatan besar, jadi ada empat halaman.
+
+
+KALENDER DAN AGENDA
+------------------------------------------------------------
+- Tombol panah di kanan judul bulan berpindah bulan.
+- Klik tanggal untuk memilihnya. Tanggal terpilih berwarna cyan.
+- Tanggal hari ini diberi garis ungu.
+- Titik kecil di bawah tanggal menandakan ada agenda.
+- Baris ringkasan menampilkan tanggal terpilih dan jumlah agenda.
+- Klik "+ agenda" untuk menulis agenda pada tanggal terpilih.
+  Awali dengan jam bila perlu, contoh: 14:30 rapat tim.
+- Klik tanda x di kanan agenda untuk menghapusnya.
+
+Tanggal Hijriah memakai tabel Umm al-Qura, supaya awal bulan
+mendekati kalender resmi.
+
+
+TIMER
+------------------------------------------------------------
+- Tab Fokus: 25 menit.
+- Tab Rehat: 5 menit.
+- Tab Panjang: 15 menit.
+- Tombol tengah memulai atau menjeda timer.
+- Tombol kiri mengatur ulang timer ke durasi mode aktif.
+- Tombol kanan berpindah ke mode berikutnya.
+
+Timer tetap berjalan walau Rainmeter ditutup. Saat papan dimuat
+lagi, sisa waktu dihitung dari jam sistem. Setiap empat sesi
+fokus, papan menawarkan Rehat Panjang.
+
+
+CUACA OPEN-METEO
+------------------------------------------------------------
+Cuaca memakai layanan Open-Meteo. Kota cuaca mengikuti kota
+jadwal salat, jadi cukup diisi sekali. Kota awal adalah Makassar.
+
+- Klik kartu cuaca atau tombol "ganti" di kartu jadwal salat.
+- Tulis nama kota, misalnya Bandung atau Surabaya, lalu Enter.
+- Papan mencari kota itu lewat geocoding Open-Meteo, lalu
+  mengambil suhu dan kondisi terkini.
+- Data disimpan di komputer dan diperbarui otomatis setiap
+  sekitar 15 menit selama papan berjalan.
+
+Ikon dan keterangan mengikuti kode cuaca WMO, termasuk kondisi
+malam. Kalau kota tidak ditemukan, papan menampilkan pesan dan
+tetap memakai data terakhir yang tersimpan.
+
+
+JADWAL SALAT
+------------------------------------------------------------
+Jadwal diambil dari Kemenag lewat layanan MyQuran. Kota awal
+adalah Makassar. Kota yang sama dipakai untuk cuaca.
+
+- Klik tombol "ganti" di kartu jadwal salat atau kartu cuaca.
+- Tulis nama kota, misalnya Bandung atau Surabaya, lalu Enter.
+- Papan mencari kota dan mengunduh jadwal bulan berjalan.
+- Jadwal disimpan supaya tidak perlu diunduh terus-menerus.
+
+Hitung mundur berjalan setiap detik dan otomatis berpindah ke
+salat berikutnya. Jadwal Kemenag mengikuti jadwal resmi setempat.
+Kalau internet tidak tersedia, jadwal terakhir yang sudah diunduh
+tetap dipakai.
+
+
+KEBIASAAN
+------------------------------------------------------------
+- Ada empat kebiasaan: minum air, olahraga, baca buku, dan
+  tidur awal.
+- Klik kotak pada kolom hari untuk menandai kebiasaan.
+- Minggu dimulai hari Senin.
+- Hari yang belum datang tidak bisa ditandai.
+- Ringkasan menunjukkan kebiasaan hari ini, hari aktif minggu
+  ini, dan jumlah kotak yang sudah ditandai.
+
+
+AKUARIUM
+------------------------------------------------------------
+- Klik "+ pelet" untuk memberi makan ikan dan penyu.
+- Pelet jatuh dari permukaan; ikan atau penyu terdekat akan
+  berenang mendekat dan memakannya.
+- Ikan, penyu, gelembung, dan tanaman bergerak lembut selama
+  papan berjalan.
+
+
+README
+------------------------------------------------------------
+- Klik kutipan README untuk mengubah kalimatnya.
+- Tekan Enter untuk menyimpan, Esc untuk membatalkan.
+- Kutipan disimpan di GitBoard.data.lua.
+
+
+PINTASAN APLIKASI
+------------------------------------------------------------
+Tersedia sembilan pintasan dalam susunan tiga baris. Klik ikon
+untuk membuka pintasan. Klik kanan ikon untuk mengubahnya.
+Tulis dengan format:
+
+  Label | target | ikon
+
+Contoh:
+  Spotify | C:\Users\Nama\AppData\Roaming\Spotify\Spotify.exe | music
+  Terminal | wt.exe | terminal
+  Folder | D:\Kerja | folder
+  Situs | https://github.com | browser
+
+Bagian ikon boleh dikosongkan. Nama ikon bawaan: browser,
+explorer, notepad, calculator, settings, recycle, terminal, code,
+folder, music, chat, camera, game, mail, generic. Bisa juga memakai
+berkas PNG sendiri, misalnya app_terminal.png di folder Images atau
+path lengkap seperti C:\Ikon\aplikasi.png.
+
+Pintasan memakai program bawaan Windows, tanpa plugin tambahan.
+Data pintasan disimpan di GitBoard.data.lua.
+
+
+MONITOR DAN SKALA
+------------------------------------------------------------
+Klik kanan papan, pilih Pindah monitor. Papan akan berpindah ke
+monitor berikutnya dan menskalakan kanvas agar muat penuh.
+Pilihan monitor disimpan dan dipakai lagi saat papan dimuat.
+
+Kalau monitor dicabut, papan kembali ke monitor utama. Skala
+Windows boleh 100%, 125%, atau 150%; papan menyesuaikan sendiri.
+
+
+DATA DAN PRIVASI
+------------------------------------------------------------
+Data pribadi disimpan di:
+
+  %APPDATA%\Rainmeter\GitBoard.data.lua
+  %APPDATA%\Rainmeter\GitBoard.shalat\
+  %APPDATA%\Rainmeter\GitBoard.cuaca\
+
+Berkas data berisi target, catatan, agenda, pilihan tanggal,
+kebiasaan, sesi timer, kutipan README, dan pilihan monitor. Folder salat menyimpan
+kota acuan dan jadwal Kemenag yang sudah diunduh. Folder cuaca
+menyimpan cuaca terakhir untuk kota yang sama.
+
+Kota yang dipilih dikirim ke Open-Meteo dan MyQuran untuk mengambil
+data. Target, catatan, agenda, kebiasaan, dan timer tidak dikirim
+ke server mana pun.
+
+Memperbarui skin tidak menghapus berkas data ini. Menghapus skin
+lewat Rainmeter juga tidak menghapus data. Kalau ingin memulai
+dari awal, tutup Rainmeter, hapus GitBoard.data.lua, lalu muat
+papan lagi.
+
+Papan memakai plugin yang disertakan Rainmeter: InputText,
+RunCommand, dan WebParser.
+
+
+PEMBARUAN
+------------------------------------------------------------
+Papan memeriksa manifest pembaruan setiap dua jam. Kalau ada versi
+baru, label kecil muncul di kiri bawah. Klik label itu untuk
+membuka panel pembaruan, lalu pilih Unduh Sekarang atau Nanti.
+
+Unduhan memakai PowerShell bawaan Windows dan diperiksa dengan
+SHA-256 sebelum installer dibuka. Data pengguna tidak ikut
+diganti.
+
+
+MASALAH UMUM
+------------------------------------------------------------
+Papan tidak muncul
+- Pastikan Rainmeter berjalan.
+- Buka Manage, pilih GitBoard, muat GitBoard.ini.
+- Pastikan resolusi monitor minimal 1280x720.
+
+Teks terlihat sebagai kotak
+- Font JetBrains Mono harus terpasang. Paket .rmskin sudah
+  memasangnya. Pasang ulang paket bila perlu.
+
+Cuaca tidak berubah
+- Klik kartu cuaca atau tombol "ganti" dan pilih kota yang benar.
+- Periksa koneksi internet.
+- Tunggu pembaruan otomatis berikutnya, atau muat ulang papan
+  lewat klik kanan.
+
+Jadwal salat terlihat aneh
+- Klik tombol "ganti" dan pilih kota yang benar.
+- Periksa koneksi internet untuk jadwal Kemenag.
+- Muat ulang papan setelah mengganti kota bila jadwal belum
+  berubah.
+
+Timer tidak berbunyi
+- Git Board belum memakai suara. Timer hanya menampilkan waktu
+  dan pesan di papan.
+
+Catatan atau target tidak tersimpan
+- Pastikan folder %APPDATA%\Rainmeter bisa ditulis.
+- Jangan mengedit GitBoard.data.lua saat papan berjalan.
+
+
+KREDIT
+------------------------------------------------------------
+Desain dan kode: Latief Ahmad
+Font: JetBrains Mono (SIL Open Font License)
+Cuaca: Open-Meteo (open-meteo.com)
+Jadwal salat: Kemenag RI lewat MyQuran (myquran.com)
+Lisensi skin: CC BY-NC 4.0
+
+Terima kasih sudah memakai BoardLand.
