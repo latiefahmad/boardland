@@ -45,19 +45,19 @@
       </a>
 
       <nav class="nav" aria-label="Navigasi utama">
-        <a href="#skin">Skin</a>
+        <a href="#detail">Skin</a>
         <a href="#pasang">Cara pasang</a>
         <a href="#pembaruan">Pembaruan</a>
         <a href="#tanya">Tanya jawab</a>
         <a href="#verifikasi">Verifikasi</a>
       </nav>
 
-      <a class="head-cta" href="#skin">Unduh</a>
+      <a class="head-cta" href="#detail">Unduh</a>
 
       <details class="nav-mobile">
         <summary>Menu</summary>
         <nav aria-label="Navigasi seluler">
-          <a href="#skin">Unduh skin</a>
+          <a href="#detail">Unduh skin</a>
           <a href="#pasang">Cara pasang</a>
           <a href="#pembaruan">Pembaruan</a>
           <a href="#tanya">Tanya jawab</a>
@@ -79,7 +79,7 @@
           <h1>Meja kerja,<br><span class="scribble">sesuai suasana.</span></h1>
           <p class="lede"><!-- BUILD:HERO_LEDE --></p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#skin">Pilih skin</a>
+            <a class="btn btn--primary" href="#detail">Pilih skin</a>
             <a class="btn btn--ghost" href="#pasang">Cara pasang</a>
           </div>
           <ul class="facts" aria-label="Kebutuhan sistem">
@@ -96,17 +96,6 @@
       </div>
     </section>
 
-    <section class="section" id="skin">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="section-label">Pilih meja</p>
-          <h2><!-- BUILD:SECTION_TITLE --></h2>
-          <p class="section-lede">Setiap skin berdiri sendiri. Pasang satu atau semuanya. Jalankan satu papan dalam satu waktu supaya tidak saling menutupi.</p>
-        </header>
-        <!-- BUILD:SKIN_CARDS -->
-      </div>
-    </section>
-
     <section class="section section--detail" id="detail">
       <div class="wrap">
         <header class="section-head section-head--split">
@@ -114,10 +103,18 @@
             <p class="section-label">Isi meja</p>
             <h2>Kenali sebelum memasang.</h2>
           </div>
-          <p class="section-lede">Tiap papan punya ritme sendiri. Buka tab untuk melihat isi, ukuran, dan catatan rilis.</p>
+          <p class="section-lede">Tiap papan punya ritme sendiri. Buka tab untuk melihat isi, ukuran, dan catatan rilis terbaru.</p>
         </header>
-        <div class="tabs" role="tablist" aria-label="Detail skin">
-          <!-- BUILD:TABS -->
+        <div class="tabs-shell" data-tabs-shell>
+          <div class="tabs" id="skin-tabs" role="tablist" aria-label="Detail skin" data-tabs>
+            <!-- BUILD:TABS -->
+          </div>
+          <button class="tabs-nav tabs-nav--prev" type="button" data-tabs-prev aria-label="Geser tab ke kiri" aria-controls="skin-tabs" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="tabs-nav tabs-nav--next" type="button" data-tabs-next aria-label="Geser tab ke kanan" aria-controls="skin-tabs" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
         </div>
         <div class="skin-details">
           <!-- BUILD:SKIN_DETAILS -->
@@ -281,7 +278,7 @@
           <h2>Meja kosong?<br><span class="scribble">Isi dengan papan.</span></h2>
           <p>Pilih satu papan atau pasang semuanya. Gratis, tanpa akun, dan data tetap di komputermu.</p>
           <div class="foot__actions">
-            <a class="btn btn--primary" href="#skin">Pilih skin</a>
+            <a class="btn btn--primary" href="#detail">Pilih skin</a>
             <a class="btn btn--ghost" href="https://github.com/latiefahmad/boardland" rel="noopener">Buka GitHub</a>
           </div>
         </div>
@@ -304,7 +301,7 @@
         </div>
         <nav class="foot__col" aria-label="Jelajahi BoardLand">
           <p class="foot__title">Jelajahi</p>
-          <a href="#skin">Pilihan skin</a>
+          <a href="#detail">Pilihan skin</a>
           <a href="#pasang">Cara pasang</a>
           <a href="#pembaruan">Pembaruan</a>
           <a href="#verifikasi">Verifikasi unduhan</a>
@@ -332,6 +329,16 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
   <div class="copy-toast" role="status" aria-live="polite"></div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Pratinjau penuh skin">
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Tutup pratinjau">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Pratinjau skin" width="1600" height="900">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+  </dialog>
   <!-- BUILD:JSONLD -->
 </body>
 </html>

@@ -150,26 +150,15 @@ def sync_packages(data: dict) -> bool:
 
 
 def hero_preview(skins: list[dict], site: dict) -> str:
-    """Papan koleksi: semua skin tampil setara, bukan satu skin utama."""
-    cards = []
-    for skin in skins:
-        cards.append(
-            f"""<a class="preview__card" href="#detail-{esc(skin['id'])}" data-tab-link="{esc(skin['id'])}" style="--card-accent: {esc(skin['accent'])}" aria-label="Lihat {esc(skin['name'])}">
-  <img src="{esc(skin['image']['thumb'])}" width="{skin['image']['thumbWidth']}" height="{skin['image']['thumbHeight']}" alt="{esc(skin['image']['alt'])}" loading="lazy">
-  <span class="preview__card-top"><span class="preview__card-dot" aria-hidden="true"></span><span>{esc(skin['name'])}</span><span class="preview__card-meta">v{esc(skin['version'])} · {format_size(skin['size'])}</span></span>
-</a>"""
-        )
-
-    return f"""<div class="preview preview--collection">
+    """Tampilkan satu papan terbaru sebagai visual utama."""
+    skin = max(skins, key=lambda item: item["released"])
+    return f"""<div class="preview preview--single">
   <span class="preview__pin" aria-hidden="true"></span>
-  <div class="preview__deck">
-    {''.join(cards)}
-    <div class="preview__note" aria-hidden="true">
-      <strong>{len(skins)}</strong>
-      <span>papan dalam koleksi</span>
-    </div>
-  </div>
-  <p class="preview__hint">Klik papan untuk melihat isi dan catatan rilis.</p>
+  <a class="preview__card" href="#detail-{esc(skin['id'])}" data-tab-link="{esc(skin['id'])}" style="--card-accent: {esc(skin['accent'])}" aria-label="Lihat {esc(skin['name'])}">
+  <img src="{esc(skin['image']['full'])}" width="{skin['image']['fullWidth']}" height="{skin['image']['fullHeight']}" alt="{esc(skin['image']['alt'])}" loading="eager" fetchpriority="high">
+  <span class="preview__card-top"><span class="preview__card-dot" aria-hidden="true"></span><span>{esc(skin['name'])}</span><span class="preview__card-meta">v{esc(skin['version'])} · {format_size(skin['size'])}</span></span>
+</a>
+  <p class="preview__hint">Klik pratinjau untuk melihat isi dan catatan rilis.</p>
 </div>"""
 
 
@@ -183,7 +172,7 @@ def detail_tabs(skins: list[dict]) -> str:
             f'aria-controls="detail-{esc(skin["id"])}" data-tab="{esc(skin["id"])}" '
             f'tabindex="{0 if active else -1}">{esc(skin["name"])}</button>'
         )
-    return "\n          ".join(buttons)
+    return "\n            ".join(buttons)
 
 
 def faq_data_list(skins: list[dict]) -> str:
@@ -200,59 +189,34 @@ def faq_data_list(skins: list[dict]) -> str:
     return "\n                ".join(rows)
 
 
-def skin_cards(skins: list[dict], site: dict) -> str:
-    cards = []
-    for skin in skins:
-        features = "".join(f"<li>{esc(item)}</li>" for item in skin["cardFeatures"])
-        cards.append(
-            f"""<article class="skin-card skin-card--{esc(skin['id'])}" id="skin-{esc(skin['id'])}">
-  <span class="skin-card__tape" aria-hidden="true"></span>
-  <figure class="skin-card__shot">
-    <img src="{esc(skin['image']['thumb'])}" width="{skin['image']['thumbWidth']}" height="{skin['image']['thumbHeight']}" alt="{esc(skin['image']['alt'])}" loading="lazy">
-  </figure>
-  <div class="skin-card__body">
-    <div class="skin-card__top">
-      <h3>{esc(skin['name'])}</h3>
-      <span class="tag">v{esc(skin['version'])}</span>
-    </div>
-    <p class="skin-card__tagline">{esc(skin['tagline'])}</p>
-    <ul class="checklist">{features}</ul>
-    <p class="skin-card__meta"><span>{format_size(skin['size'])}</span><span>Rainmeter {esc(skin['minRainmeter'])}+</span></p>
-    <div class="skin-card__actions">
-      <a class="btn btn--small btn--primary" href="{esc(download_url(site, skin))}" aria-label="Unduh {esc(skin['name'])} {esc(skin['version'])}">Unduh</a>
-      <a class="text-link" href="#detail-{esc(skin['id'])}" data-tab-link="{esc(skin['id'])}">Lihat isi</a>
-    </div>
-  </div>
-</article>"""
-        )
-    return f'<div class="skin-grid">\n{"".join(cards)}\n</div>'
-
-
 def skin_details(skins: list[dict], site: dict) -> str:
     panels = []
     for skin in skins:
         features = "".join(f"<li>{esc(item)}</li>" for item in skin["features"])
-        releases = []
-        for release in skin["changelog"]:
-            notes = "".join(f"<li>{esc(note)}</li>" for note in release["notes"])
-            releases.append(
-                f"""<li>
+        release = skin["changelog"][0]
+        notes = "".join(f"<li>{esc(note)}</li>" for note in release["notes"])
+        releases = f"""<li>
   <div class="changelog__head"><strong>v{esc(release['version'])}</strong><time datetime="{esc(release['date'])}">{format_date(release['date'])}</time></div>
   <ul>{notes}</ul>
 </li>"""
-            )
         panels.append(
             f"""<section class="skin-detail skin-detail--{esc(skin['id'])}" id="detail-{esc(skin['id'])}" data-panel="{esc(skin['id'])}" role="tabpanel" aria-labelledby="tab-{esc(skin['id'])}" tabindex="0">
   <figure class="skin-detail__shot">
-    <img src="{esc(skin['image']['full'])}" width="{skin['image']['fullWidth']}" height="{skin['image']['fullHeight']}" alt="{esc(skin['image']['alt'])}" loading="lazy">
+    <button class="skin-detail__zoom" type="button" data-lightbox data-lightbox-src="{esc(skin['image']['full'])}" data-lightbox-alt="{esc(skin['image']['alt'])}" data-lightbox-caption="{esc(skin['name'])} {esc(skin['version'])}" aria-label="Buka pratinjau penuh {esc(skin['name'])}">
+      <img src="{esc(skin['image']['full'])}" width="{skin['image']['fullWidth']}" height="{skin['image']['fullHeight']}" alt="{esc(skin['image']['alt'])}" loading="lazy">
+      <span class="skin-detail__zoom-hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.4-3.4M11 8v6M8 11h6"/></svg>
+        Perbesar
+      </span>
+    </button>
     <figcaption>Contoh tampilan {esc(skin['name'])} saat dipakai.</figcaption>
   </figure>
   <div class="skin-detail__copy">
     <p class="skin-detail__fit">{esc(skin['fit'])}</p>
     <h3>Yang ada di papan</h3>
     <ul class="checklist checklist--two">{features}</ul>
-    <h3>Catatan rilis</h3>
-    <ol class="changelog">{''.join(releases)}</ol>
+    <h3>Catatan rilis terbaru</h3>
+    <ol class="changelog">{releases}</ol>
     <div class="skin-detail__actions">
       <a class="btn btn--primary" href="{esc(download_url(site, skin))}">Unduh {esc(skin['name'])} {esc(skin['version'])}</a>
       <a class="text-link" href="{esc(release_url(site, skin))}" rel="noopener">Halaman rilis</a>
@@ -408,7 +372,6 @@ def build() -> None:
         "<!-- BUILD:CSS_VER -->": css_version,
         "<!-- BUILD:JS_VER -->": js_version,
         "<!-- BUILD:HERO_PREVIEW -->": hero_preview(skins, site),
-        "<!-- BUILD:SKIN_CARDS -->": skin_cards(skins, site),
         "<!-- BUILD:SKIN_DETAILS -->": skin_details(skins, site),
         "<!-- BUILD:TABS -->": detail_tabs(skins),
         "<!-- BUILD:CHECKSUMS -->": checksums(skins, site),
@@ -420,7 +383,6 @@ def build() -> None:
             "dari yang tenang sampai yang hangat. Pilih satu, pasang, lalu biarkan "
             "desktop terasa seperti tempat sendiri."
         ),
-        "<!-- BUILD:SECTION_TITLE -->": f"{jumlah_kapital(jumlah)} papan, banyak suasana.",
         "<!-- BUILD:DATA_LIST -->": faq_data_list(skins),
         "<!-- BUILD:POJOK_SIZE -->": pojok_size,
     }
