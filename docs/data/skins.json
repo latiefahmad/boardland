@@ -226,15 +226,23 @@
       "id": "catboard",
       "name": "Cat Board",
       "config": "CatBoard",
-      "version": "1.0",
+      "version": "1.0.1",
       "released": "2026-12-07",
-      "size": 691181,
-      "sha256": "12add1550253812d7bc8ed1e688d4861da2283ac01a80e59b8aa190155dafad8",
-      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/catboard-v1.0/CatBoard_1.0.rmskin",
-      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/catboard-v1.0",
+      "size": 692448,
+      "sha256": "64543e70497fab9312effaecb2eb5289b7c3755f6e5a1c8024cc0d8b5a83edfa",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/catboard-v1.0.1/CatBoard_1.0.1.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/catboard-v1.0.1",
       "manifestUrl": "https://latiefahmad.github.io/boardland/updates/catboard.txt",
       "minRainmeter": "4.5.28",
       "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-07",
+          "notes": [
+            "Kucing pojok kanan bawah sedikit lebih besar dan tetap rapi di samping tumpukan buku.",
+            "Titik dua jam berkedip tiap detik; posisinya menyesuaikan lebar angka jam dan menit."
+          ]
+        },
         {
           "version": "1.0",
           "date": "2026-12-07",

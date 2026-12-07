@@ -637,7 +637,7 @@ def bubble(im):
     tape_strip(im, bx + bw / 2, by - 2, 88, -3)
     # book stack with the sticker cat sitting to its right
     book_stack(im, x + 420, y + 282, 0.82)
-    sticker_cat(im, "cat-bottom.png", x + 512, y + 282, 92)
+    sticker_cat(im, "cat-bottom.png", x + 512, y + 282, 95)
     sparkle(d, x + 392, y + 100, 5, (224, 174, 116), 180)
 
 

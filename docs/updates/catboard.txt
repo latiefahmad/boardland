@@ -1,6 +1,6 @@
-version=1.0
-url=https://github.com/latiefahmad/boardland/releases/download/catboard-v1.0/CatBoard_1.0.rmskin
-sha256=12add1550253812d7bc8ed1e688d4861da2283ac01a80e59b8aa190155dafad8
-size=691181
-notes=https://github.com/latiefahmad/boardland/releases/tag/catboard-v1.0
-highlight=Kalender iCal/ICS, target berlapis, dan semua tulisan yang bisa diubah.
+version=1.0.1
+url=https://github.com/latiefahmad/boardland/releases/download/catboard-v1.0.1/CatBoard_1.0.1.rmskin
+sha256=64543e70497fab9312effaecb2eb5289b7c3755f6e5a1c8024cc0d8b5a83edfa
+size=692448
+notes=https://github.com/latiefahmad/boardland/releases/tag/catboard-v1.0.1
+highlight=Kucing pojok kanan bawah lebih besar, titik dua jam berkedip, dan kalender iCal/ICS.

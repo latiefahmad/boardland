@@ -10,6 +10,7 @@ Jalankan dari akar repo:
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from layout import (
@@ -25,6 +26,13 @@ from layout import (
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "skin" / "CatBoard.ini"
+VERSION = next(
+    skin["version"]
+    for skin in json.loads(
+        (ROOT.parent / "versions.json").read_text(encoding="utf-8")
+    )["skins"]
+    if skin["id"] == "catboard"
+)
 
 FREDOKA = "Fredoka"
 FREDOKA_SB = "Fredoka SemiBold"
@@ -222,7 +230,7 @@ opt("ContextAction7", "[!Refresh]")
 section("Metadata")
 opt("Name", "Cat Board")
 opt("Author", "Latief Ahmad")
-opt("Version", "1.0")
+opt("Version", VERSION)
 opt("License", "CC BY-NC 4.0")
 opt(
     "Information",
@@ -234,7 +242,7 @@ section("Variables")
 a("; ---- VARIABEL PEMBARUAN ----")
 opt("PembaruanId", "catboard")
 opt("PembaruanName", "Cat Board")
-opt("PembaruanVersion", "1.0")
+opt("PembaruanVersion", VERSION)
 opt(
     "PembaruanManifest",
     "https://latiefahmad.github.io/boardland/updates/catboard.txt",
@@ -300,9 +308,14 @@ a('OnRegExpErrorAction=[!CommandMeasure ScriptPembaruan "CekGagal()"]')
 image("MeterLatar", "#@#Images\\wallpaper.png", 0, 0, 1920, 1050)
 
 # ------------------------------------------------------------------ clock
-string("MeterJam", BX + BW / 2, BY + 8, "17:39",
+string("MeterJam", BX + BW / 2, BY + 8, "17  39",
        font=FREDOKA_B, size=76, color=CREAM_SOFT, align="CenterTop",
        width=BW - 30, height=94,
+       rclick='[!CommandMeasure Script "EditGreeting()"]',
+       tooltip="Jam mengikuti waktu komputer. Klik kanan untuk mengubah sapaan.")
+string("MeterJamTitik", BX + BW / 2, BY + 8, ":",
+       font=FREDOKA_B, size=76, color=CREAM_SOFT, align="CenterTop",
+       height=94,
        rclick='[!CommandMeasure Script "EditGreeting()"]',
        tooltip="Jam mengikuti waktu komputer. Klik kanan untuk mengubah sapaan.")
 string("MeterTanggal", BX + BW / 2, BY + 112, "Sabtu, 05 Desember 2026",
@@ -824,7 +837,7 @@ string("MeterCatHint", CX + 198, CY + 124,
        tooltip=UNEDIT)
 
 # ------------------------------------------------------------------ desk / version
-string("MeterVersi", 210, DESK_Y + 50, "Cat Board 1.0 - BoardLand",
+string("MeterVersi", 210, DESK_Y + 50, f"Cat Board {VERSION} - BoardLand",
        size=7.4, color=MUTED_DESK, width=360, clip=1,
        rclick='[!CommandMeasure Script "EditCopy(\'versionText\')"]',
        tooltip=UNEDIT)

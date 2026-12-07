@@ -29,6 +29,7 @@ local lastTimerText = ''
 local lastTimerMode = ''
 local lastTimerRun = nil
 local lastMinute = -1
+local lastSecond = -1
 
 local inputMeasure
 local inputMode, inputRef = nil, nil
@@ -42,6 +43,11 @@ local redrawPending = false
 local MAX_TASKS = 5
 local MAX_STEPS = 6
 local MAX_TARGETS = 8
+
+-- Pusat kartu jam dan lebar digit Fredoka Bold 76 pt. Dipakai supaya
+-- titik dua duduk tepat di tengah celah "17  39", bukan menempel ke menit.
+local JAM_CX = 319
+local LEBAR_DIGIT = { [0] = 56, 38, 57, 56, 55, 50, 52, 54, 54, 52 }
 
 local BULAN = {
   'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
@@ -99,7 +105,7 @@ local DEFAULT_TEXT = {
   catBubble = 'Kamu sudah hebat hari ini!',
   catBubbleHint = 'Tetap pelan-pelan, ya.',
   greeting = 'Selamat sore!',
-  versionText = 'Cat Board 1.0 - BoardLand',
+  versionText = 'Cat Board 1.0.1 - BoardLand',
 }
 
 local DEFAULT_CATEGORIES = { 'Belajar', 'Proyek', 'Sehat', 'Personal' }
@@ -959,15 +965,30 @@ local function monthCells(year, month)
   return cells
 end
 
+local function lebarAngka(n)
+  return LEBAR_DIGIT[math.floor(n / 10) % 10] + LEBAR_DIGIT[n % 10]
+end
+
 local function drawClock(force)
   local n = os.date('*t')
   local minute = n.hour * 60 + n.min
-  if not force and minute == lastMinute then return end
-  lastMinute = minute
-  setText('MeterJam', pad(n.hour) .. ':' .. pad(n.min))
-  setText('MeterTanggal', HARI[(tonumber(os.date('%w')) or 0) + 1] ..
-    ', ' .. n.day .. ' ' .. BULAN[n.month] .. ' ' .. n.year)
-  setText('MeterSalam', copy('greeting'))
+  local second = n.sec or 0
+  if force or minute ~= lastMinute then
+    lastMinute = minute
+    setText('MeterJam', pad(n.hour) .. '  ' .. pad(n.min))
+    -- Teks jam rata tengah, jadi pusat celah ikut bergeser sesuai lebar
+    -- angka jam dan menit.
+    setOpt('MeterJamTitik', 'X',
+      JAM_CX + (lebarAngka(n.hour) - lebarAngka(n.min)) / 2)
+    setText('MeterTanggal', HARI[(tonumber(os.date('%w')) or 0) + 1] ..
+      ', ' .. n.day .. ' ' .. BULAN[n.month] .. ' ' .. n.year)
+    setText('MeterSalam', copy('greeting'))
+  end
+  if force or second ~= lastSecond then
+    lastSecond = second
+    -- Titik dua berkedip tiap detik, seperti jam digital.
+    show('MeterJamTitik', second % 2 == 0)
+  end
 end
 
 local function targetInfo()

@@ -455,12 +455,12 @@
       "tagline": "Meja hangat untuk hari yang pelan.",
       "description": "Meja kayu hangat dengan kucing menggemaskan di rak, jam balok, papan target, kalender iCal/ICS, to-do, kartu kutipan, Pomodoro, dan pesan penyemangat. Semua tulisan bisa diubah langsung dari papan.",
       "fit": "Cat Board cocok kalau kamu ingin desktop yang hangat dan tidak berisik. Kalender bisa tersambung ke Google Calendar, Outlook, iCloud, atau berkas .ics lokal, sementara target berlapis dan Pomodoro menemani hari.",
-      "version": "1.0",
+      "version": "1.0.1",
       "released": "2026-12-07",
-      "tag": "catboard-v1.0",
-      "file": "CatBoard_1.0.rmskin",
-      "size": 691181,
-      "sha256": "12add1550253812d7bc8ed1e688d4861da2283ac01a80e59b8aa190155dafad8",
+      "tag": "catboard-v1.0.1",
+      "file": "CatBoard_1.0.1.rmskin",
+      "size": 692448,
+      "sha256": "64543e70497fab9312effaecb2eb5289b7c3755f6e5a1c8024cc0d8b5a83edfa",
       "minRainmeter": "4.5.28",
       "accent": "#e8a33d",
       "cardFeatures": [
@@ -484,6 +484,14 @@
         "Skala otomatis dan pilihan monitor"
       ],
       "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-07",
+          "notes": [
+            "Kucing pojok kanan bawah sedikit lebih besar dan tetap rapi di samping tumpukan buku.",
+            "Titik dua jam berkedip tiap detik; posisinya menyesuaikan lebar angka jam dan menit."
+          ]
+        },
         {
           "version": "1.0",
           "date": "2026-12-07",
@@ -514,7 +522,7 @@
         "CatBoard.data.lua",
         "CatBoard.kalender.*"
       ],
-      "highlight": "Kalender iCal/ICS, target berlapis, dan semua tulisan yang bisa diubah."
+      "highlight": "Kucing pojok kanan bawah lebih besar, titik dua jam berkedip, dan kalender iCal/ICS."
     }
   ]
 }
