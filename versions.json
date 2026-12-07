@@ -6,7 +6,7 @@
     "repoUrl": "https://github.com/latiefahmad/boardland",
     "releasesUrl": "https://github.com/latiefahmad/boardland/releases",
     "rainmeterUrl": "https://www.rainmeter.net/",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "license": "CC BY-NC 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
@@ -384,6 +384,69 @@
         "GitBoard.cuaca/"
       ],
       "highlight": "Cuaca Open-Meteo, jadwal Kemenag, dan akuarium dalam satu papan gelap."
+    },
+    {
+      "id": "pastelboard",
+      "name": "Pastel Board",
+      "config": "PastelBoard",
+      "tagline": "Papan pastel untuk hari yang lembut.",
+      "description": "Papan pastel dengan sapaan yang bisa diubah, pengeluaran harian, quick links dan dock yang bisa dipilih lewat klik kanan, timer fokus, kalender, agenda, jadwal mingguan, dan catatan.",
+      "fit": "Pastel Board cocok kalau kamu ingin desktop pastel yang hangat dan personal. Nama sapaan, pintasan, dan pengeluaran bisa diubah langsung dari papan.",
+      "version": "1.0",
+      "released": "2026-12-07",
+      "tag": "pastelboard-v1.0",
+      "file": "PastelBoard_1.0.rmskin",
+      "size": 592865,
+      "sha256": "66443df338d45c85860494d337ceaad37ac970777255fb04d50fd84fbcac0653",
+      "minRainmeter": "4.5.28",
+      "accent": "#c6657a",
+      "cardFeatures": [
+        "Sapaan dan nama yang bisa diubah",
+        "Pengeluaran harian dengan tanggal dan total",
+        "Quick links dan dock dengan picker klik kanan",
+        "Timer fokus, kalender, agenda, dan catatan"
+      ],
+      "features": [
+        "Jam dan sapaan yang bisa diubah dengan klik",
+        "Pengeluaran harian dengan tanggal, keterangan, jumlah, dan total hari ini",
+        "Quick links dan dock aplikasi yang bisa diganti lewat klik kanan",
+        "Pemilih aplikasi, folder, atau target manual dengan ikon otomatis",
+        "Timer fokus dengan mode Fokus, Rehat, dan Panjang",
+        "Kalender bulanan dan agenda harian",
+        "Tiga prioritas harian dan daftar tugas",
+        "Jadwal mingguan dan catatan per halaman",
+        "Skala otomatis mengikuti area kerja monitor"
+      ],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Rilis pertama: sapaan yang bisa diubah, pengeluaran harian, quick links, dock aplikasi, timer fokus, kalender, agenda, jadwal mingguan, dan catatan.",
+            "Pengeluaran harian memakai format Rp. dan tanggal dd-mm-yyyy, dengan total hari ini dan navigasi halaman.",
+            "Quick links dan dock bisa diganti lewat klik kanan: pilih aplikasi atau file, folder, atau ketik manual.",
+            "Timer fokus memakai angka tebal dan label mode yang di tengah.",
+            "Papan memeriksa pembaruan lewat manifest BoardLand dan menyimpan data di %APPDATA%\\Rainmeter.",
+            "Kanvas 1920x1050 dengan skala otomatis; taskbar tetap terlihat."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/pastelboard-800.webp",
+        "full": "assets/img/pastelboard.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1600,
+        "fullHeight": 900,
+        "alt": "Pastel Board: papan pastel dengan sapaan, pengeluaran harian, quick links, timer fokus, kalender, agenda, jadwal mingguan, dan catatan."
+      },
+      "soft": "#fbe4e8",
+      "tape": "rgba(198, 101, 122, 0.35)",
+      "data": [
+        "PastelBoard.data.lua",
+        "PastelBoard.icons/"
+      ],
+      "highlight": "Sapaan yang bisa diubah, pengeluaran harian, picker quick links, dan timer fokus."
     }
   ]
 }

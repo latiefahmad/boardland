@@ -7,6 +7,7 @@ Koleksi skin Rainmeter untuk desktop Windows:
 - **Pojok Kerja** - sudut meja hangat dengan akuarium, papan catatan, tugas, dan lampu meja.
 - **Black Board** - papan gelap dengan target, catatan progresif, timer, kalender Hijriah, agenda, jadwal salat Kemenag per kota, galeri foto yang bisa diganti, HUD volume, dan pemutar musik berspectrum.
 - **Git Board** - papan gelap bergaya editor kode dengan kalender, agenda, target, catatan tempel, timer, kebiasaan, akuarium, cuaca Open-Meteo, dan jadwal salat Kemenag per kota.
+- **Pastel Board** - papan pastel dengan sapaan yang bisa diubah, pengeluaran harian, quick links dan dock yang bisa dipilih lewat klik kanan, timer fokus, kalender, agenda, jadwal mingguan, dan catatan.
 
 Situs: <https://latiefahmad.github.io/boardland/>  
 Rilis: <https://github.com/latiefahmad/boardland/releases>
@@ -31,7 +32,7 @@ Font yang disertakan memiliki lisensi masing-masing. Lihat
 
 | Folder | Isi |
 |---|---|
-| `BluePastel/`, `PapanKerja/`, `PojokKerja/`, `BlackBoard/`, `GitBoard/` | sumber, INI hasil generate, dan paket rilis tiap skin |
+| `BluePastel/`, `PapanKerja/`, `PojokKerja/`, `BlackBoard/`, `GitBoard/`, `PastelBoard/` | sumber, INI hasil generate, dan paket rilis tiap skin |
 | `shared/pembaruan/` | panel pembaruan, skrip badge, dan pengunduh PowerShell |
 | `site/` | templat halaman landing |
 | `docs/` | hasil situs untuk GitHub Pages dan manifest pembaruan |
@@ -47,6 +48,7 @@ Skin yang benar-benar dipakai Rainmeter ada di:
 %USERPROFILE%\Documents\Rainmeter\Skins\PojokKerja
 %USERPROFILE%\Documents\Rainmeter\Skins\BlackBoard
 %USERPROFILE%\Documents\Rainmeter\Skins\GitBoard
+%USERPROFILE%\Documents\Rainmeter\Skins\PastelBoard
 %USERPROFILE%\Documents\Rainmeter\Skins\BoardLand
 ```
 
@@ -74,7 +76,7 @@ py GitBoard\source\scripts\make_rmskin.py
 py tools\build_site.py
 ```
 
-Black Board memakai urutan yang sama; ganti `GitBoard` dengan `BlackBoard`.
+Black Board dan Pastel Board memakai urutan yang sama; ganti `GitBoard` dengan `BlackBoard` atau `PastelBoard`.
 Karena paket lama dibekukan, `build_all.py` hanya dipakai untuk membangun ulang
 seluruh koleksi sekaligus.
 
@@ -124,6 +126,8 @@ Data skin disimpan di `%APPDATA%\Rainmeter`, bukan di folder paket:
 %APPDATA%\Rainmeter\GitBoard.data.lua
 %APPDATA%\Rainmeter\GitBoard.shalat\
 %APPDATA%\Rainmeter\GitBoard.cuaca\
+%APPDATA%\Rainmeter\PastelBoard.data.lua
+%APPDATA%\Rainmeter\PastelBoard.icons\
 ```
 
 Paket `.rmskin` tidak membawa data pengguna. Saat memindahkan skin ke komputer lain,
@@ -139,6 +143,9 @@ Contoh membuat rilis untuk satu skin:
 ```powershell
 gh release create bluepastel-v1.1.1 "BluePastel\release\BluePastel_1.1.1.rmskin" `
   --title "BluePastel 1.1.1" --notes "Lisensi seragam, skala monitor, dan Rainmeter 4.5.28."
+
+gh release create pastelboard-v1.0 "PastelBoard\release\PastelBoard_1.0.rmskin" `
+  --title "Pastel Board 1.0" --notes "Sapaan, pengeluaran harian, picker quick links, dan timer fokus."
 ```
 
 Gunakan URL `github.io` di manifest dan tautan unduhan, termasuk setelah domain

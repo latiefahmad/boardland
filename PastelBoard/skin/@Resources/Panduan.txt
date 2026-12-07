@@ -1,0 +1,193 @@
+PANDUAN PASTEL BOARD
+============================================================
+
+Pastel Board adalah papan pastel untuk hari yang lembut: quick links,
+prioritas, task, timer fokus, kalender, agenda, pengeluaran harian,
+jadwal mingguan, catatan, dan dock aplikasi dalam satu layar.
+
+Skin ini dibuat untuk kanvas 1920x1050. Ukuran dan posisi papan
+menyesuaikan area kerja monitor secara otomatis, jadi tetap muat di
+layar laptop maupun desktop. Pilihan monitor disimpan di data pengguna.
+
+
+MEMULAI
+------------------------------------------------------------
+
+1. Pasang skin lewat berkas .rmskin, atau salin folder PastelBoard ke
+   folder Skins Rainmeter.
+2. Muat PastelBoard.ini dari Rainmeter.
+3. Klik kanan di papan untuk membuka menu:
+   - Pindah monitor
+   - Kembali ke hari ini
+   - Muat ulang papan
+
+Semua data disimpan di:
+%APPDATA%\Rainmeter\PastelBoard.data.lua
+
+Jangan mengedit berkas itu saat Rainmeter sedang berjalan. Data tidak
+disimpan di folder skin supaya tidak hilang saat skin diperbarui.
+
+
+NAMA SAPAAN
+------------------------------------------------------------
+
+- Klik tulisan sapaan di kartu jam ("Selamat malam, ...") untuk
+  mengganti nama yang tampil.
+- Nama disimpan bersama data pengguna dan dipakai di sapaan berikutnya.
+- Nama boleh sampai 22 karakter.
+
+
+QUICK LINKS
+------------------------------------------------------------
+
+- Klik kiri sebuah pintasan untuk membukanya.
+- Klik kanan untuk memilih:
+  - Pilih aplikasi atau file... (berkas .exe, .lnk, .url, .bat, .cmd)
+  - Pilih folder...
+  - Ketik manual... (format Label | Target)
+- Setelah memilih aplikasi, folder, atau pintasan, nama dan ikonnya
+  otomatis mengikuti pilihan tersebut.
+- Untuk mengubah nama atau target tanpa memilih berkas, gunakan
+  "Ketik manual...". Contoh: Arsip | shell:Personal
+
+Target manual yang tersedia secara bawaan:
+  shell:Personal          folder Dokumen
+  shell:Downloads         folder Unduhan
+  shell:MyComputerFolder  This PC
+  shell:RecycleBinFolder  Recycle Bin
+
+Gunakan tanda kutip bila path mengandung spasi, misalnya:
+  Proyek | "D:\Kerja\Proyek Baru"
+
+
+TOP 3 HARI INI
+------------------------------------------------------------
+
+- Klik sebuah prioritas untuk menandainya selesai atau membukanya lagi.
+- Klik kanan untuk mengubah teks.
+- Tiga prioritas direset setiap hari, tetapi teksnya tetap tersimpan.
+
+
+TODAY TASK
+------------------------------------------------------------
+
+- Semua / Aktif / Selesai menyaring daftar.
+- Klik teks task untuk mengubahnya.
+- Klik kanan teks task untuk menandai selesai atau membukanya lagi.
+- Klik lingkaran centang di kiri untuk menandai selesai.
+- Klik tanda x di kanan untuk menghapus.
+- Klik kolom "Tambah task..." untuk menulis task baru.
+- Maksimal 5 task. Hapus satu bila daftar sudah penuh.
+
+
+FOCUS TIMER
+------------------------------------------------------------
+
+- Pilih mode Fokus, Rehat, atau Panjang (25, 5, atau 15 menit).
+- Klik Mulai untuk memulai, Jeda untuk berhenti sementara, dan Lanjut
+  untuk meneruskan sesi yang dijeda.
+- Reset mengembalikan timer ke durasi mode yang dipilih.
+- Klik kolom "Niat" untuk mengganti niat sesi.
+- Setelah sesi fokus selesai, jumlah sesi hari ini bertambah dan mode
+  rehat dipilih otomatis. Setiap empat sesi fokus, mode panjang dipilih.
+- Timer tetap berjalan saat papan dimuat ulang.
+
+
+KALENDER DAN AGENDA
+------------------------------------------------------------
+
+- Panah kiri/kanan memindahkan bulan.
+- Klik tanggal untuk memilihnya. Tanggal yang dipilih tampil di agenda.
+- "Hari ini" kembali ke tanggal sekarang.
+- Titik kecil di bawah tanggal menandai hari yang punya agenda.
+- Klik kolom "Tambah agenda..." atau baris kosong di bawahnya untuk
+  menambah agenda pada tanggal terpilih.
+- Format agenda: 09:00 Nama agenda | Kategori
+  Kategori yang dikenal: kerja, pribadi, belajar, lain.
+  Contoh: 10:00 Meeting vendor | kerja
+- Bila jam dan kategori tidak ditulis, agenda disimpan tanpa jam dan
+  memakai kategori kerja.
+- Klik agenda untuk mengubah, klik x atau klik kanan untuk menghapus.
+- Agenda yang lebih dari dua tampil sebagai ringkasan; buka agenda
+  lewat tampilan mingguan untuk mengubahnya.
+
+JADWAL MINGGUAN
+------------------------------------------------------------
+
+- Panah kiri/kanan memindahkan minggu.
+- Klik rentang tanggal untuk kembali ke minggu ini.
+- Klik nama kategori (Kerja, Pribadi, Belajar, Lain) untuk menyembunyikan
+  atau menampilkannya.
+- Klik tanda + di bawah sebuah hari untuk menambah agenda pada hari itu.
+- Klik agenda untuk mengubah, klik kanan untuk menghapus.
+- Tampilan mingguan memakai data agenda yang sama dengan kalender.
+- Maksimal tiga agenda ditampilkan per hari; sisanya diringkas.
+
+
+PENGELUARAN HARIAN
+------------------------------------------------------------
+
+- Klik "Tambah" untuk mencatat pengeluaran.
+- Format: dd-mm-yyyy | Keterangan | Jumlah
+  Contoh: 07-12-2026 | Kertas A4 | 62000
+- Tanggal boleh dikosongkan; papan memakai tanggal hari ini.
+- Tanggal juga boleh ditulis tanpa pemisah, misalnya 07122026.
+- Jumlah ditampilkan dengan awalan "Rp." dan pemisah ribuan.
+- Klik baris untuk mengubah, klik x untuk menghapus.
+- Total hari ini dihitung otomatis dari semua pengeluaran bertanggal
+  hari ini.
+- Tiga pengeluaran tampil per halaman. Gunakan tanda < dan > untuk
+  berpindah halaman. Jumlah catatan tidak dibatasi tiga.
+
+
+CATATAN
+------------------------------------------------------------
+
+- Klik kolom "Tulis catatan..." untuk menambah catatan baru.
+- Klik teks catatan untuk mengubah, klik kanan untuk menghapus.
+- Dua catatan tampil per halaman. Klik nomor halaman untuk berpindah.
+- Maksimal 8 catatan.
+
+
+DOCK APLIKASI
+------------------------------------------------------------
+
+- Klik ikon untuk membuka target.
+- Klik kanan untuk memilih aplikasi atau file, memilih folder, atau
+  mengetik target manual.
+- Ikon mengikuti aplikasi atau pintasan yang dipilih. Ikon disimpan di
+  %APPDATA%\Rainmeter\PastelBoard.icons.
+- Untuk mengganti nama tanpa mengganti ikon, gunakan "Ketik manual..."
+  dengan format Label | Target.
+
+
+PEMBARUAN
+------------------------------------------------------------
+
+- Papan memeriksa pembaruan saat dijalankan. Kalau ada versi baru,
+  label kecil muncul di kiri bawah papan.
+- Klik label itu untuk membuka panel Pembaruan, lalu pilih
+  "Unduh Sekarang" atau "Nanti".
+- Unduhan memakai PowerShell bawaan Windows dan diperiksa SHA-256
+  sebelum installer dibuka.
+- Data di %APPDATA%\Rainmeter tidak ikut diganti.
+
+
+TIPS
+------------------------------------------------------------
+
+- Semua teks Indonesia disimpan sebagai UTF-8 di data pengguna; berkas
+  INI memakai UTF-16LE agar Rainmeter menampilkan karakter dengan benar.
+- Bila papan terlihat terlalu kecil atau besar, klik kanan lalu pilih
+  Pindah monitor, atau muat ulang papan.
+- Bila teks tidak berubah setelah mengedit data, muat ulang skin.
+- Font yang dipakai: Fredoka, Poppins Light, Parisienne, dan Silkscreen.
+  Lisensi font ada di folder Fonts\Lisensi-Font.txt.
+
+
+LISENSI
+------------------------------------------------------------
+
+Pastel Board adalah bagian dari koleksi BoardLand karya Latief Ahmad.
+Skin dan asetnya dilisensikan di bawah CC BY-NC 4.0. Lihat Lisensi.txt
+untuk teks lengkap.

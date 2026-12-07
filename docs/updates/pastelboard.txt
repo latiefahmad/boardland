@@ -1,0 +1,6 @@
+version=1.0
+url=https://github.com/latiefahmad/boardland/releases/download/pastelboard-v1.0/PastelBoard_1.0.rmskin
+sha256=66443df338d45c85860494d337ceaad37ac970777255fb04d50fd84fbcac0653
+size=592865
+notes=https://github.com/latiefahmad/boardland/releases/tag/pastelboard-v1.0
+highlight=Sapaan yang bisa diubah, pengeluaran harian, picker quick links, dan timer fokus.

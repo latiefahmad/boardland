@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "site": "https://latiefahmad.github.io/boardland",
   "title": "BoardLand",
   "license": "CC BY-NC 4.0",
@@ -191,6 +191,33 @@
             "Dua catatan besar per halaman dengan area tulis yang lebih lega.",
             "Posisi mengikuti area kerja monitor sehingga taskbar tidak tertutup.",
             "Skala otomatis dan pilihan monitor seperti papan lain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pastelboard",
+      "name": "Pastel Board",
+      "config": "PastelBoard",
+      "version": "1.0",
+      "released": "2026-12-07",
+      "size": 592865,
+      "sha256": "66443df338d45c85860494d337ceaad37ac970777255fb04d50fd84fbcac0653",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/pastelboard-v1.0/PastelBoard_1.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/pastelboard-v1.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/pastelboard.txt",
+      "minRainmeter": "4.5.28",
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Rilis pertama: sapaan yang bisa diubah, pengeluaran harian, quick links, dock aplikasi, timer fokus, kalender, agenda, jadwal mingguan, dan catatan.",
+            "Pengeluaran harian memakai format Rp. dan tanggal dd-mm-yyyy, dengan total hari ini dan navigasi halaman.",
+            "Quick links dan dock bisa diganti lewat klik kanan: pilih aplikasi atau file, folder, atau ketik manual.",
+            "Timer fokus memakai angka tebal dan label mode yang di tengah.",
+            "Papan memeriksa pembaruan lewat manifest BoardLand dan menyimpan data di %APPDATA%\\Rainmeter.",
+            "Kanvas 1920x1050 dengan skala otomatis; taskbar tetap terlihat."
           ]
         }
       ]

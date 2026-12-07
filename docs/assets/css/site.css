@@ -48,6 +48,7 @@
   --pojokkerja: #b25e2f;
   --blackboard: #8b5cf6;
   --gitboard: #109e96;
+  --pastelboard: #c6657a;
   --max: 1180px;
   --radius: 10px;
   --shadow: 7px 8px 0 rgba(46, 33, 24, 0.14);
@@ -771,6 +772,9 @@ pre {
 .tab--gitboard {
   --tab-color: var(--gitboard);
 }
+.tab--pastelboard {
+  --tab-color: var(--pastelboard);
+}
 
 .skin-details {
   padding-top: 38px;
@@ -800,6 +804,9 @@ pre {
 }
 .skin-detail--gitboard {
   --accent: var(--gitboard);
+}
+.skin-detail--pastelboard {
+  --accent: var(--pastelboard);
 }
 
 .skin-detail > * {
