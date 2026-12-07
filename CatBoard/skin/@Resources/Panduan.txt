@@ -1,0 +1,339 @@
+PANDUAN CAT BOARD
+============================================================
+
+Cat Board adalah papan hangat bergaya meja kayu dengan kucing yang
+menggemaskan di rak, tanaman, buku, jam balok, papan target, kalender, to-do,
+kartu kutipan, Pomodoro, dan pesan penyemangat. Semua tulisan yang
+terlihat bisa diubah langsung dari papan, dan kalender bisa menerima
+sumber iCal/ICS dari Google Calendar, Outlook, iCloud, atau berkas
+lokal.
+
+Skin dibuat untuk kanvas 1920x1050. Ukuran dan posisi papan mengikuti
+area kerja monitor, jadi tetap muat dari laptop sampai layar ultrawide.
+Pilihan monitor disimpan di data pengguna.
+
+
+MEMULAI
+------------------------------------------------------------
+
+1. Pasang skin lewat berkas .rmskin, atau salin folder CatBoard ke
+   folder Skins Rainmeter.
+2. Muat CatBoard.ini dari Rainmeter.
+3. Klik kanan di papan untuk membuka menu:
+   - Pindah monitor
+   - Kembali ke hari ini
+   - Sinkron kalender
+   - Sumber kalender (iCal/ICS)
+   - Interval sinkron kalender (jam)
+   - Ubah label acara sepanjang hari
+   - Muat ulang papan
+
+Saat pertama dimuat, papan mengisi contoh target, to-do, dan agenda
+supaya tidak kosong. Semuanya bisa diubah atau dihapus.
+
+Rainmeter 4.5.28 atau lebih baru disarankan. Sinkron kalender memakai
+PowerShell bawaan Windows, tanpa plugin tambahan.
+
+
+DATA PENGGUNA
+------------------------------------------------------------
+
+Semua data disimpan di folder:
+
+%APPDATA%\Rainmeter\
+
+Berkas yang dipakai Cat Board:
+
+  CatBoard.data.lua        target, langkah, tugas, acara manual,
+                           tulisan yang diubah, pengaturan Pomodoro,
+                           sumber kalender, dan pilihan monitor
+  CatBoard.kalender.txt    sumber iCal/ICS yang sedang dipakai
+  CatBoard.kalender.ics    cache kalender hasil unduhan terakhir
+  CatBoard.kalender.status hasil sinkron terakhir (OK/ERR)
+  CatBoard.kalender.log    catatan tambahan saat sinkron
+
+Data tidak disimpan di folder skin supaya tidak hilang saat skin
+diperbarui. Jangan mengedit CatBoard.data.lua saat Rainmeter berjalan.
+Untuk mencadangkan, tutup Rainmeter lalu salin berkas di atas.
+
+Kalau CatBoard.data.lua rusak, hapus berkas itu saat Rainmeter
+berhenti. Papan akan membuat data baru dengan contoh awal.
+
+
+MENGUBAH SEMUA TULISAN
+------------------------------------------------------------
+
+Hampir semua teks statis bisa diubah:
+
+- Klik kanan judul, label, tombol, atau teks kecil, lalu tulis teks
+  baru di kotak input dan tekan Enter. Esc membatalkan.
+- Klik kiri pada kutipan dan pesan kucing untuk mengubahnya.
+- Klik kiri nama target, nama langkah, dan tanggal target untuk
+  mengubah isinya.
+- Klik kanan nama jam atau sapaan untuk mengubah sapaan.
+- Nama kategori target bisa diubah dengan klik kanan pada chip
+  kategori.
+- Label "Hari" untuk acara sepanjang hari bisa diubah lewat menu klik
+  kanan papan atau klik kanan label itu.
+
+Teks disimpan di data pengguna, jadi tetap ada setelah papan dimuat
+ulang. Mengosongkan input tidak menghapus tulisan lama, kecuali pada
+kolom yang memang boleh kosong (tanggal target dan sumber kalender).
+
+Nama bulan, nama hari di kalender, jam, tanggal, dan angka progres
+mengikuti waktu atau data, jadi bukan teks tetap. Header hari
+(Sen|Sel|Rab|Kam|Jum|Sab|Min) bisa diubah lewat klik kanan salah satu
+header; pisahkan dengan tanda |.
+
+
+JAM DAN SAPAAN
+------------------------------------------------------------
+
+- Jam dan tanggal mengikuti waktu komputer.
+- Klik kanan tulisan sapaan di bawah tanggal untuk mengganti kalimat
+  sapaan, misalnya "Selamat pagi, sayang!".
+- Sapaan yang diubah dipakai terus sampai diganti lagi.
+
+
+TARGET
+------------------------------------------------------------
+
+Kartu target menampilkan satu target aktif. Angka di papan gantung
+mengikuti target yang sama.
+
+- Klik panah kiri di pojok kartu untuk pindah ke target sebelumnya.
+- Klik kanan tulisan "Target 1/1" untuk menambah target baru (maksimal
+  8 target).
+- Klik nama target untuk mengganti nama.
+- Klik tanggal untuk mengganti tanggal target. Format yang diterima:
+  2026-12-07, 07-12-2026, 7/12/2026, atau 07122026. Kosongkan untuk
+  menghapus tanggal.
+- Klik chip kategori untuk memilih kategori target. Klik kanan chip
+  untuk mengganti namanya.
+- Klik nama langkah untuk mengubahnya. Klik kanan untuk menandai
+  selesai atau membuka lagi. Klik kotak centang di kiri untuk
+  menandai selesai.
+- Klik "Tambah langkah..." untuk menambah langkah (maksimal 6).
+- Klik tanda hapus di kanan langkah untuk menghapusnya.
+- Tombol "Selesai" mencentang semua langkah.
+- Tombol "Hapus" menghapus target aktif. Target terakhir tidak bisa
+  dihapus; gunakan "Selesai" bila sudah tuntas.
+- Progres dihitung otomatis dari jumlah langkah yang selesai. Angka
+  bulat dan bilah oranye di kartu serta papan gantung ikut berubah.
+
+Mengubah target tidak mengubah tanggal di kalender; keduanya terpisah.
+
+
+KALENDER
+------------------------------------------------------------
+
+- Panah kiri dan kanan di judul memindahkan bulan.
+- Klik tanggal untuk memilihnya. Agenda tanggal terpilih tampil di
+  bawah kalender.
+- Titik oranye kecil di bawah tanggal menandai hari yang punya acara.
+- Klik tombol + di kanan bawah kalender untuk menambah acara pada
+  tanggal terpilih.
+- Format acara manual: 09:00 Nama acara
+  Jam boleh dikosongkan: cukup tulis nama acaranya.
+- Maksimal tiga acara ditampilkan per tanggal. Bila ada lebih dari
+  tiga, acara ketiga diberi tanda (+N). Acara lainnya tetap tersimpan
+  dan bisa dilihat dengan memilih tanggal tersebut di sumber atau
+  menghapus salah satu acara manual.
+- Klik acara manual untuk mengubahnya. Klik kanan acara untuk
+  menghapusnya.
+- Acara dari iCal/ICS berwarna biru dan bersifat baca-saja. Klik acara
+  itu untuk melihat ringkasannya. Untuk mengubah atau menghapusnya,
+  ubah di aplikasi kalender sumber lalu sinkronkan ulang.
+- Menu klik kanan "Kembali ke hari ini" memilih tanggal hari ini.
+- Label "Hari" dipakai untuk acara sepanjang hari dan bisa diubah.
+
+Acara manual disimpan di CatBoard.data.lua. Acara iCal/ICS hanya
+disimpan sebagai cache, jadi tidak menggandakan data saat sinkron.
+
+
+KALENDER ICAL/ICS
+------------------------------------------------------------
+
+Cat Board bisa membaca satu sumber iCal/ICS pada satu waktu. Sumber
+boleh berupa URL http/https, berkas lokal, atau path jaringan.
+
+Menyiapkan sumber:
+
+1. Klik ikon roda gigi di pojok kanan judul kalender, atau klik kanan
+   papan lalu pilih "Sumber kalender (iCal/ICS)".
+2. Tempel URL atau tulis path berkas. Contoh:
+   https://calendar.google.com/calendar/ical/.../basic.ics
+   D:\Kalender\keluarga.ics
+   \\NAS\Kalender\kerja.ics
+3. Tekan Enter. Papan langsung menyinkronkan kalender.
+4. Klik kanan papan lalu pilih "Interval sinkron kalender (jam)" untuk
+   mengatur seberapa sering kalender diperiksa. Nilai yang diterima
+   1-168 jam. Bawaan 6 jam.
+5. Untuk memaksa sinkron kapan saja, klik kanan papan lalu pilih
+   "Sinkron kalender".
+
+Di Google Calendar, buka Setelan kalender, pilih kalender, lalu salin
+"Alamat rahasia dalam format iCal" (Secret address in iCal format).
+Di Outlook.com, buka Setelan kalender lalu terbitkan kalender dan
+salin tautan ICS. Di iCloud, buka pengaturan kalender, aktifkan
+kalender publik, lalu salin tautan berbagi. Pastikan tautan langsung
+mengunduh berkas .ics dan bisa dibuka tanpa login.
+
+Yang didukung dari ICS:
+
+- VEVENT dengan DTSTART tanggal atau tanggal+jam
+- Acara sepanjang hari (VALUE=DATE)
+- Pengulangan DAILY, WEEKLY, MONTHLY, dan YEARLY
+- INTERVAL, COUNT, UNTIL, BYDAY, BYMONTHDAY, dan EXDATE
+- STATUS:CANCELLED diabaikan
+- Jendela baca sekitar 18 bulan ke belakang dan 18 bulan ke depan
+- Maksimal 4.000 kemunculan agar papan tetap ringan
+
+Yang tidak didukung: beberapa VCALENDAR dalam satu sumber, VALARM,
+lampiran, dan acara yang hanya ada di BYSETPOS/BYYEARDAY. Acara
+sepanjang hari dari ICS tetap tampil dengan label "Hari"; jam acara
+mengikuti jam mulai di sumber, tanpa konversi zona waktu.
+
+Bila sinkron berhasil, status di papan menunjukkan jumlah acara dan
+waktu sinkron terakhir. Bila gagal, cache lama tetap dipakai dan
+pesan kesalahan ditampilkan. Berkas status dan log ada di folder
+%APPDATA%\Rainmeter. Menghapus CatBoard.kalender.ics akan
+mengosongkan acara ICS sampai sinkron berikutnya.
+
+Contoh format ICS minimal:
+
+  BEGIN:VCALENDAR
+  VERSION:2.0
+  BEGIN:VEVENT
+  UID:contoh-1
+  DTSTART;VALUE=DATE:20261209
+  SUMMARY:Libur belajar
+  END:VEVENT
+  BEGIN:VEVENT
+  UID:contoh-2
+  DTSTART:20261211T160000
+  RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=5
+  SUMMARY:Jogging sore
+  END:VEVENT
+  END:VCALENDAR
+
+Simpan sebagai berkas .ics lalu masukkan path-nya ke sumber kalender.
+
+
+TO-DO LIST
+------------------------------------------------------------
+
+- Klik kolom "Tambah tugas..." atau tombol + untuk menambah tugas.
+  Maksimal 5 tugas.
+- Klik teks tugas untuk mengubahnya.
+- Klik lingkaran centang di kiri, atau klik kanan teks tugas, untuk
+  menandai selesai atau membuka lagi.
+- Klik tanda x di kanan untuk menghapus tugas.
+- Jumlah selesai di bagian bawah dihitung otomatis.
+
+Daftar tugas tidak memakai tanggal; ia mewakili hal yang ingin
+diselesaikan hari ini. Teks tugas tetap tersimpan sampai diubah atau
+dihapus.
+
+
+KARTU KUTIPAN
+------------------------------------------------------------
+
+- Klik kutipan besar untuk menggantinya.
+- Klik kanan tulisan kecil di bawahnya untuk mengganti catatan.
+- Kutipan memakai font Chewy; ukuran teks menyesuaikan kartu dan
+  dipotong rapi bila terlalu panjang.
+
+
+POMODORO
+------------------------------------------------------------
+
+- Klik tab "Fokus" atau "Istirahat" untuk memilih mode.
+- Klik tombol besar untuk mulai. Saat berjalan, tombol berubah
+  menjadi "Jeda"; saat dijeda berubah menjadi "Lanjut".
+- Klik "Reset" untuk mengembalikan timer ke durasi mode aktif.
+- Klik ikon roda gigi di pojok kanan atas timer untuk mengatur durasi.
+  Format: 25 | 5 (menit fokus | menit istirahat). Fokus 1-180 menit,
+  istirahat 1-90 menit.
+- Klik kanan tombol besar untuk mengubah label Mulai/Jeda/Lanjut
+  sekaligus. Pisahkan dengan tanda |, contoh: Mulai | Jeda | Lanjut.
+- Klik kanan "Reset", teks sesi, atau teks petunjuk untuk mengubah
+  labelnya.
+- Saat sesi fokus selesai, jumlah sesi hari ini bertambah dan mode
+  istirahat dipilih otomatis. Setelah sesi istirahat selesai, mode
+  fokus dipilih lagi.
+- Timer tetap berjalan saat papan dimuat ulang atau Rainmeter
+  dijalankan kembali, karena waktu selesai disimpan.
+
+Jumlah sesi dihitung per tanggal lokal dan disimpan bersama data
+pengguna.
+
+
+PESAN KUCING
+------------------------------------------------------------
+
+- Klik teks di balon ucapan kucing untuk mengganti pesan.
+- Klik kanan tulisan kecil di bawahnya untuk mengganti petunjuk.
+- Pesan ini hanya tampilan, tidak memengaruhi target atau timer.
+
+
+MONITOR DAN SKALA
+------------------------------------------------------------
+
+- Klik kanan papan lalu pilih "Pindah monitor" untuk memindahkan
+  papan ke monitor berikutnya. Pilihan disimpan.
+- Papan mengikuti area kerja monitor, jadi taskbar tetap terlihat.
+- Satu faktor skala dipakai untuk seluruh papan agar proporsi tidak
+  berubah. Di monitor kecil, teks dan kartu ikut mengecil; di monitor
+  besar, semuanya membesar dengan susunan yang sama.
+- Bila tampilan terasa aneh setelah mengubah resolusi atau skala
+  Windows, pilih "Muat ulang papan" atau "Pindah monitor".
+
+
+PEMBARUAN
+------------------------------------------------------------
+
+- Papan memeriksa manifest BoardLand saat dijalankan. Kalau ada versi
+  baru, label kecil "Pembaruan" muncul di dekat papan gantung.
+- Klik label itu untuk membuka panel Pembaruan, lalu pilih "Unduh
+  Sekarang" atau "Nanti".
+- Unduhan memakai PowerShell bawaan Windows dan diperiksa SHA-256
+  sebelum installer dibuka.
+- Data di %APPDATA%\Rainmeter tidak ikut diganti.
+
+
+TIPS DAN MASALAH UMUM
+------------------------------------------------------------
+
+- Tekan Enter untuk menyimpan input, Esc untuk membatalkan.
+- Bila kotak input muncul di tempat lain, klik ulang teks yang ingin
+  diubah; kotak mengikuti posisi kolom yang dipilih.
+- Bila teks tidak berubah setelah mengedit data, muat ulang papan.
+- Bila papan kosong atau data rusak, hentikan Rainmeter, hapus
+  CatBoard.data.lua, lalu jalankan lagi.
+- Bila sinkron kalender gagal, periksa koneksi, alamat sumber, dan
+  pastikan tautan menghasilkan berkas .ics. Buka
+  %APPDATA%\Rainmeter\CatBoard.kalender.log untuk keterangan.
+- Bila acara ICS tidak muncul, pastikan DTSTART memakai format
+  20261207 atau 20261207T090000, dan SUMMARY tidak kosong.
+- Kalender hanya membaca satu sumber. Untuk menggabungkan beberapa
+  kalender, ekspor atau berlangganan satu kalender gabungan dari
+  aplikasi kalender.
+- Font yang dipakai: Fredoka (Regular, SemiBold, Bold) dan Chewy.
+  Keduanya disertakan di folder Fonts. Lisensi font ada di
+  Fonts\Lisensi-Font.txt.
+- Berkas INI memakai UTF-16LE agar karakter Indonesia tampil benar.
+  Data pengguna memakai UTF-8 di dalam berkas Lua.
+- Jika ingin mengembalikan semua tulisan ke bawaan, hapus
+  CatBoard.data.lua saat Rainmeter berhenti. Kalender dan pengaturan
+  monitor juga akan kembali ke awal.
+
+
+LISENSI
+------------------------------------------------------------
+
+Cat Board adalah bagian dari koleksi BoardLand karya Latief Ahmad.
+Skin dan asetnya dilisensikan di bawah CC BY-NC 4.0. Lihat Lisensi.txt
+untuk teks lengkap. Font Fredoka memakai SIL Open Font License 1.1 dan
+Chewy memakai Apache License 2.0; teks lengkapnya ada di
+Fonts\Lisensi-Font.txt.

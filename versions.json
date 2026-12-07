@@ -447,6 +447,74 @@
         "PastelBoard.icons/"
       ],
       "highlight": "Sapaan yang bisa diubah, pengeluaran harian, picker quick links, dan timer fokus."
+    },
+    {
+      "id": "catboard",
+      "name": "Cat Board",
+      "config": "CatBoard",
+      "tagline": "Meja hangat untuk hari yang pelan.",
+      "description": "Meja kayu hangat dengan kucing menggemaskan di rak, jam balok, papan target, kalender iCal/ICS, to-do, kartu kutipan, Pomodoro, dan pesan penyemangat. Semua tulisan bisa diubah langsung dari papan.",
+      "fit": "Cat Board cocok kalau kamu ingin desktop yang hangat dan tidak berisik. Kalender bisa tersambung ke Google Calendar, Outlook, iCloud, atau berkas .ics lokal, sementara target berlapis dan Pomodoro menemani hari.",
+      "version": "1.0",
+      "released": "2026-12-07",
+      "tag": "catboard-v1.0",
+      "file": "CatBoard_1.0.rmskin",
+      "size": 691181,
+      "sha256": "12add1550253812d7bc8ed1e688d4861da2283ac01a80e59b8aa190155dafad8",
+      "minRainmeter": "4.5.28",
+      "accent": "#e8a33d",
+      "cardFeatures": [
+        "Kucing menggemaskan di rak dan papan target",
+        "Kalender iCal/ICS dengan acara berulang",
+        "Target berlapis, to-do, dan Pomodoro",
+        "Semua tulisan bisa diubah"
+      ],
+      "features": [
+        "Jam balok dengan tanggal dan sapaan yang bisa diubah",
+        "Rak kayu dengan kucing menggemaskan, tanaman, dan buku",
+        "Papan gantung progres target harian",
+        "Delapan target dengan tanggal, kategori, dan enam langkah",
+        "Kalender bulanan dengan penanda acara",
+        "Sinkron iCal/ICS dari URL atau berkas lokal, dengan acara harian, mingguan, bulanan, dan tahunan",
+        "Agenda manual dengan jam dan acara sepanjang hari",
+        "Lima tugas dengan centang, ubah, dan hapus",
+        "Pomodoro fokus dan istirahat dengan durasi yang bisa diatur",
+        "Kutipan dan pesan kucing yang bisa diubah",
+        "Semua tulisan statis bisa diubah lewat klik kanan",
+        "Skala otomatis dan pilihan monitor"
+      ],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Rilis pertama: rak kucing, jam balok, papan target, kalender iCal/ICS, to-do, kutipan, Pomodoro, dan pesan penyemangat.",
+            "Kalender menerima URL atau berkas .ics, dengan cache offline dan sinkron otomatis 1-168 jam.",
+            "Acara berulang harian, mingguan, bulanan, dan tahunan didukung, termasuk acara sepanjang hari dan pengecualian tanggal.",
+            "Target bisa diganti nama, tanggal, kategori, dan langkahnya; progres muncul di kartu dan papan gantung.",
+            "Semua tulisan statis bisa diubah lewat klik kanan, termasuk judul, label, tombol, kutipan, dan pesan kucing.",
+            "Pomodoro menyimpan sisa waktu saat papan dimuat ulang dan menghitung sesi per hari.",
+            "Kanvas 1920x1050 dengan skala otomatis; taskbar tetap terlihat.",
+            "Data pengguna disimpan di %APPDATA%\\Rainmeter, bukan di folder skin."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/catboard-800.webp",
+        "full": "assets/img/catboard.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1600,
+        "fullHeight": 900,
+        "alt": "Cat Board: meja kayu hangat dengan kucing menggemaskan di rak, jam balok, papan target, kalender, to-do, kutipan, dan Pomodoro."
+      },
+      "soft": "#ffe7c2",
+      "tape": "rgba(232, 163, 61, 0.38)",
+      "data": [
+        "CatBoard.data.lua",
+        "CatBoard.kalender.*"
+      ],
+      "highlight": "Kalender iCal/ICS, target berlapis, dan semua tulisan yang bisa diubah."
     }
   ]
 }

@@ -221,6 +221,35 @@
           ]
         }
       ]
+    },
+    {
+      "id": "catboard",
+      "name": "Cat Board",
+      "config": "CatBoard",
+      "version": "1.0",
+      "released": "2026-12-07",
+      "size": 691181,
+      "sha256": "12add1550253812d7bc8ed1e688d4861da2283ac01a80e59b8aa190155dafad8",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/catboard-v1.0/CatBoard_1.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/catboard-v1.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/catboard.txt",
+      "minRainmeter": "4.5.28",
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-07",
+          "notes": [
+            "Rilis pertama: rak kucing, jam balok, papan target, kalender iCal/ICS, to-do, kutipan, Pomodoro, dan pesan penyemangat.",
+            "Kalender menerima URL atau berkas .ics, dengan cache offline dan sinkron otomatis 1-168 jam.",
+            "Acara berulang harian, mingguan, bulanan, dan tahunan didukung, termasuk acara sepanjang hari dan pengecualian tanggal.",
+            "Target bisa diganti nama, tanggal, kategori, dan langkahnya; progres muncul di kartu dan papan gantung.",
+            "Semua tulisan statis bisa diubah lewat klik kanan, termasuk judul, label, tombol, kutipan, dan pesan kucing.",
+            "Pomodoro menyimpan sisa waktu saat papan dimuat ulang dan menghitung sesi per hari.",
+            "Kanvas 1920x1050 dengan skala otomatis; taskbar tetap terlihat.",
+            "Data pengguna disimpan di %APPDATA%\\Rainmeter, bukan di folder skin."
+          ]
+        }
+      ]
     }
   ]
 }

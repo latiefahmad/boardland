@@ -150,8 +150,15 @@ def sync_packages(data: dict) -> bool:
 
 
 def hero_preview(skins: list[dict], site: dict) -> str:
-    """Tampilkan satu papan terbaru sebagai visual utama."""
-    skin = max(skins, key=lambda item: item["released"])
+    """Tampilkan satu papan terbaru sebagai visual utama.
+
+    Bila dua skin dirilis pada tanggal yang sama, skin yang lebih baru
+    ditambahkan ke versions.json tampil sebagai hero.
+    """
+    skin = max(
+        enumerate(skins),
+        key=lambda pair: (pair[1]["released"], pair[0]),
+    )[1]
     return f"""<div class="preview preview--single">
   <span class="preview__pin" aria-hidden="true"></span>
   <a class="preview__card" href="#detail-{esc(skin['id'])}" data-tab-link="{esc(skin['id'])}" style="--card-accent: {esc(skin['accent'])}" aria-label="Lihat {esc(skin['name'])}">
