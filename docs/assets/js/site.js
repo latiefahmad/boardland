@@ -194,12 +194,14 @@
     // Tanpa JavaScript semua panel terlihat. Setelah JavaScript aktif,
     // sembunyikan panel lain dan tampilkan tab yang cocok dengan hash.
     const firstTab = detailTabs[0].dataset.tab;
+    const heroLink = $(".preview__card[data-tab-link]");
+    const initialTab = heroLink ? heroLink.dataset.tabLink : firstTab;
     const hash = window.location.hash;
     const fromHash = hash.startsWith("#detail-") ? hash.replace("#detail-", "") : null;
     if (fromHash && panels.some((panel) => panel.dataset.panel === fromHash)) {
       activateDetail(fromHash, false, "auto");
     } else {
-      activateDetail(firstTab, false, "auto");
+      activateDetail(initialTab, false, "auto");
     }
 
     $$("[data-tab-link]").forEach((link) => {

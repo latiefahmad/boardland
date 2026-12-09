@@ -9,13 +9,14 @@ Koleksi skin Rainmeter untuk desktop Windows:
 - **Git Board** - papan gelap bergaya editor kode dengan kalender, agenda, target, catatan tempel, timer, kebiasaan, akuarium, cuaca Open-Meteo, dan jadwal salat Kemenag per kota.
 - **Pastel Board** - papan pastel dengan sapaan yang bisa diubah, pengeluaran harian, quick links dan dock yang bisa dipilih lewat klik kanan, timer fokus, kalender, agenda, jadwal mingguan, dan catatan.
 - **Cat Board** - meja kayu hangat dengan kucing menggemaskan di rak, jam balok, papan target, kalender iCal/ICS, to-do, kutipan, Pomodoro, dan pesan penyemangat yang semuanya bisa diubah.
+- **Classic Board** - papan krem-oranye dengan kucing di sudut atas, jam besar, sapaan, pintasan, cuaca Open-Meteo, kalender iCal/ICS, to-do bertanggal, Pomodoro, produktivitas, NowPlaying, target harian, jurnal dua halaman, dan kutipan yang hampir semuanya bisa diubah.
 
 Situs: <https://latiefahmad.github.io/boardland/>  
 Rilis: <https://github.com/latiefahmad/boardland/releases>
 
 Semua skin memakai Rainmeter 4.5.28 atau lebih baru. Tidak perlu akun dan tidak ada langganan. Seluruh skin dilisensikan CC BY-NC 4.0.
 
-Black Board mengambil jadwal salat dari Kemenag lewat MyQuran. Git Board memakai sumber Kemenag yang sama untuk jadwal salat, lalu mengambil cuaca terkini dari Open-Meteo. Kalau internet tidak tersedia, jadwal salat dihitung lokal dari tanggal. Foto galeri pilihanmu dirender ke folder skin supaya bisa dibaca Rainmeter, sedangkan data catatan dan timer tetap di `%APPDATA%\Rainmeter`. Kota cuaca di Git Board mengikuti kota jadwal salat, jadi cukup diisi sekali lewat antarmuka dan disimpan otomatis. Cat Board menerima satu sumber iCal/ICS dari URL atau berkas lokal, menyimpan cache offline, dan menyinkronkan ulang secara berkala.
+Black Board mengambil jadwal salat dari Kemenag lewat MyQuran. Git Board memakai sumber Kemenag yang sama untuk jadwal salat, lalu mengambil cuaca terkini dari Open-Meteo. Kalau internet tidak tersedia, jadwal salat dihitung lokal dari tanggal. Foto galeri pilihanmu dirender ke folder skin supaya bisa dibaca Rainmeter, sedangkan data catatan dan timer tetap di `%APPDATA%\Rainmeter`. Kota cuaca di Git Board mengikuti kota jadwal salat, jadi cukup diisi sekali lewat antarmuka dan disimpan otomatis. Cat Board menerima satu sumber iCal/ICS dari URL atau berkas lokal, menyimpan cache offline, dan menyinkronkan ulang secara berkala. Classic Board memakai sumber iCal/ICS dan cuaca Open-Meteo, dengan jurnal dua halaman yang disimpan per tanggal.
 
 ## Lisensi
 
@@ -33,7 +34,7 @@ Font yang disertakan memiliki lisensi masing-masing. Lihat
 
 | Folder | Isi |
 |---|---|
-| `BluePastel/`, `PapanKerja/`, `PojokKerja/`, `BlackBoard/`, `GitBoard/`, `PastelBoard/`, `CatBoard/` | sumber, INI hasil generate, dan paket rilis tiap skin |
+| `BluePastel/`, `PapanKerja/`, `PojokKerja/`, `BlackBoard/`, `GitBoard/`, `PastelBoard/`, `CatBoard/`, `ClassicBoard/` | sumber, INI hasil generate, dan paket rilis tiap skin |
 | `shared/pembaruan/` | panel pembaruan, skrip badge, dan pengunduh PowerShell |
 | `site/` | templat halaman landing |
 | `docs/` | hasil situs untuk GitHub Pages dan manifest pembaruan |
@@ -51,6 +52,7 @@ Skin yang benar-benar dipakai Rainmeter ada di:
 %USERPROFILE%\Documents\Rainmeter\Skins\GitBoard
 %USERPROFILE%\Documents\Rainmeter\Skins\PastelBoard
 %USERPROFILE%\Documents\Rainmeter\Skins\CatBoard
+%USERPROFILE%\Documents\Rainmeter\Skins\ClassicBoard
 %USERPROFILE%\Documents\Rainmeter\Skins\BoardLand
 ```
 
@@ -78,7 +80,7 @@ py GitBoard\source\scripts\make_rmskin.py
 py tools\build_site.py
 ```
 
-Black Board, Pastel Board, dan Cat Board memakai urutan yang sama; ganti `GitBoard` dengan `BlackBoard`, `PastelBoard`, atau `CatBoard`.
+Black Board, Pastel Board, Cat Board, dan Classic Board memakai urutan yang sama; ganti `GitBoard` dengan `BlackBoard`, `PastelBoard`, `CatBoard`, atau `ClassicBoard`.
 Karena paket lama dibekukan, `build_all.py` hanya dipakai untuk membangun ulang
 seluruh koleksi sekaligus.
 
@@ -135,6 +137,15 @@ Data skin disimpan di `%APPDATA%\Rainmeter`, bukan di folder paket:
 %APPDATA%\Rainmeter\CatBoard.kalender.txt
 %APPDATA%\Rainmeter\CatBoard.kalender.status
 %APPDATA%\Rainmeter\CatBoard.kalender.log
+%APPDATA%\Rainmeter\ClassicBoard.data.lua
+%APPDATA%\Rainmeter\ClassicBoard.kalender.txt
+%APPDATA%\Rainmeter\ClassicBoard.kalender.ics
+%APPDATA%\Rainmeter\ClassicBoard.kalender.status
+%APPDATA%\Rainmeter\ClassicBoard.kalender.log
+%APPDATA%\Rainmeter\ClassicBoard.cuaca.kota.txt
+%APPDATA%\Rainmeter\ClassicBoard.cuaca.txt
+%APPDATA%\Rainmeter\ClassicBoard.cuaca.status
+%APPDATA%\Rainmeter\ClassicBoard.cuaca.log
 ```
 
 Paket `.rmskin` tidak membawa data pengguna. Saat memindahkan skin ke komputer lain,
@@ -156,6 +167,9 @@ gh release create pastelboard-v1.0 "PastelBoard\release\PastelBoard_1.0.rmskin" 
 
 gh release create catboard-v1.0 "CatBoard\release\CatBoard_1.0.rmskin" `
   --title "Cat Board 1.0" --notes "Rak kucing, target berlapis, kalender iCal/ICS, to-do, kutipan, dan Pomodoro."
+
+gh release create classicboard-v1.0.0 "ClassicBoard\release\ClassicBoard_1.0.0.rmskin" `
+  --title "Classic Board 1.0.0" --notes "Jam besar, cuaca, kalender iCal/ICS, to-do, Pomodoro, NowPlaying, target harian, dan jurnal dua halaman."
 ```
 
 Gunakan URL `github.io` di manifest dan tautan unduhan, termasuk setelah domain

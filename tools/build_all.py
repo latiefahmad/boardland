@@ -35,6 +35,9 @@ LANGKAH = [
     ("CatBoard: aset", ["py", str(ROOT / "CatBoard" / "source" / "scripts" / "make_assets.py")]),
     ("CatBoard: INI", ["py", str(ROOT / "CatBoard" / "source" / "scripts" / "make_skin.py")]),
     ("CatBoard: pratinjau", ["py", str(ROOT / "CatBoard" / "source" / "scripts" / "make_preview.py")]),
+    ("ClassicBoard: aset", ["py", str(ROOT / "ClassicBoard" / "source" / "scripts" / "make_assets.py")]),
+    ("ClassicBoard: INI", ["py", str(ROOT / "ClassicBoard" / "source" / "scripts" / "make_skin.py")]),
+    ("ClassicBoard: pratinjau", ["py", str(ROOT / "ClassicBoard" / "source" / "scripts" / "make_preview.py")]),
     ("Patch pembaruan", ["py", str(ROOT / "tools" / "patch_skins.py")]),
     ("Paket BluePastel", ["py", str(ROOT / "BluePastel" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket Papan Kerja", ["py", str(ROOT / "PapanKerja" / "source" / "scripts" / "make_rmskin.py")]),
@@ -43,6 +46,7 @@ LANGKAH = [
     ("Paket GitBoard", ["py", str(ROOT / "GitBoard" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket PastelBoard", ["py", str(ROOT / "PastelBoard" / "source" / "scripts" / "make_rmskin.py")]),
     ("Paket CatBoard", ["py", str(ROOT / "CatBoard" / "source" / "scripts" / "make_rmskin.py")]),
+    ("Paket ClassicBoard", ["py", str(ROOT / "ClassicBoard" / "source" / "scripts" / "make_rmskin.py")]),
     ("Situs", ["py", str(ROOT / "tools" / "build_site.py")]),
 ]
 

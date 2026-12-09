@@ -383,6 +383,8 @@ def build() -> None:
         "<!-- BUILD:TABS -->": detail_tabs(skins),
         "<!-- BUILD:CHECKSUMS -->": checksums(skins, site),
         "<!-- BUILD:LATEST -->": latest_version(skins),
+        "<!-- BUILD:UPDATED_ISO -->": site["updated"],
+        "<!-- BUILD:UPDATED_TEXT -->": format_date(site["updated"]),
         "<!-- BUILD:JSONLD -->": jsonld(skins, site),
         "<!-- BUILD:KICKER -->": f"{jumlah_kapital(jumlah)} skin Rainmeter untuk Windows",
         "<!-- BUILD:HERO_LEDE -->": (

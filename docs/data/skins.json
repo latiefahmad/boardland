@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07",
+  "generated": "2026-12-09",
   "site": "https://latiefahmad.github.io/boardland",
   "title": "BoardLand",
   "license": "CC BY-NC 4.0",
@@ -254,6 +254,34 @@
             "Semua tulisan statis bisa diubah lewat klik kanan, termasuk judul, label, tombol, kutipan, dan pesan kucing.",
             "Pomodoro menyimpan sisa waktu saat papan dimuat ulang dan menghitung sesi per hari.",
             "Kanvas 1920x1050 dengan skala otomatis; taskbar tetap terlihat.",
+            "Data pengguna disimpan di %APPDATA%\\Rainmeter, bukan di folder skin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicboard",
+      "name": "Classic Board",
+      "config": "ClassicBoard",
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "size": 758449,
+      "sha256": "b4e208e04f364f8b4f66c3dfcbd8539582a4e10231e20d90f0572e0942fd0deb",
+      "downloadUrl": "https://github.com/latiefahmad/boardland/releases/download/classicboard-v1.0.0/ClassicBoard_1.0.0.rmskin",
+      "releaseUrl": "https://github.com/latiefahmad/boardland/releases/tag/classicboard-v1.0.0",
+      "manifestUrl": "https://latiefahmad.github.io/boardland/updates/classicboard.txt",
+      "minRainmeter": "4.5.28",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "notes": [
+            "Rilis pertama: jam besar, sapaan, pintasan, cuaca Open-Meteo, kalender iCal/ICS, to-do bertanggal, Pomodoro, produktivitas, NowPlaying, target harian, jurnal, dan kutipan.",
+            "Jurnal punya halaman layar penuh dengan suasana hati, tiga rasa syukur, cerita harian, dan kalender; catatan disimpan per tanggal.",
+            "Kutipan dan tanda kutip dekoratif ditata di tengah kartu, tanpa atribusi tambahan, dan bisa diubah langsung dari papan.",
+            "Kalender menerima satu sumber iCal/ICS dari URL atau berkas lokal, dengan cache offline dan acara berulang.",
+            "Semua tulisan statis bisa diubah lewat klik atau klik kanan; nama kucing, kota cuaca, dan pola sapaan ikut bisa diatur.",
+            "Kanvas 1920x1050 dengan skala otomatis dan pilihan monitor; taskbar tetap terlihat.",
             "Data pengguna disimpan di %APPDATA%\\Rainmeter, bukan di folder skin."
           ]
         }

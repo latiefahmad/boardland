@@ -1,0 +1,565 @@
+PANDUAN CLASSIC BOARD
+============================================================
+
+Classic Board adalah papan hangat bergaya kartu pastel dengan kucing
+oranye di sudut atas. Papan menampilkan jam dan sapaan, pintasan,
+cuaca Open-Meteo, kalender iCal/ICS, to-do bertanggal, Pomodoro,
+ringkasan produktivitas, pemutar musik, target harian, jurnal, dan
+kutipan. Hampir semua tulisan yang terlihat bisa diubah langsung
+dari papan.
+
+Skin dibuat untuk kanvas 1920x1050. Ukuran dan posisi papan mengikuti
+area kerja monitor, jadi tetap muat dari laptop sampai layar
+ultrawide. Pilihan monitor disimpan di data pengguna.
+
+Versi 1.0.0.
+
+
+MEMULAI
+------------------------------------------------------------
+
+1. Pasang skin lewat berkas .rmskin, atau salin folder ClassicBoard
+   ke folder Skins Rainmeter.
+2. Muat ClassicBoard.ini dari Rainmeter.
+3. Klik kanan di papan untuk membuka menu:
+   - Pindah monitor
+   - Kembali ke hari ini
+   - Sinkron kalender
+   - Sumber kalender (iCal/ICS)
+   - Interval sinkron kalender (jam)
+   - Label acara sepanjang hari
+   - Atur kota cuaca
+   - Segarkan cuaca
+   - Interval cuaca (menit)
+   - Target fokus produktivitas (menit)
+   - Tentang Classic Board
+   - Muat ulang papan
+
+Saat pertama dimuat, papan mengisi contoh to-do, agenda, dan target
+supaya tidak kosong, serta satu sesi Pomodoro di ringkasan hari ini.
+Contoh to-do, agenda, dan target bisa diubah atau dihapus.
+
+Rainmeter 4.5.28 atau lebih baru disarankan. Cuaca dan kalender
+memakai PowerShell bawaan Windows, tanpa plugin tambahan. Cuaca,
+sinkron kalender, dan pemeriksaan pembaruan membutuhkan koneksi
+internet.
+
+
+DATA PENGGUNA
+------------------------------------------------------------
+
+Semua data disimpan di folder:
+
+%APPDATA%\Rainmeter\
+
+Berkas yang dipakai Classic Board:
+
+  ClassicBoard.data.lua        tugas, acara manual, target, sesi
+                               Pomodoro, jurnal (suasana hati, rasa
+                               syukur, cerita), tulisan yang diubah,
+                               sumber dan interval kalender, kota dan
+                               interval cuaca, kutipan, tanggal
+                               terpilih, serta pilihan monitor
+  ClassicBoard.kalender.txt    sumber iCal/ICS yang sedang dipakai
+  ClassicBoard.kalender.ics    cache kalender hasil unduhan terakhir
+  ClassicBoard.kalender.status status sinkron terakhir (OK/GAGAL)
+  ClassicBoard.kalender.log    catatan tambahan saat sinkron
+  ClassicBoard.cuaca.kota.txt  nama kota yang dipakai
+  ClassicBoard.cuaca.txt       data cuaca terakhir yang berhasil
+  ClassicBoard.cuaca.status    status pengambilan cuaca terakhir
+  ClassicBoard.cuaca.log       catatan tambahan saat ambil cuaca
+
+Data tidak disimpan di folder skin supaya tidak hilang saat skin
+diperbarui. Jangan mengedit ClassicBoard.data.lua saat Rainmeter
+berjalan. Untuk mencadangkan, tutup Rainmeter lalu salin berkas di
+atas.
+
+Kalau ClassicBoard.data.lua rusak, hentikan Rainmeter, hapus berkas
+itu, lalu jalankan lagi. Papan akan membuat data baru dengan contoh
+awal. Cache kalender dan cuaca terpisah, jadi bisa dihapus tanpa
+menghapus tugas atau jurnal.
+
+
+MENGUBAH SEMUA TULISAN
+------------------------------------------------------------
+
+Hampir semua teks statis bisa diubah:
+
+- Klik kanan judul, label, tombol, atau teks kecil, lalu tulis teks
+  baru di kotak input dan tekan Enter. Esc membatalkan.
+- Klik kiri pada kutipan, teks tugas, angka menit target, nama acara
+  manual, nama kucing, dan nama kota cuaca untuk mengubahnya
+  langsung. Klik kanan nama target untuk mengubah label dan
+  targetnya.
+- Nama merek diubah lewat klik kanan logo. Akhiran chip diubah lewat
+  klik kanan tulisan chip. Nama kucing diubah lewat klik pada
+  sapaan, chip, atau nama kucing.
+- Header hari kalender diubah lewat klik kanan salah satu header;
+  pisahkan tujuh nama dengan tanda |.
+- Footer versi di kiri bawah juga bisa diubah lewat klik kanan.
+
+Mengosongkan input akan mengosongkan teks itu, kecuali pada kolom
+yang memang memakai nilai bawaan: nama kucing kembali menjadi
+"Purrly" dan kota cuaca kembali menjadi "Malang, Jawa Timur". Kolom
+tugas, acara, dan target menolak isian kosong.
+
+Beberapa teks memakai pola. Jangan hapus tanda kurung kurawal; isi
+pola akan diganti otomatis:
+
+  Sapaan             {waktu} {kucing} {nama}
+  Ringkasan hero     {tugas} {total} {sesi} {menit}
+  Tanggal to-do      {tab} {date} {mulai} {selesai}
+  Progres to-do      {done} {total} {active}
+  Petunjuk Pomodoro  {focus} {break}
+  Sesi Pomodoro      {n} {menit} {focus} {break}
+  Target harian      {goal} {label} {menit} {persen}
+  Detail cuaca       {terasa} {lemba} {suhu} {kota}
+  Tinggi/rendah      {tinggi} {rendah} {suhu} {kota}
+  Waktu cuaca        {jam} {kota}
+
+Teks yang mengikuti waktu atau data tidak bisa diedit, misalnya jam,
+tanggal, angka kalender, suhu, persentase, jumlah tugas, dan info
+lagu.
+
+
+JAM, SAPAAN, DAN HERO
+------------------------------------------------------------
+
+- Jam memakai format 24 jam dan mengikuti waktu komputer. Titik dua
+  berkedip setiap detik.
+- Tanggal di bawah jam memakai nama hari dan bulan dalam bahasa
+  Indonesia.
+- Sapaan memakai pola "Selamat {waktu}, {kucing}!".
+  {waktu} menjadi pagi (04-10), siang (11-14), sore (15-18), atau
+  malam (19-03).
+- Klik sapaan, chip, atau nama kucing untuk mengganti nama kucing.
+  Klik kanan sapaan atau jam untuk mengganti pola sapaan.
+- Ringkasan kecil di bawah tombol menghitung tugas hari ini yang
+  selesai dan sesi Pomodoro hari ini. Polanya bisa diubah lewat klik
+  kanan.
+- "Mulai Fokus" memulai atau menjeda timer. "Atur Target" membuka
+  isian capaian menit belajar hari ini. Label kedua tombol bisa
+  diubah lewat klik kanan.
+
+Pintasan di kartu hero:
+
+  Catatan    membuka jurnal layar penuh
+  Belajar    membuka menit target belajar
+  Proyek     membuka tambah tugas
+  Jadwal     membuka tambah acara
+  Statistik  menampilkan ringkasan produktivitas
+  Lainnya    membuka menu skin
+
+Label pintasan bisa diubah lewat klik kanan; aksinya tetap.
+
+Navigasi atas bukan halaman terpisah. Setiap item langsung bekerja
+di papan yang sama:
+
+  Dashboard       kembali ke tanggal hari ini
+  Task Manager    membuka tab to-do Hari Ini dan menyorot kartu
+                  To-Do List
+  Habit Tracker   menyorot kartu Target Harian dan menampilkan
+                  progres menitnya
+  Productivity    menyorot kartu Produktivitas dan menampilkan
+                  ringkasan lengkap
+  Settings        membuka menu skin Rainmeter
+
+Sorotan kartu hanya penanda lokasi selama beberapa detik, bukan
+halaman baru. Arahkan kursor ke item nav untuk melihat tooltip yang
+menjelaskan aksinya. Label navigasi bisa diubah lewat klik kanan;
+aksinya tetap. Ikon lonceng di kanan atas menampilkan ringkasan
+acara, tugas, dan sesi Pomodoro hari ini.
+
+
+CUACA (OPEN-METEO)
+------------------------------------------------------------
+
+Kota bawaan adalah Malang, Jawa Timur. Cuaca diambil dari Open-Meteo
+tanpa API key.
+
+- Klik nama kota di kartu cuaca, atau pilih "Atur kota cuaca" di menu
+  klik kanan papan. Tulis nama kota lalu tekan Enter. Kosongkan untuk
+  kembali ke Malang.
+- Nama kota dicari lewat Open-Meteo Geocoding dan hasil pertama
+  dipakai. Gunakan nama yang cukup spesifik bila ada kota kembar.
+- Klik ikon cuaca atau tulisan waktu diperbarui untuk menyegarkan
+  data. Menu klik kanan juga menyediakan "Segarkan cuaca".
+- Interval otomatis bawaan 30 menit, bisa diatur 5-360 menit lewat
+  menu "Interval cuaca (menit)".
+- Kartu menampilkan suhu sekarang, suhu terasa, kelembapan, kondisi,
+  suhu tertinggi dan terendah, waktu terbit dan terbenam, peluang
+  hujan, serta waktu pembaruan. Label kondisi mengikuti kode
+  Open-Meteo, misalnya Cerah, Berawan, Mendung, Gerimis, Hujan,
+  Hujan Lokal, Badai Petir, Berkabut, dan Salju. Ikon menyesuaikan
+  kondisi siang atau malam.
+- Pola detail, tinggi/rendah, label terbit/terbenam/hujan, dan pola
+  waktu pembaruan bisa diubah lewat klik kanan. Kota diubah lewat
+  klik kiri.
+
+Bila pengambilan gagal, data terakhir yang berhasil tetap dipakai.
+Bila belum ada data sama sekali, kartu menampilkan "Cuaca belum
+tersedia". Periksa koneksi dan nama kota, lalu segarkan lagi.
+Keterangan tambahan ada di ClassicBoard.cuaca.log.
+
+
+KALENDER
+------------------------------------------------------------
+
+- Panah kiri dan kanan di samping judul memindahkan bulan.
+- Klik judul bulan untuk kembali ke hari ini. Klik kanan judul bulan
+  untuk menyinkronkan kalender.
+- Klik "Sinkron" di kanan atas agenda untuk menyinkronkan kalender.
+  Klik kanan label itu untuk mengubah tulisannya.
+- Klik tanggal untuk memilihnya. Tanggal hari ini diberi warna oranye,
+  tanggal terpilih diberi pil, dan tanggal di luar bulan tampil lebih
+  pudar.
+- Titik oranye kecil di bawah tanggal menandai hari yang punya acara.
+- Agenda tanggal terpilih tampil di sisi kanan. Maksimal tiga acara
+  ditampilkan; bila lebih, acara ketiga diberi tanda (+N). Acara
+  diurutkan menurut jam, acara sepanjang hari tampil lebih dulu.
+- Klik "+ Acara" atau pintasan Jadwal untuk menambah acara pada
+  tanggal terpilih. Form isian muncul tepat di bawah tombol itu,
+  lengkap dengan tanggal yang sedang dipilih.
+- Format acara manual: 09:00 Nama acara
+  Jam juga boleh ditulis 09.00. Bila jam dihilangkan, acara menjadi
+  acara sepanjang hari dan memakai label "Hari" yang bisa diubah
+  lewat menu klik kanan papan.
+- Klik acara manual untuk mengubahnya. Klik kanan acara manual untuk
+  menghapusnya. Acara dari iCal/ICS berwarna biru dan baca-saja; klik
+  untuk melihat ringkasannya. Ubah di aplikasi sumber lalu sinkronkan
+  ulang.
+
+Memindahkan bulan tidak mengubah tanggal terpilih, jadi agenda bisa
+menampilkan tanggal di luar bulan yang sedang dilihat. Klik tanggal
+di bulan itu untuk pindah, atau klik judul bulan untuk kembali ke
+hari ini.
+
+Acara manual disimpan di ClassicBoard.data.lua, maksimal 500 acara.
+Acara iCal/ICS hanya disimpan sebagai cache, jadi tidak menggandakan
+data saat sinkron.
+
+
+KALENDER ICAL/ICS
+------------------------------------------------------------
+
+Classic Board bisa membaca satu sumber iCal/ICS pada satu waktu.
+Sumber boleh berupa URL http/https, berkas lokal, atau path jaringan.
+
+Menyiapkan sumber:
+
+1. Klik kanan papan lalu pilih "Sumber kalender (iCal/ICS)".
+2. Tempel URL atau tulis path berkas. Contoh:
+   https://calendar.google.com/calendar/ical/.../basic.ics
+   D:\Kalender\keluarga.ics
+   \\NAS\Kalender\kerja.ics
+3. Tekan Enter. Papan langsung menyinkronkan kalender.
+4. Klik kanan papan lalu pilih "Interval sinkron kalender (jam)" untuk
+   mengatur seberapa sering kalender diperiksa. Nilai yang diterima
+   1-168 jam. Bawaan 6 jam.
+5. Untuk memaksa sinkron kapan saja, klik "Sinkron" di kalender atau
+   pilih "Sinkron kalender" di menu klik kanan.
+
+Di Google Calendar, buka Setelan kalender, pilih kalender, lalu salin
+"Alamat rahasia dalam format iCal" (Secret address in iCal format).
+Di Outlook.com, buka Setelan kalender lalu terbitkan kalender dan
+salin tautan ICS. Di iCloud, buka pengaturan kalender, aktifkan
+kalender publik, lalu salin tautan berbagi. Pastikan tautan langsung
+mengunduh berkas .ics dan bisa dibuka tanpa login.
+
+Yang didukung dari ICS:
+
+- VEVENT dengan DTSTART tanggal atau tanggal+jam
+- Acara sepanjang hari (VALUE=DATE)
+- Pengulangan DAILY, WEEKLY, MONTHLY, dan YEARLY
+- INTERVAL, COUNT, UNTIL, BYDAY, BYMONTHDAY, dan EXDATE
+- STATUS:CANCELLED diabaikan
+- Jendela baca sekitar 18 bulan ke belakang dan 18 bulan ke depan
+- Maksimal 4.000 kemunculan agar papan tetap ringan
+
+Yang tidak didukung: beberapa VCALENDAR dalam satu sumber, VALARM,
+lampiran, dan acara yang hanya ada di BYSETPOS/BYYEARDAY. Acara
+sepanjang hari dari ICS tetap tampil dengan label "Hari"; jam acara
+mengikuti jam mulai di sumber, tanpa konversi zona waktu.
+
+Bila sinkron berhasil, papan menampilkan jumlah acara yang terbaca;
+tooltip label Sinkron menunjukkan waktu sinkron terakhir. Bila gagal,
+cache lama tetap dipakai dan pesan kesalahan ditampilkan. Berkas
+status dan log ada di folder %APPDATA%\Rainmeter. Menghapus
+ClassicBoard.kalender.ics akan mengosongkan acara ICS sampai sinkron
+berikutnya.
+
+Contoh format ICS minimal:
+
+  BEGIN:VCALENDAR
+  VERSION:2.0
+  BEGIN:VEVENT
+  UID:contoh-1
+  DTSTART;VALUE=DATE:20261209
+  SUMMARY:Libur belajar
+  END:VEVENT
+  BEGIN:VEVENT
+  UID:contoh-2
+  DTSTART:20261211T160000
+  RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=5
+  SUMMARY:Jogging sore
+  END:VEVENT
+  END:VCALENDAR
+
+Simpan sebagai berkas .ics lalu masukkan path-nya ke sumber kalender.
+
+
+TO-DO LIST
+------------------------------------------------------------
+
+- Tab Hari Ini menampilkan tugas hari ini, lalu tugas dari tanggal
+  sebelumnya. Tugas lewat diberi tanggal di depan teks agar mudah
+  dikenali dan tetap bisa dibuka lagi, ditandai selesai, atau dihapus.
+- Tab Besok menampilkan tugas tanggal besok.
+- Tab Minggu Ini menampilkan tugas hari ini sampai enam hari ke depan,
+  dengan tanggal di depan teks.
+- Klik "Tambah tugas..." atau pintasan Proyek untuk menambah tugas.
+  Maksimal 24 tugas. Di tab Besok, tugas baru masuk tanggal besok; di
+  tab Hari Ini, masuk tanggal hari ini.
+- Di tab Minggu Ini, awali teks dengan tanggal untuk menaruh tugas di
+  tanggal lain pada tahun berjalan. Contoh: "9-12 Kirim laporan"
+  atau "9 12 Kirim laporan" berarti 9 Desember. Tanpa awalan tanggal,
+  tugas masuk tanggal hari ini.
+- Klik teks tugas untuk mengubahnya. Klik lingkaran centang di kiri
+  atau klik kanan teks untuk menandai selesai atau membuka lagi.
+- Klik bintang untuk menandai tugas penting. Bintang oranye berarti
+  penting.
+- Klik tanda x di kanan untuk menghapus tugas.
+- Delapan tugas tampil per halaman. Klik panah halaman atau gulir di
+  area daftar untuk berpindah halaman.
+- Tulisan di bagian bawah menghitung tugas hari ini saja, misalnya
+  "Hari ini: 2/4 selesai". Tugas lewat tetap tampil di daftar, tetapi
+  tidak mengubah capaian hari ini. Footer "Keep going!" dan pola
+  tanggal/progres bisa diubah lewat klik kanan.
+
+Menyelesaikan tugas hari ini langsung memperbarui ringkasan hero dan
+angka Tugas di kartu Produktivitas. Tugas lewat tetap tersimpan dan
+bisa dibereskan dari tab Hari Ini.
+
+
+POMODORO
+------------------------------------------------------------
+
+- Klik tab "Fokus" atau "Istirahat" untuk memilih mode. Mengganti mode
+  menghentikan timer dan mengembalikannya ke durasi mode itu.
+- Klik tombol besar, ikon putar, atau teks waktu untuk mulai. Saat
+  berjalan, klik lagi untuk menjeda; klik berikutnya melanjutkan.
+- Klik ikon reset untuk mengembalikan timer ke durasi mode aktif.
+- Klik ikon lewati untuk pindah ke mode berikutnya tanpa menambah
+  sesi.
+- Tombol 25 dan 15 mengatur durasi fokus; tombol 5 mengatur durasi
+  istirahat. Angka yang terlihat di tombol dipakai saat diklik, jadi
+  bisa diubah lewat klik kanan.
+- Klik "Atur" untuk menulis durasi khusus dengan format:
+  25 | 5
+  Fokus 1-180 menit, istirahat 1-90 menit.
+- Saat sesi fokus selesai, jumlah sesi dan menit fokus hari ini
+  bertambah, lalu mode istirahat dipilih otomatis. Setelah sesi
+  istirahat selesai, mode fokus dipilih lagi.
+- Timer tetap berjalan saat papan dimuat ulang atau Rainmeter
+  dijalankan kembali karena waktu selesai disimpan. Sesi yang selesai
+  saat Rainmeter mati dihitung ketika papan dimuat lagi.
+- Jumlah sesi dihitung per tanggal lokal dan disimpan bersama data
+  pengguna.
+
+Label mode, petunjuk durasi, teks sesi, dan label tombol bisa diubah
+lewat klik kanan. Angka waktu dan cincin progres mengikuti timer.
+
+
+PRODUKTIVITAS
+------------------------------------------------------------
+
+Cincin di kartu Produktivitas menunjukkan rata-rata dari empat
+perbandingan:
+
+  Tugas      tugas hari ini yang selesai / total tugas hari ini
+  Fokus      menit fokus hari ini / target fokus
+  Belajar    menit target belajar / target menitnya
+  Olahraga   menit target olahraga / target menitnya
+
+Setiap perbandingan dibatasi maksimal 100%. Bila belum ada tugas
+hari ini, bagian Tugas bernilai 0%. Target fokus bawaan 120 menit dan
+bisa diubah lewat menu klik kanan papan, nilai 5-1440 menit.
+
+Angka di kanan menunjukkan capaian dibanding target: tugas
+selesai/total, menit fokus/target fokus, serta menit belajar dan
+olahraga terhadap targetnya. Contoh 25/120 mnt berarti 25 menit dari
+target 120 menit. Klik nav Productivity atau pintasan Statistik untuk
+menyorot kartu ini dan melihat ringkasan lengkap dalam satu pesan.
+
+Judul, subjudul "Hari Ini", label kategori, dan teks "produktif" bisa
+diubah lewat klik kanan. Persentase dan panjang busur mengikuti data.
+
+
+MUSIK
+------------------------------------------------------------
+
+Kartu musik memakai NowPlaying Windows. Pemutar harus mendukung
+kontrol media Windows (misalnya Spotify, Groove, atau pemutar yang
+tampil di kontrol media Windows).
+
+- Saat ada lagu, kartu menampilkan sampul, judul, artis, album,
+  posisi, durasi, dan bilah progres. Bila pemutar tidak mengirim
+  sampul, tampil sampul pengganti bergambar not musik.
+- Bila judul lagu terpotong, arahkan kursor ke judul untuk melihat
+  judul lengkap.
+- Bila pemutar tidak mengirim nama artis, baris artis menampilkan
+  "Artis tidak tersedia" dan album disembunyikan. Klik kanan baris
+  artis cadangan itu untuk mengubah teksnya.
+- Tombol tengah memutar atau menjeda. Tombol kiri dan kanan memilih
+  lagu sebelumnya atau berikutnya.
+- Tombol acak dan ulang mengikuti dukungan pemutar. Ikon menyala saat
+  mode aktif.
+- Klik ikon speaker untuk bisukan. Klik atau gulir pada bar volume
+  untuk mengatur volume sistem; angka di sampingnya ikut berubah.
+- Saat belum ada lagu, kartu menampilkan teks cadangan. Klik judul
+  untuk membuka pemutar; bila pemutar sudah aktif, klik judul akan
+  memutar atau menjeda lagu.
+- Klik "Info" untuk petunjuk singkat.
+
+Judul kartu, teks cadangan, teks artis cadangan, petunjuk, label
+sumber, dan label Info bisa diubah lewat klik kanan. Judul lagu,
+artis, album, dan waktu mengikuti pemutar.
+
+
+TARGET HARIAN
+------------------------------------------------------------
+
+Ada dua kartu target: Belajar dan Olahraga.
+
+- Klik kartu atau angka menit untuk mengubah capaian menit hari ini.
+  Nilai yang diterima 0-1440.
+- Klik kanan nama target, atau klik teks "dari ... mnt", untuk
+  mengubah label dan target sekaligus. Format: Label | target menit
+  Label maksimal 20 karakter, target 1-1440 menit. Klik kanan teks
+  "dari ... mnt" untuk mengubah polanya saja.
+- Klik kanan teks "Klik untuk ubah" atau satuan "mnt" untuk mengubah
+  tulisan itu.
+- Saat tanggal berganti, capaian menit dikosongkan lagi, tetapi label
+  dan target menit tetap disimpan.
+- Menit target belajar dan olahraga dipakai di kartu Produktivitas.
+  Tombol "Atur Target" di hero dan pintasan Belajar membuka isian
+  capaian menit belajar hari ini.
+
+Persentase dan bilah di kartu dihitung otomatis dari menit dibagi
+target. Warna kartu tetap, hanya panjang bilah yang berubah.
+
+
+JURNAL
+------------------------------------------------------------
+
+- Kartu Jurnal menampilkan buku merah, tanggal, dan ringkasan
+  catatan hari ini.
+- Klik buku untuk membuka jurnal layar penuh. Klik di luar panel,
+  tombol X, atau tekan Esc untuk menutupnya.
+- Di jurnal, pilih suasana hati, isi tiga hal yang disyukuri, dan
+  tulis cerita hari ini. Klik teksnya untuk mengedit; Enter
+  menyimpan dan Esc membatalkan.
+- Panah Kemarin dan Besok berpindah hari. Klik tanggal di kalender
+  untuk membuka tanggal itu; tanggal hari ini berwarna merah dan
+  hari yang punya catatan diberi titik.
+- Klik kanan judul, pertanyaan, atau tulisan "Tersimpan otomatis"
+  pada kartu untuk mengubah teksnya. Klik kanan teks "Belum ada
+  catatan..." untuk mengubah teks cadangan itu.
+- Catatan disimpan per tanggal di ClassicBoard.data.lua, termasuk
+  suasana hati, rasa syukur, dan cerita. Catatan lama tetap
+  tersimpan dan bisa dicadangkan lewat berkas itu.
+
+Mengosongkan cerita dan rasa syukur lalu menyimpan akan menghapus
+catatan hari itu. Memilih suasana hati yang sama sekali lagi juga
+membatalkan pilihan itu.
+
+
+KUTIPAN
+------------------------------------------------------------
+
+- Klik kutipan besar untuk menulis kutipan sendiri. Maksimal 300
+  karakter dan boleh beberapa baris.
+- Klik "Ganti" atau klik kanan kutipan untuk memilih kutipan bawaan
+  berikutnya. Ada delapan kutipan bawaan.
+- Klik kanan catatan kecil untuk mengubahnya.
+- Klik kanan judul "Kutipan Hari Ini" atau label "Ganti" untuk
+  mengubah tulisannya.
+
+Kutipan yang ditulis sendiri akan tersimpan sampai diganti dengan
+salah satu kutipan bawaan.
+
+
+MONITOR DAN SKALA
+------------------------------------------------------------
+
+- Klik kanan papan lalu pilih "Pindah monitor" untuk memindahkan
+  papan ke monitor berikutnya. Pilihan disimpan.
+- Papan mengikuti area kerja monitor, jadi taskbar tetap terlihat.
+- Satu faktor skala dipakai untuk seluruh papan agar proporsi tidak
+  berubah. Di monitor kecil, teks dan kartu ikut mengecil; di monitor
+  besar, semuanya membesar dengan susunan yang sama. Di layar
+  ultrawide, papan dipusatkan.
+- Bila tampilan terasa aneh setelah mengubah resolusi atau skala
+  Windows, pilih "Muat ulang papan" atau "Pindah monitor".
+
+
+PEMBARUAN
+------------------------------------------------------------
+
+- Papan memeriksa manifest BoardLand saat dijalankan dan secara
+  berkala. Kalau ada versi baru, label kecil "Pembaruan" muncul di
+  kanan bawah.
+- Klik label itu untuk membuka panel Pembaruan, lalu pilih "Unduh
+  Sekarang" atau "Nanti".
+- Unduhan memakai PowerShell bawaan Windows dan diperiksa SHA-256
+  sebelum installer dibuka.
+- Data di %APPDATA%\Rainmeter tidak ikut diganti.
+
+Classic Board 1.0.0 adalah versi awal. Manifest pembaruan Classic
+Board tersedia di BoardLand.
+
+
+TIPS DAN MASALAH UMUM
+------------------------------------------------------------
+
+- Tekan Enter untuk menyimpan input, Esc untuk membatalkan. Klik di
+  luar kotak input juga membatalkan tanpa mengubah data.
+- Kotak input memakai posisi tetap agar tidak terpotong. Tekan Enter
+  untuk menyimpan, Esc atau klik di luar untuk membatalkan.
+- Bila teks tidak berubah setelah mengedit data, muat ulang papan.
+- Bila papan kosong atau data rusak, hentikan Rainmeter, hapus
+  ClassicBoard.data.lua, lalu jalankan lagi.
+- Bila sinkron kalender gagal, periksa koneksi, alamat sumber, dan
+  pastikan tautan menghasilkan berkas .ics. Buka
+  %APPDATA%\Rainmeter\ClassicBoard.kalender.log untuk keterangan.
+- Bila acara ICS tidak muncul, pastikan DTSTART memakai format
+  20261207 atau 20261207T090000, dan SUMMARY tidak kosong.
+- Kalender hanya membaca satu sumber. Untuk menggabungkan beberapa
+  kalender, ekspor atau berlangganan satu kalender gabungan dari
+  aplikasi kalender.
+- Bila cuaca gagal, periksa koneksi dan nama kota. Data lama tetap
+  dipakai sampai ada pembaruan yang berhasil. Log ada di
+  %APPDATA%\Rainmeter\ClassicBoard.cuaca.log.
+- Bila musik tidak terdeteksi, mulai pemutaran di aplikasi yang
+  mendukung kontrol media Windows. Klik judul musik untuk membuka
+  pemutar.
+- Bila daftar tugas penuh, hapus tugas lama yang tidak dipakai.
+  Kapasitasnya 24 tugas.
+- Font yang dipakai: Fredoka (Regular, SemiBold, Bold) dan Chewy.
+  Keduanya disertakan di folder Fonts. Lisensi font ada di
+  Fonts\Lisensi-Font.txt.
+- Berkas INI memakai UTF-16LE agar karakter Indonesia tampil benar.
+  Data pengguna memakai UTF-8 di dalam berkas Lua.
+- Jika ingin mengembalikan semua tulisan ke bawaan, hapus
+  ClassicBoard.data.lua saat Rainmeter berhenti. Kalender, cuaca, dan
+  pengaturan monitor juga akan kembali ke awal.
+
+
+LISENSI
+------------------------------------------------------------
+
+Classic Board adalah bagian dari koleksi BoardLand karya Latief
+Ahmad. Skin dan asetnya dilisensikan di bawah CC BY-NC 4.0. Lihat
+Lisensi.txt untuk teks lengkap. Font Fredoka memakai SIL Open Font
+License 1.1 dan Chewy memakai Apache License 2.0; teks lengkapnya ada
+di Fonts\Lisensi-Font.txt.

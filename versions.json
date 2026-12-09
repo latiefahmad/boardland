@@ -6,7 +6,7 @@
     "repoUrl": "https://github.com/latiefahmad/boardland",
     "releasesUrl": "https://github.com/latiefahmad/boardland/releases",
     "rainmeterUrl": "https://www.rainmeter.net/",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "license": "CC BY-NC 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
@@ -523,6 +523,77 @@
         "CatBoard.kalender.*"
       ],
       "highlight": "Kucing pojok kanan bawah lebih besar, titik dua jam berkedip, dan kalender iCal/ICS."
+    },
+    {
+      "id": "classicboard",
+      "name": "Classic Board",
+      "config": "ClassicBoard",
+      "tagline": "Papan klasik untuk hari yang rapi.",
+      "description": "Papan krem-oranye dengan kucing di sudut atas, jam besar, sapaan, pintasan, cuaca Open-Meteo, kalender iCal/ICS, to-do bertanggal, Pomodoro, produktivitas, NowPlaying, target harian, jurnal dua halaman, dan kutipan. Hampir semua tulisan bisa diubah langsung dari papan.",
+      "fit": "Classic Board cocok kalau kamu ingin satu papan lengkap yang terasa hangat dan rapi. Jam besar dan sapaan menyambut, sementara tugas, fokus, musik, target, dan jurnal menempel di wallpaper tanpa jendela yang menutupi desktop.",
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "tag": "classicboard-v1.0.0",
+      "file": "ClassicBoard_1.0.0.rmskin",
+      "size": 758449,
+      "sha256": "b4e208e04f364f8b4f66c3dfcbd8539582a4e10231e20d90f0572e0942fd0deb",
+      "minRainmeter": "4.5.28",
+      "accent": "#c96a3b",
+      "cardFeatures": [
+        "Jam besar, sapaan, dan cuaca Open-Meteo",
+        "Kalender iCal/ICS dan to-do bertanggal",
+        "Pomodoro, produktivitas, dan NowPlaying",
+        "Target harian dan jurnal dua halaman"
+      ],
+      "features": [
+        "Jam besar dengan titik dua berkedip, tanggal, dan sapaan yang bisa diubah",
+        "Pintasan Catatan, Belajar, Proyek, Jadwal, Statistik, dan Lainnya",
+        "Cuaca Open-Meteo dengan kota, suhu, kelembapan, terbit, terbenam, dan peluang hujan",
+        "Kalender bulanan dengan agenda manual dan sinkron iCal/ICS",
+        "Acara berulang harian, mingguan, bulanan, dan tahunan dari Google Calendar, Outlook, iCloud, atau berkas lokal",
+        "To-do bertanggal dengan tab Hari Ini, Besok, dan Minggu Ini, bintang penting, serta halaman",
+        "Pomodoro dengan mode Fokus dan Istirahat, durasi yang bisa diatur, dan sesi tersimpan",
+        "Cincin produktivitas untuk tugas, fokus, belajar, dan olahraga",
+        "NowPlaying dengan sampul, judul, artis, album, progres, kontrol lagu, dan volume",
+        "Target Harian Belajar dan Olahraga dengan target menit yang bisa diubah",
+        "Jurnal dua halaman layar penuh dengan suasana hati, tiga rasa syukur, cerita, dan kalender",
+        "Kutipan dengan delapan pilihan bawaan dan kutipan tulisan sendiri",
+        "Hampir semua tulisan statis bisa diubah lewat klik atau klik kanan",
+        "Skala otomatis, pilihan monitor, dan taskbar tetap terlihat",
+        "Pemeriksa pembaruan BoardLand dengan panel unduh dan verifikasi SHA-256"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-09",
+          "notes": [
+            "Rilis pertama: jam besar, sapaan, pintasan, cuaca Open-Meteo, kalender iCal/ICS, to-do bertanggal, Pomodoro, produktivitas, NowPlaying, target harian, jurnal, dan kutipan.",
+            "Jurnal punya halaman layar penuh dengan suasana hati, tiga rasa syukur, cerita harian, dan kalender; catatan disimpan per tanggal.",
+            "Kutipan dan tanda kutip dekoratif ditata di tengah kartu, tanpa atribusi tambahan, dan bisa diubah langsung dari papan.",
+            "Kalender menerima satu sumber iCal/ICS dari URL atau berkas lokal, dengan cache offline dan acara berulang.",
+            "Semua tulisan statis bisa diubah lewat klik atau klik kanan; nama kucing, kota cuaca, dan pola sapaan ikut bisa diatur.",
+            "Kanvas 1920x1050 dengan skala otomatis dan pilihan monitor; taskbar tetap terlihat.",
+            "Data pengguna disimpan di %APPDATA%\\Rainmeter, bukan di folder skin."
+          ]
+        }
+      ],
+      "image": {
+        "thumb": "assets/img/classicboard-800.webp",
+        "full": "assets/img/classicboard.webp",
+        "thumbWidth": 800,
+        "thumbHeight": 450,
+        "fullWidth": 1600,
+        "fullHeight": 900,
+        "alt": "Classic Board: papan krem-oranye dengan kucing di sudut atas, jam besar, cuaca, kalender, to-do, Pomodoro, NowPlaying, target harian, dan jurnal buku merah."
+      },
+      "soft": "#ffe7d2",
+      "tape": "rgba(224, 138, 79, 0.5)",
+      "data": [
+        "ClassicBoard.data.lua",
+        "ClassicBoard.kalender.*",
+        "ClassicBoard.cuaca.*"
+      ],
+      "highlight": "Jurnal dua halaman, NowPlaying, target harian, dan semua tulisan bisa diubah."
     }
   ]
 }

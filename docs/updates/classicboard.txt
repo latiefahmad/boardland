@@ -1,0 +1,6 @@
+version=1.0.0
+url=https://github.com/latiefahmad/boardland/releases/download/classicboard-v1.0.0/ClassicBoard_1.0.0.rmskin
+sha256=b4e208e04f364f8b4f66c3dfcbd8539582a4e10231e20d90f0572e0942fd0deb
+size=758449
+notes=https://github.com/latiefahmad/boardland/releases/tag/classicboard-v1.0.0
+highlight=Jurnal dua halaman, NowPlaying, target harian, dan semua tulisan bisa diubah.
